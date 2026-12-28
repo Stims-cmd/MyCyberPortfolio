@@ -16,11 +16,10 @@ export const site = {
     en: 'Cybersecurity student',
     es: 'Estudiante de ciberseguridad',
   },
-  // PLACEHOLDER — accroche provisoire, à remplacer par le texte définitif.
   tagline: {
-    fr: '[Accroche provisoire] Une courte phrase qui présente votre approche de la cybersécurité.',
-    en: '[Placeholder tagline] A short sentence describing your approach to cybersecurity.',
-    es: '[Frase provisional] Una frase breve que presente su enfoque de la ciberseguridad.',
+    fr: 'Apprendre, expérimenter et contribuer à un monde numérique plus sûr.',
+    en: 'Learning, experimenting and helping to build a safer digital world.',
+    es: 'Aprender, experimentar y contribuir a un mundo digital más seguro.',
   },
 
   // Coordonnées. Laisser `null` si non disponible.
@@ -35,13 +34,13 @@ export const site = {
   // Un CV par langue est possible : file: { fr: '…-fr.pdf', en: '…-en.pdf', es: '…-es.pdf' }
   // (une langue sans CV utilise la version française).
   cv: {
-    file: null,
+    file: 'assets/cv/CV-Simon-Duchanaud.pdf',
   },
 
   // Portrait — déposer l'image dans public/assets/profile/ puis renseigner,
   // ex. 'assets/profile/portrait.webp'. Si `null`, un visuel abstrait est affiché.
   portrait: {
-    file: null,
+    file: 'assets/profile/portrait.webp',
     alt: {
       fr: 'Portrait de Simon DUCHANAUD',
       en: 'Portrait of Simon DUCHANAUD',

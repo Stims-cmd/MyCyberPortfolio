@@ -28,10 +28,14 @@ export function interpolate(str, vars) {
   return str.replace(/\{(\w+)\}/g, (m, k) => (vars[k] != null ? String(vars[k]) : m));
 }
 
-/** Formate 'AAAA-MM' en « septembre 2027 » / « September 2027 » / « septiembre de 2027 ». */
+/**
+ * Formate 'AAAA-MM' en « septembre 2027 » / « September 2027 » / « septiembre de 2027 ».
+ * Une année seule ('AAAA') est affichée telle quelle.
+ */
 export function formatMonth(yyyyMm, lang) {
   if (!yyyyMm) return '';
   const [y, m] = String(yyyyMm).split('-').map(Number);
+  if (y && !m) return String(y);
   if (!y || !m) return String(yyyyMm);
   try {
     return new Intl.DateTimeFormat(lang, { month: 'long', year: 'numeric' }).format(new Date(y, m - 1, 1));

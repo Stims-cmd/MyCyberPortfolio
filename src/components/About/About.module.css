@@ -2,34 +2,44 @@
   padding-block: var(--space-7);
 }
 
-.layout {
+/* Présentation + objectif */
+.top {
   display: grid;
-  gap: var(--space-6);
+  gap: var(--space-5);
+  margin-bottom: var(--space-6);
 }
 
 @media (min-width: 60rem) {
-  .layout {
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: var(--space-7);
+  .top {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: var(--space-6);
     align-items: start;
   }
+}
 
-  /* La colonne de gauche reste visible pendant la lecture des blocs. */
-  .lead {
-    position: sticky;
-    top: calc(var(--header-h) + var(--space-5));
-  }
+.intro {
+  max-width: 42rem;
+}
+
+.lead {
+  margin-bottom: var(--space-4);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
 }
 
 .introText {
-  max-width: var(--measure);
-  font-size: var(--text-lg);
-  line-height: 1.55;
+  color: var(--color-text-muted);
 }
 
-/* Objectif professionnel : mis en avant par un filet magenta */
+.intro p:last-child {
+  margin-bottom: 0;
+}
+
+/* Objectif professionnel : encart avec filet magenta */
 .goal {
-  margin-top: var(--space-5);
   padding: var(--space-4);
   background: var(--color-surface);
   border-left: 3px solid var(--color-accent-bg);
@@ -38,11 +48,16 @@
 }
 
 .goalTitle {
-  margin-bottom: var(--space-2);
+  margin-bottom: var(--space-3);
   font-size: var(--text-xs);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--color-accent);
+}
+
+.goal p {
+  font-size: var(--text-sm);
+  line-height: 1.6;
 }
 
 .goal p:last-child {
@@ -52,10 +67,10 @@
 /* Blocs éditoriaux */
 .blocks {
   display: grid;
-  gap: var(--space-5) var(--space-5);
+  gap: var(--space-5) var(--space-6);
 }
 
-@media (min-width: 40rem) {
+@media (min-width: 48rem) {
   .blocks {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -81,6 +96,7 @@
 }
 
 .blockText {
+  max-width: 34rem;
   color: var(--color-text-muted);
 }
 

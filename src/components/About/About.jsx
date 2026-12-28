@@ -7,12 +7,12 @@ import styles from './About.module.css';
 const BLOCKS = ['background', 'interests', 'motivation', 'approach', 'qualities'];
 
 /** Découpe un texte en paragraphes (séparés par une ligne vide). */
-function Paragraphs({ text, className }) {
+function Paragraphs({ text, className, firstClassName }) {
   return String(text)
     .split(/\n\s*\n/)
     .filter(Boolean)
     .map((p, i) => (
-      <p key={i} className={className}>
+      <p key={i} className={i === 0 && firstClassName ? firstClassName : className}>
         {p}
       </p>
     ));
@@ -26,21 +26,26 @@ export default function About() {
 
   return (
     <section id="about" className={styles.about} aria-labelledby="about-title">
-      <div className={`container ${styles.layout}`}>
-        <div className={styles.lead}>
-          <SectionHeader id="about-title" title={t('sections.about')} />
-          {intro && (
-            <div data-reveal>
-              <Paragraphs text={intro} className={styles.introText} />
-            </div>
-          )}
-          {goal && (
-            <div className={styles.goal} data-reveal>
-              <h3 className={styles.goalTitle}>{t('about.blocks.goal')}</h3>
-              <Paragraphs text={goal} />
-            </div>
-          )}
-        </div>
+      <div className="container">
+        <SectionHeader id="about-title" title={t('sections.about')} />
+
+        {(intro || goal) && (
+          <div className={styles.top}>
+            {intro && (
+              <div className={styles.intro} data-reveal>
+                <Paragraphs text={intro} className={styles.introText} firstClassName={styles.lead} />
+              </div>
+            )}
+            {goal && (
+              <aside className={styles.goal} data-reveal aria-labelledby="about-goal-title">
+                <h3 id="about-goal-title" className={styles.goalTitle}>
+                  {t('about.blocks.goal')}
+                </h3>
+                <Paragraphs text={goal} />
+              </aside>
+            )}
+          </div>
+        )}
 
         {blocks.length > 0 && (
           <div className={styles.blocks}>

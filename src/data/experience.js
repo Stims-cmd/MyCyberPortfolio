@@ -1,10 +1,6 @@
 /**
- * Formation et parcours (timeline). Rien n'est renseigné pour l'instant :
- * ne pas inventer d'école, de diplôme, de date ou d'entreprise.
- *
- * ⚠️ Les entrées `demo: true` sont des DONNÉES FICTIVES DE DÉMONSTRATION,
- * affichées uniquement en développement (`npm run dev`), jamais dans le site
- * compilé. Supprimez-les lorsque le vrai parcours est ajouté.
+ * Formation et parcours (timeline), du plus récent au plus ancien (tri automatique).
+ * Source : CV de Simon DUCHANAUD.
  *
  * Modèle d'une entrée :
  * {
@@ -13,44 +9,148 @@
  *   title: { fr, en, es },           // diplôme ou poste
  *   organization: 'Nom de l’établissement ou de l’entreprise',
  *   location: 'Ville',               // facultatif
- *   start: '2025-09',                // AAAA-MM
- *   end: null,                       // AAAA-MM, ou null = en cours
+ *   start: '2025-09',                // AAAA-MM, ou AAAA si le mois n'est pas connu
+ *   end: null,                       // AAAA-MM ou AAAA ; null = en cours ; = start pour un seul mois
  *   description: { fr, en, es },     // facultatif
- *   modules: [{ fr, en, es }],       // facultatif : modules de cours
+ *   highlights: [{ fr, en, es }],    // facultatif : réalisations (liste à puces)
+ *   modules: [{ fr, en, es }],       // facultatif : modules de cours (liste repliable)
  * }
  */
 export const experience = [
   {
-    id: 'demo-formation-en-cours',
-    demo: true,
+    id: 'guardia-bachelor',
     type: 'education',
     title: {
-      fr: '[Démo] Formation fictive en cours',
-      en: '[Demo] Fictional ongoing programme',
-      es: '[Demo] Formación ficticia en curso',
+      fr: 'Bachelor Informatique & Cybersécurité',
+      en: 'Bachelor in Computer Science & Cybersecurity',
+      es: 'Bachelor en Informática y Ciberseguridad',
     },
-    organization: '[Démo] Établissement fictif',
-    location: '[Démo] Ville',
-    start: '2025-09',
-    end: null,
+    organization: 'Guardia CS',
+    location: 'Lyon',
+    start: '2025',
+    end: '2028',
     description: {
-      fr: 'Entrée de démonstration : vérifie l’affichage d’une formation en cours.',
-      en: 'Demo entry: checks how an ongoing programme is displayed.',
-      es: 'Entrada de demostración: comprueba la visualización de una formación en curso.',
+      fr: 'Formation fondée sur la pédagogie par projet.',
+      en: 'Project-based learning programme.',
+      es: 'Formación basada en la pedagogía por proyectos.',
     },
-    modules: [
-      { fr: '[Démo] Module A', en: '[Demo] Module A', es: '[Demo] Módulo A' },
-      { fr: '[Démo] Module B', en: '[Demo] Module B', es: '[Demo] Módulo B' },
-      { fr: '[Démo] Module C', en: '[Demo] Module C', es: '[Demo] Módulo C' },
+  },
+  {
+    id: 'ens-lyon-freelance-rssi',
+    type: 'experience',
+    title: {
+      fr: 'Prestataire freelance RSSI',
+      en: 'Freelance CISO contractor',
+      es: 'Consultor freelance RSSI (responsable de seguridad)',
+    },
+    organization: 'École Normale Supérieure de Lyon',
+    location: 'Lyon',
+    start: '2026-09',
+    end: '2026-09',
+    description: {
+      fr: 'Mission d’un mois.',
+      en: 'One-month assignment.',
+      es: 'Misión de un mes.',
+    },
+    highlights: [
+      {
+        fr: 'Workflow Shuffle : adresses IP et e-mails issus de MISP comparés aux alertes Graylog',
+        en: 'Shuffle workflow: IP addresses and emails from MISP matched against Graylog alerts',
+        es: 'Workflow de Shuffle: direcciones IP y correos de MISP comparados con las alertas de Graylog',
+      },
+      {
+        fr: 'Production de logs enrichis en cas de correspondance',
+        en: 'Enriched logs produced whenever a match is found',
+        es: 'Generación de logs enriquecidos en caso de coincidencia',
+      },
+      {
+        fr: 'Normalisation de règles Graylog au format ECS',
+        en: 'Graylog rules normalised to the ECS format',
+        es: 'Normalización de reglas de Graylog al formato ECS',
+      },
     ],
   },
   {
-    id: 'demo-experience',
-    demo: true,
+    id: 'ens-lyon-stage-rssi',
     type: 'experience',
-    title: { fr: '[Démo] Expérience fictive', en: '[Demo] Fictional experience', es: '[Demo] Experiencia ficticia' },
-    organization: '[Démo] Entreprise fictive',
-    start: '2025-06',
-    end: '2025-08',
+    title: {
+      fr: 'Stage RSSI — 1re année de Bachelor',
+      en: 'CISO internship — 1st year of Bachelor',
+      es: 'Prácticas de RSSI — 1.er año de Bachelor',
+    },
+    organization: 'École Normale Supérieure de Lyon',
+    location: 'Lyon',
+    start: '2026-05',
+    end: '2026-07',
+    description: {
+      fr: 'Stage de deux mois.',
+      en: 'Two-month internship.',
+      es: 'Prácticas de dos meses.',
+    },
+    highlights: [
+      {
+        fr: 'Normalisation et documentation des règles Graylog (avant / après)',
+        en: 'Normalisation and documentation of Graylog rules (before / after)',
+        es: 'Normalización y documentación de las reglas de Graylog (antes / después)',
+      },
+      {
+        fr: 'Outil d’analyse de logs assisté par IA pour la rédaction de rapports forensic (Qwen 72B via Ollama, en local)',
+        en: 'AI-assisted log analysis tool for writing forensic reports (Qwen 72B via Ollama, run locally)',
+        es: 'Herramienta de análisis de logs asistida por IA para redactar informes forenses (Qwen 72B con Ollama, en local)',
+      },
+      {
+        fr: 'Sensibilisation à la cybersécurité auprès d’utilisateurs du système d’information',
+        en: 'Cybersecurity awareness sessions for information system users',
+        es: 'Sensibilización en ciberseguridad para usuarios del sistema de información',
+      },
+    ],
+  },
+  {
+    id: 'algosecure-stage',
+    type: 'experience',
+    title: {
+      fr: 'Stage Analyste & Développeur Cybersécurité',
+      en: 'Cybersecurity Analyst & Developer internship',
+      es: 'Prácticas de analista y desarrollador de ciberseguridad',
+    },
+    organization: 'Algosecure',
+    location: 'Villeurbanne',
+    start: '2024-07',
+    end: '2024-07',
+    description: {
+      fr: 'Stage volontaire de deux semaines.',
+      en: 'Two-week voluntary internship.',
+      es: 'Prácticas voluntarias de dos semanas.',
+    },
+    highlights: [
+      {
+        fr: 'CTF de recrutement professionnel (pentest web)',
+        en: 'Professional recruitment CTF (web pentesting)',
+        es: 'CTF de selección profesional (pentest web)',
+      },
+      {
+        fr: 'Développement d’un plugin Python',
+        en: 'Development of a Python plugin',
+        es: 'Desarrollo de un plugin en Python',
+      },
+    ],
+  },
+  {
+    id: 'lycee-galilee-bac',
+    type: 'education',
+    title: {
+      fr: 'Baccalauréat STI2D — spécialité SIN',
+      en: 'French technology baccalaureate (STI2D) — Information Systems & Digital',
+      es: 'Bachillerato tecnológico STI2D — especialidad SIN',
+    },
+    organization: 'Lycée Galilée',
+    location: 'Vienne',
+    start: '2022',
+    end: '2025',
+    description: {
+      fr: 'Systèmes d’Information et Numérique. Mention Assez Bien.',
+      en: 'Information Systems and Digital Technology. Passed with honours (mention Assez Bien).',
+      es: 'Sistemas de Información y Digital. Aprobado con mención « Assez Bien » (notable).',
+    },
   },
 ];

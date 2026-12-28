@@ -139,6 +139,7 @@ export function normalizeExperience(list, { includeDemo = isDev } = {}) {
       start: e.start || null,
       end: e.end || null,
       description: asText(e.description),
+      highlights: asArray(e.highlights),
       modules: asArray(e.modules),
     }))
     // Plus récent en premier.

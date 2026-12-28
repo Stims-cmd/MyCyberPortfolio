@@ -15,8 +15,13 @@ function Period({ start, end }) {
     <p className={styles.period}>
       <span className="visually-hidden">{t('timeline.period')} </span>
       {start && <time dateTime={start}>{formatMonth(start, lang)}</time>}
-      {start && ' – '}
-      {end ? <time dateTime={end}>{formatMonth(end, lang)}</time> : t('timeline.present')}
+      {/* Même mois de début et de fin : la date n'est affichée qu'une fois. */}
+      {start !== end && (
+        <>
+          {start && ' – '}
+          {end ? <time dateTime={end}>{formatMonth(end, lang)}</time> : t('timeline.present')}
+        </>
+      )}
     </p>
   );
 }
@@ -26,6 +31,7 @@ function Entry({ entry }) {
   const Icon = ICONS[entry.type];
   const description = l(entry.description);
   const modules = entry.modules.map((m) => l(m)).filter(Boolean);
+  const highlights = entry.highlights.map((h) => l(h)).filter(Boolean);
   const place = [entry.organization, entry.location].filter(Boolean).join(' · ');
 
   return (
@@ -42,6 +48,13 @@ function Entry({ entry }) {
         <h3 className={styles.title}>{l(entry.title)}</h3>
         {place && <p className={styles.place}>{place}</p>}
         {description && <p className={styles.description}>{description}</p>}
+        {highlights.length > 0 && (
+          <ul className={styles.highlights}>
+            {highlights.map((h) => (
+              <li key={h}>{h}</li>
+            ))}
+          </ul>
+        )}
         {modules.length > 0 && (
           <details className={styles.modules}>
             <summary>
