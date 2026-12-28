@@ -2,7 +2,7 @@
 
 Portfolio de Simon DUCHANAUD, étudiant en cybersécurité. Site statique : React et Vite, publié sur GitHub Pages.
 
-> Développement par phases : voir `Claude.md`. Phases 1 à 6 terminées.
+> Développement par phases : voir `Claude.md`. Phases 1 à 7 terminées.
 
 ## Démarrer
 
@@ -56,6 +56,48 @@ GSAP et ScrollTrigger sont chargés à la demande, après le premier affichage, 
 - Pour partager le portfolio dans une langue précise : `https://<compte>.github.io/MyCyberPortfolio/?lang=en` (ou `es`).
 - Un CV par langue est possible : `cv.file: { fr: '…', en: '…', es: '…' }` dans `site.js`.
 
-## Chemin de base GitHub Pages
+## Déploiement sur GitHub Pages
 
-Le site est configuré pour `https://<compte>.github.io/MyCyberPortfolio/` (voir `vite.config.js`). Pour un site utilisateur ou un domaine personnel, compilez avec `BASE_PATH=/ npm run build`.
+Le site est publié automatiquement par GitHub Actions (`.github/workflows/deploy.yml`) à chaque push sur la branche `main`. Aucun secret ni service payant n'est nécessaire.
+
+Adresse : **https://stims-cmd.github.io/MyCyberPortfolio/**
+
+### Configuration (une seule fois)
+
+1. Le dépôt doit être **public** (GitHub Pages gratuit).
+2. Sur GitHub : **Settings → Pages → Build and deployment → Source : « GitHub Actions »**.
+   Si la source est « Deploy from a branch », le site afficherait les fichiers bruts du dépôt au lieu du site compilé.
+3. Pousser sur `main` (ou fusionner une branche dans `main`).
+4. Suivre la publication dans l'onglet **Actions** (environ 1 minute). L'URL apparaît dans le résumé du job `deploy`.
+
+Pour republier sans modification : onglet **Actions → Déploiement GitHub Pages → Run workflow**.
+
+### Ce que fait le workflow
+
+1. Installe Node.js 22 et les dépendances exactes (`npm ci`, à partir de `package-lock.json`).
+2. Compile avec le chemin de base `/<nom-du-dépôt>/` (déduit automatiquement : le site continue de fonctionner si le dépôt est renommé).
+3. Copie `index.html` en `404.html` : une adresse inconnue affiche le portfolio au lieu de la page d'erreur de GitHub.
+4. Publie le dossier `dist/`.
+
+### Vérifier avant de publier
+
+```bash
+npm run build
+npm run preview   # http://localhost:4173/MyCyberPortfolio/ — même chemin que sur GitHub Pages
+```
+
+GitHub Pages distingue les majuscules : `assets/cv/CV.pdf` et `assets/cv/cv.pdf` sont deux fichiers différents. Un fichier qui s'affiche en local (Windows) peut donc être introuvable en ligne si la casse du chemin ne correspond pas.
+
+### Domaine personnel ou site `<compte>.github.io`
+
+Le site est alors servi à la racine :
+
+1. Dans `.github/workflows/deploy.yml`, remplacer `BASE_PATH: /${{ github.event.repository.name }}/` par `BASE_PATH: /`.
+2. Pour un domaine personnel : **Settings → Pages → Custom domain**, puis configurer le DNS comme indiqué par GitHub.
+3. Mettre à jour les URL absolues de `index.html` (`canonical`, `og:url`, `og:image`).
+
+En local : `BASE_PATH=/ npm run build`.
+
+### Aperçu du lien (LinkedIn, messageries)
+
+`index.html` contient les balises Open Graph et l'image `public/og-image.png` (1200 × 630). LinkedIn garde l'aperçu en cache : après une modification, le rafraîchir avec le [Post Inspector](https://www.linkedin.com/post-inspector/).
