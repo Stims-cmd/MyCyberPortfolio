@@ -61,7 +61,11 @@
   "certifications": {
     "rowLabel": "Certifications",
     "issuedBy": "Issued by {issuer}",
-    "issuedOn": "Earned in {date}"
+    "issuedOn": "Earned in {date}",
+    "intro": "The certifications and additional training I have completed, with a verification link when available.",
+    "empty": "Certifications will be added soon.",
+    "verify": "Verify the certification",
+    "expires": "Valid until {date}"
   },
   "projects": {
     "intro": "A selection of projects completed at school, at work or in my spare time. Each one explains in plain words what it was for and which tools were used.",
@@ -93,5 +97,51 @@
     "links": "Links",
     "github": "View the code on GitHub",
     "demoNotice": "Fictional demo project: it will be replaced by a real one."
+  },
+  "about": {
+    "blocks": {
+      "background": "Background",
+      "interests": "Professional interests",
+      "motivation": "What drives me",
+      "approach": "How I see cybersecurity",
+      "qualities": "Strengths and way of working",
+      "goal": "Career goal"
+    }
+  },
+  "skills": {
+    "intro": "An overview of the main areas I work on. The chart places each area on a simple scale; the list details the related tools and concepts.",
+    "chartLabel": "Skills radar chart. Details are available in the list that follows.",
+    "scaleTitle": "How to read the chart",
+    "scaleHint": "The further the shape reaches outwards, the more the area is practised.",
+    "levels": {
+      "0": "Not covered yet",
+      "1": "Discovery",
+      "2": "Basics acquired",
+      "3": "Regular practice",
+      "4": "Autonomous"
+    },
+    "levelHints": {
+      "1": "I have discovered the topic",
+      "2": "I know the basic concepts",
+      "3": "I use it regularly in projects",
+      "4": "I work on it on my own"
+    },
+    "listTitle": "Details by area",
+    "level": "Level: {label}",
+    "notProvided": "Level to be provided",
+    "pending": "Levels will be added soon. Until then, the chart is intentionally left empty.",
+    "itemsEmpty": "Tools and concepts to be specified.",
+    "demoNotice": "Fictional demo values, visible in development only."
+  },
+  "timeline": {
+    "intro": "My studies, training and experience, from most recent to oldest.",
+    "empty": "My background will be detailed soon.",
+    "present": "present",
+    "types": {
+      "education": "Education",
+      "experience": "Experience"
+    },
+    "modules": "Course modules ({count})",
+    "period": "Period"
   }
 }

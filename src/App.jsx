@@ -1,28 +1,15 @@
 import { useI18n } from './hooks/useI18n.jsx';
 import Navbar from './components/Navbar/Navbar.jsx';
 import Hero from './components/Hero/Hero.jsx';
+import Certifications from './components/Certifications/Certifications.jsx';
+import About from './components/About/About.jsx';
 import Projects from './components/Projects/Projects.jsx';
+import Skills from './components/Skills/Skills.jsx';
+import Timeline from './components/Timeline/Timeline.jsx';
 import styles from './App.module.css';
-
-// Sections à construire aux phases suivantes (squelettes provisoires).
-const beforeProjects = [
-  { id: 'certifications', titleKey: 'sections.certifications' },
-  { id: 'about', titleKey: 'sections.about' },
-];
-const afterProjects = [
-  { id: 'skills', titleKey: 'sections.skills' },
-  { id: 'timeline', titleKey: 'sections.timeline' },
-  { id: 'contact', titleKey: 'sections.contact' },
-];
 
 export default function App() {
   const { t } = useI18n();
-  const placeholder = ({ id, titleKey }) => (
-    <section key={id} id={id} className={`container ${styles.section}`} aria-labelledby={`${id}-title`}>
-      <h2 id={`${id}-title`}>{t(titleKey)}</h2>
-      <p className={styles.muted}>{t('common.underConstruction')}</p>
-    </section>
-  );
 
   return (
     <>
@@ -32,9 +19,16 @@ export default function App() {
       <Navbar />
       <main id="content" tabIndex={-1}>
         <Hero />
-        {beforeProjects.map(placeholder)}
+        <Certifications />
+        <About />
         <Projects />
-        {afterProjects.map(placeholder)}
+        <Skills />
+        <Timeline />
+        {/* Contact : squelette provisoire, à construire. */}
+        <section id="contact" className={`container ${styles.section}`} aria-labelledby="contact-title">
+          <h2 id="contact-title">{t('sections.contact')}</h2>
+          <p className={styles.muted}>{t('common.underConstruction')}</p>
+        </section>
       </main>
     </>
   );

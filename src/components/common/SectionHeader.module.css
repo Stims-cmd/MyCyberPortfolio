@@ -1,0 +1,25 @@
+.header {
+  display: grid;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--text-2xl);
+}
+
+.title::after {
+  content: '';
+  display: block;
+  width: 2.5rem;
+  height: 3px;
+  margin-top: var(--space-3);
+  background: var(--color-accent-bg);
+}
+
+.intro {
+  max-width: var(--measure);
+  margin: 0;
+  color: var(--color-text-muted);
+}

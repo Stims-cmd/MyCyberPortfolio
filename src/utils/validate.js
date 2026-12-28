@@ -64,17 +64,18 @@ export function normalizeProjects(list, { includeDemo = isDev } = {}) {
   return uniqueById(normalized, 'Projets');
 }
 
-export function normalizeCertifications(list) {
+export function normalizeCertifications(list, { includeDemo = isDev } = {}) {
   const normalized = asArray(list)
     .filter((c) => {
       if (!c || !c.id || !asText(c.name) || !c.issuer) {
         warn('Certification ignorée (id, nom ou organisme manquant) :', c);
         return false;
       }
-      return true;
+      return includeDemo || !c.demo;
     })
     .map((c) => ({
       id: String(c.id),
+      demo: Boolean(c.demo),
       name: c.name,
       issuer: String(c.issuer),
       logo: typeof c.logo === 'string' && c.logo ? c.logo : null,
@@ -87,32 +88,50 @@ export function normalizeCertifications(list) {
   return uniqueById(normalized, 'Certifications');
 }
 
-export function normalizeSkills(list, max) {
+const asLevel = (value, max, id) => {
+  if (value == null) return null;
+  const n = Number(value);
+  if (Number.isFinite(n) && n >= 0 && n <= max) return n;
+  warn(`Compétence « ${id} » : niveau hors échelle (0–${max}), ignoré.`);
+  return null;
+};
+
+/**
+ * Les valeurs `demo` d'une compétence ne servent qu'en développement, et
+ * uniquement si le vrai niveau n'est pas renseigné. Elles sont alors marquées
+ * `demo: true` pour être signalées comme telles à l'écran.
+ */
+export function normalizeSkills(list, max, { includeDemo = isDev } = {}) {
   const normalized = asArray(list)
     .filter((s) => s && s.id)
     .map((s) => {
-      let level = null;
-      if (s.level != null) {
-        const n = Number(s.level);
-        if (Number.isFinite(n) && n >= 0 && n <= max) level = n;
-        else warn(`Compétence « ${s.id} » : niveau hors échelle (0–${max}), ignoré.`);
-      }
-      return { id: String(s.id), category: s.category ?? s.id, level, items: asArray(s.items) };
+      const id = String(s.id);
+      const level = asLevel(s.level, max, id);
+      const items = asArray(s.items);
+      const useDemo = includeDemo && level == null && items.length === 0 && s.demo;
+      return {
+        id,
+        category: s.category ?? s.id,
+        level: useDemo ? asLevel(s.demo.level, max, id) : level,
+        items: useDemo ? asArray(s.demo.items) : items,
+        demo: Boolean(useDemo),
+      };
     });
   return uniqueById(normalized, 'Compétences');
 }
 
-export function normalizeExperience(list) {
+export function normalizeExperience(list, { includeDemo = isDev } = {}) {
   const normalized = asArray(list)
     .filter((e) => {
       if (!e || !e.id || !asText(e.title)) {
         warn('Entrée de parcours ignorée (id ou titre manquant) :', e);
         return false;
       }
-      return true;
+      return includeDemo || !e.demo;
     })
     .map((e) => ({
       id: String(e.id),
+      demo: Boolean(e.demo),
       type: e.type === 'experience' ? 'experience' : 'education',
       title: e.title,
       organization: e.organization ? String(e.organization) : null,

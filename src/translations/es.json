@@ -61,7 +61,11 @@
   "certifications": {
     "rowLabel": "Certificaciones",
     "issuedBy": "Emitida por {issuer}",
-    "issuedOn": "Obtenida en {date}"
+    "issuedOn": "Obtenida en {date}",
+    "intro": "Las certificaciones y formaciones complementarias que he obtenido, con un enlace de verificación cuando existe.",
+    "empty": "Las certificaciones se añadirán próximamente.",
+    "verify": "Verificar la certificación",
+    "expires": "Válida hasta {date}"
   },
   "projects": {
     "intro": "Una selección de proyectos realizados en clase, en la empresa o en mi tiempo libre. Cada ficha explica de forma sencilla el objetivo y las herramientas utilizadas.",
@@ -93,5 +97,51 @@
     "links": "Enlaces",
     "github": "Ver el código en GitHub",
     "demoNotice": "Proyecto ficticio de demostración: será sustituido por un proyecto real."
+  },
+  "about": {
+    "blocks": {
+      "background": "Trayectoria",
+      "interests": "Intereses profesionales",
+      "motivation": "Lo que me motiva",
+      "approach": "Mi visión de la ciberseguridad",
+      "qualities": "Cualidades y método de trabajo",
+      "goal": "Objetivo profesional"
+    }
+  },
+  "skills": {
+    "intro": "Una visión general de las principales áreas en las que trabajo. El diagrama sitúa cada área en una escala sencilla; la lista detalla las herramientas y nociones asociadas.",
+    "chartLabel": "Diagrama de radar de competencias. El detalle está disponible en la lista siguiente.",
+    "scaleTitle": "Cómo leer el diagrama",
+    "scaleHint": "Cuanto más se extiende la zona hacia el exterior, más se practica el área.",
+    "levels": {
+      "0": "Aún no abordado",
+      "1": "Descubrimiento",
+      "2": "Bases adquiridas",
+      "3": "Práctica regular",
+      "4": "Autonomía"
+    },
+    "levelHints": {
+      "1": "He descubierto el tema",
+      "2": "Conozco las nociones básicas",
+      "3": "Lo utilizo con regularidad en proyectos",
+      "4": "Trabajo en ello de forma autónoma"
+    },
+    "listTitle": "Detalle por área",
+    "level": "Nivel: {label}",
+    "notProvided": "Nivel por indicar",
+    "pending": "Los niveles se indicarán próximamente. Hasta entonces, el diagrama se deja vacío a propósito.",
+    "itemsEmpty": "Herramientas y nociones por precisar.",
+    "demoNotice": "Valores ficticios de demostración, visibles solo en desarrollo."
+  },
+  "timeline": {
+    "intro": "Mis estudios, formaciones y experiencias, de la más reciente a la más antigua.",
+    "empty": "La trayectoria se detallará próximamente.",
+    "present": "actualidad",
+    "types": {
+      "education": "Formación",
+      "experience": "Experiencia"
+    },
+    "modules": "Módulos del curso ({count})",
+    "period": "Periodo"
   }
 }
