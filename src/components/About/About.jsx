@@ -29,9 +29,13 @@ export default function About() {
       <div className={`container ${styles.layout}`}>
         <div className={styles.lead}>
           <SectionHeader id="about-title" title={t('sections.about')} />
-          {intro && <Paragraphs text={intro} className={styles.introText} />}
+          {intro && (
+            <div data-reveal>
+              <Paragraphs text={intro} className={styles.introText} />
+            </div>
+          )}
           {goal && (
-            <div className={styles.goal}>
+            <div className={styles.goal} data-reveal>
               <h3 className={styles.goalTitle}>{t('about.blocks.goal')}</h3>
               <Paragraphs text={goal} />
             </div>
@@ -41,7 +45,7 @@ export default function About() {
         {blocks.length > 0 && (
           <div className={styles.blocks}>
             {blocks.map(({ key, text }, i) => (
-              <article key={key} className={styles.block}>
+              <article key={key} className={styles.block} data-reveal-item>
                 <span className={styles.index} aria-hidden="true">
                   {String(i + 1).padStart(2, '0')}
                 </span>

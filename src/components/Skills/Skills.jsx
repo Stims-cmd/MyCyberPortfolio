@@ -22,7 +22,7 @@ export default function Skills() {
         <SectionHeader id="skills-title" title={t('sections.skills')} intro={t('skills.intro')} />
 
         <div className={styles.layout}>
-          <figure className={styles.figure} aria-label={t('skills.chartLabel')}>
+          <figure className={styles.figure} aria-label={t('skills.chartLabel')} data-reveal>
             {hasDemo && (
               <p className={styles.notice}>
                 <DemoTag />
@@ -59,7 +59,7 @@ export default function Skills() {
               {axes.map((a, i) => {
                 const items = a.items.map((item) => l(item)).filter(Boolean);
                 return (
-                  <li key={a.id} className={styles.item}>
+                  <li key={a.id} className={styles.item} data-reveal-item>
                     <span className={styles.num} aria-hidden="true">
                       {i + 1}
                     </span>

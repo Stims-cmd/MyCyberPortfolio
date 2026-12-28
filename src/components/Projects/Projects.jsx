@@ -1,8 +1,9 @@
-import { useCallback, useId, useMemo, useState } from 'react';
+import { useCallback, useId, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Check, RotateCcw, Search, X } from 'lucide-react';
 import { categories, categoriesById, projects } from '../../data/index.js';
 import { useI18n } from '../../hooks/useI18n.jsx';
 import { filterProjects } from '../../utils/search.js';
+import { getMotion } from '../../utils/motion.js';
 import ProjectCard from '../ProjectCard/ProjectCard.jsx';
 import ProjectModal from '../ProjectModal/ProjectModal.jsx';
 import styles from './Projects.module.css';
@@ -46,6 +47,26 @@ export default function Projects() {
   };
   const hasFilters = query.trim() !== '' || selected.length > 0;
 
+  // Transition des filtres : seules les cartes qui apparaissent sont animées.
+  const gridRef = useRef(null);
+  const shownIds = useRef(null);
+  useLayoutEffect(() => {
+    const previous = shownIds.current;
+    shownIds.current = new Set(visible.map((p) => p.id));
+    const motion = getMotion();
+    if (!previous || !gridRef.current || !motion) return;
+    const entering = [...gridRef.current.querySelectorAll('[data-project]')].filter(
+      (el) => !previous.has(el.dataset.project),
+    );
+    if (entering.length) {
+      motion.gsap.fromTo(
+        entering,
+        { autoAlpha: 0, y: 12 },
+        { autoAlpha: 1, y: 0, duration: 0.35, stagger: 0.04, ease: 'power2.out', overwrite: true },
+      );
+    }
+  }, [visible]);
+
   const open = useCallback((project, trigger) => setOpened({ project, trigger }), []);
   const close = useCallback(() => setOpened(null), []);
 
@@ -54,7 +75,7 @@ export default function Projects() {
       {/* Galerie sombre dans les deux thèmes : on y force les tokens du thème sombre. */}
       <section id="projects" className={styles.projects} data-theme="dark" aria-labelledby="projects-title">
         <div className="container">
-          <header className={styles.header}>
+          <header className={styles.header} data-reveal>
             <h2 id="projects-title" className={styles.title}>
               {t('sections.projects')}
             </h2>
@@ -65,7 +86,7 @@ export default function Projects() {
             <p className={styles.empty}>{t('projects.noProjects')}</p>
           ) : (
             <>
-              <div className={styles.toolbar} role="search">
+              <div className={styles.toolbar} role="search" data-reveal>
                 <div className={styles.search}>
                   <label htmlFor={searchId} className="visually-hidden">
                     {t('projects.searchLabel')}
@@ -90,7 +111,7 @@ export default function Projects() {
                 </div>
               </div>
 
-              <div className={styles.filters} role="group" aria-label={t('projects.filterLabel')}>
+              <div className={styles.filters} role="group" aria-label={t('projects.filterLabel')} data-reveal>
                 <button
                   type="button"
                   className={styles.chip}
@@ -132,9 +153,9 @@ export default function Projects() {
               </div>
 
               {visible.length > 0 ? (
-                <ul className={styles.grid}>
+                <ul className={styles.grid} ref={gridRef}>
                   {visible.map((p) => (
-                    <li key={p.id} className={styles.item}>
+                    <li key={p.id} data-reveal-item data-project={p.id}>
                       <ProjectCard project={p} onOpen={open} />
                     </li>
                   ))}

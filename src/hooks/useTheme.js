@@ -1,6 +1,16 @@
 import { useCallback, useEffect, useState } from 'react';
 
 const STORAGE_KEY = 'sd-theme';
+const SWITCH_CLASS = 'theme-switching'; // transitions de couleurs, voir global.css
+let switchTimer = 0;
+
+/** Active brièvement les transitions de couleurs pendant le changement de thème. */
+function animateSwitch() {
+  const root = document.documentElement;
+  root.classList.add(SWITCH_CLASS);
+  clearTimeout(switchTimer);
+  switchTimer = setTimeout(() => root.classList.remove(SWITCH_CLASS), 400);
+}
 const media = () => window.matchMedia('(prefers-color-scheme: dark)');
 
 function readStored() {
@@ -34,6 +44,7 @@ export function useTheme() {
 
   const toggleTheme = useCallback(() => {
     const next = theme === 'dark' ? 'light' : 'dark';
+    animateSwitch();
     setStored(next);
     try {
       localStorage.setItem(STORAGE_KEY, next);

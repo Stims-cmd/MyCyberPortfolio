@@ -29,7 +29,7 @@ function Entry({ entry }) {
   const place = [entry.organization, entry.location].filter(Boolean).join(' · ');
 
   return (
-    <li className={styles.entry}>
+    <li className={styles.entry} data-reveal-item>
       <span className={styles.marker} aria-hidden="true">
         <Icon size={16} />
       </span>

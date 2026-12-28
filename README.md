@@ -2,7 +2,7 @@
 
 Portfolio de Simon DUCHANAUD, étudiant en cybersécurité. Site statique : React et Vite, publié sur GitHub Pages.
 
-> Développement par phases : voir `Claude.md`. Phases 1 à 5 terminées.
+> Développement par phases : voir `Claude.md`. Phases 1 à 6 terminées.
 
 ## Démarrer
 
@@ -31,6 +31,22 @@ Aucun composant n'est à modifier pour mettre à jour le contenu :
 - Une valeur à `null` signifie que l'information n'a pas encore été fournie : l'élément est simplement masqué.
 - Les fichiers (photo, CV, logos, images de projets) vont dans `public/assets/…`. Ils sont référencés sans `/` initial, par exemple `assets/cv/CV.pdf`. **Respectez la casse exacte** : GitHub Pages distingue les majuscules des minuscules.
 - Les projets `demo: true` ne s'affichent qu'en développement. Ils sont exclus du site compilé.
+
+## Images : recommandations
+
+Les images sont servies telles quelles (pas de traitement au build). Pour un site rapide :
+
+| Image | Format | Dimensions conseillées | Poids visé |
+| --- | --- | --- | --- |
+| Portrait (`assets/profile/`) | WebP (ou JPEG) | 900 × 1100 px environ | < 150 ko |
+| Projets (`assets/projects/`) | WebP | 1280 × 800 px (ratio 16:10) | < 200 ko |
+| Logos de certification | SVG, sinon PNG/WebP | 160 × 160 px | < 30 ko |
+
+Conversion possible avec [Squoosh](https://squoosh.app) (gratuit, dans le navigateur). Les images sont chargées en différé (`loading="lazy"`), sauf dans la modale ouverte.
+
+## Animations
+
+GSAP et ScrollTrigger sont chargés à la demande, après le premier affichage, et jamais si le visiteur a activé « réduire les animations », le mode économie de données, ou sur un appareil peu puissant. Les animations se déclarent dans le HTML avec `data-reveal` (un élément) ou `data-reveal-item` (éléments en cascade) ; voir `src/hooks/useScrollAnimations.js`. Le contenu reste visible si elles ne se lancent pas.
 
 ## Langues (FR / EN / ES)
 

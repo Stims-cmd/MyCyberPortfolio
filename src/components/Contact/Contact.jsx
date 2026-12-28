@@ -84,7 +84,7 @@ export default function Contact() {
           <SectionHeader id="contact-title" title={t('sections.contact')} intro={t('contact.intro')} />
 
           {email && (
-            <div className={styles.email}>
+            <div className={styles.email} data-reveal>
               <p className={styles.emailLabel}>{t('contact.emailLabel')}</p>
               <a className={styles.emailLink} href={mailto}>
                 {email}
@@ -106,7 +106,7 @@ export default function Contact() {
           {socialLinks.length > 0 && (
             <ul className={styles.channels}>
               {socialLinks.map(({ key, url, Icon }) => (
-                <li key={key}>
+                <li key={key} data-reveal-item>
                   <a className={styles.channel} href={url} target="_blank" rel="noopener noreferrer">
                     <span className={styles.channelIcon}>
                       <Icon size={22} />

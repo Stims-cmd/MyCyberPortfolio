@@ -1,4 +1,5 @@
 import { useI18n } from './hooks/useI18n.jsx';
+import { useScrollAnimations } from './hooks/useScrollAnimations.js';
 import Navbar from './components/Navbar/Navbar.jsx';
 import Hero from './components/Hero/Hero.jsx';
 import Certifications from './components/Certifications/Certifications.jsx';
@@ -12,6 +13,7 @@ import Footer from './components/Footer/Footer.jsx';
 // L'ordre des sections doit rester cohérent avec NAV_ITEMS (Navbar.jsx).
 export default function App() {
   const { t } = useI18n();
+  useScrollAnimations();
 
   return (
     <>

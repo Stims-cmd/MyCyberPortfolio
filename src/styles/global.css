@@ -75,6 +75,24 @@ button {
   border: 0;
 }
 
+/*
+ * Changement de thème : transition sobre des couleurs, uniquement pendant le
+ * basculement (classe ajoutée par useTheme), pour ne pas ralentir le reste.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .theme-switching,
+  .theme-switching *,
+  .theme-switching *::before,
+  .theme-switching *::after {
+    transition:
+      background-color 300ms var(--ease),
+      color 300ms var(--ease),
+      border-color 300ms var(--ease),
+      fill 300ms var(--ease),
+      stroke 300ms var(--ease) !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -113,4 +131,14 @@ button {
 
 .skip-link:focus {
   transform: none;
+}
+
+/* Impression : tout le contenu est affiché, même s'il n'a pas encore été animé. */
+@media print {
+  [data-reveal],
+  [data-reveal-item] {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+  }
 }

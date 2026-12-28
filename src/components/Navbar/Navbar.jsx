@@ -21,10 +21,11 @@ function LanguageSwitcher({ className }) {
           type="button"
           lang={code}
           aria-pressed={lang === code}
-          aria-label={t(`languages.${code}`)}
           onClick={() => setLang(code)}
         >
+          {/* Nom accessible « FR – Français » : il contient le texte visible (WCAG 2.5.3). */}
           {code.toUpperCase()}
+          <span className="visually-hidden"> – {t(`languages.${code}`)}</span>
         </button>
       ))}
     </div>
@@ -94,11 +95,12 @@ export default function Navbar() {
     <header className={`${styles.header} ${open ? styles.open : scrolled ? styles.scrolled : ''}`}>
       <div className={styles.inner}>
         <div className={styles.brand}>
-          <a href="#home" className={styles.monogram} aria-label={t('nav.homeLink', { name: site.name })}>
-            <span aria-hidden="true">
+          <a href="#home" className={styles.monogram}>
+            <span>
               {site.monogram}
-              <span className={styles.dot} />
+              <span className={styles.dot} aria-hidden="true" />
             </span>
+            <span className="visually-hidden"> – {t('nav.homeLink', { name: site.name })}</span>
           </a>
           <CvButton variant="compact" />
         </div>

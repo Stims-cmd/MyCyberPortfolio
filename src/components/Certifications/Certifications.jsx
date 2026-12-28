@@ -24,7 +24,7 @@ function CertificationCard({ cert }) {
   const description = l(cert.description);
 
   return (
-    <li className={styles.card}>
+    <li className={styles.card} data-reveal-item>
       <div className={styles.logo} aria-hidden="true">
         {logo ? (
           <img src={logo} alt="" width="56" height="56" loading="lazy" decoding="async" />
