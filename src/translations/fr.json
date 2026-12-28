@@ -135,12 +135,13 @@
     "demoNotice": "Valeurs fictives de démonstration, visibles uniquement en développement."
   },
   "timeline": {
-    "intro": "Mes études, formations et expériences, de la plus récente à la plus ancienne.",
+    "intro": "Mes études, expériences et compétitions, de la plus récente à la plus ancienne.",
     "empty": "Le parcours sera détaillé prochainement.",
     "present": "aujourd’hui",
     "types": {
       "education": "Formation",
-      "experience": "Expérience"
+      "experience": "Expérience",
+      "achievement": "Compétition"
     },
     "modules": "Modules de cours ({count})",
     "period": "Période :"

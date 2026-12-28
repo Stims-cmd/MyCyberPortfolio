@@ -1,4 +1,4 @@
-import { BriefcaseBusiness, ChevronDown, GraduationCap } from 'lucide-react';
+import { BriefcaseBusiness, ChevronDown, GraduationCap, Trophy } from 'lucide-react';
 import { experience } from '../../data/index.js';
 import { useI18n } from '../../hooks/useI18n.jsx';
 import { formatMonth } from '../../utils/localize.js';
@@ -6,7 +6,7 @@ import SectionHeader from '../common/SectionHeader.jsx';
 import DemoTag from '../common/DemoTag.jsx';
 import styles from './Timeline.module.css';
 
-const ICONS = { education: GraduationCap, experience: BriefcaseBusiness };
+const ICONS = { education: GraduationCap, experience: BriefcaseBusiness, achievement: Trophy };
 
 function Period({ start, end }) {
   const { t, lang } = useI18n();

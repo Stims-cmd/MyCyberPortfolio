@@ -5,7 +5,7 @@
  * Modèle d'une entrée :
  * {
  *   id: 'identifiant-stable',
- *   type: 'education',               // 'education' | 'experience'
+ *   type: 'education',               // 'education' | 'experience' | 'achievement' (compétition, distinction)
  *   title: { fr, en, es },           // diplôme ou poste
  *   organization: 'Nom de l’établissement ou de l’entreprise',
  *   location: 'Ville',               // facultatif
@@ -134,6 +134,23 @@ export const experience = [
         es: 'Desarrollo de un plugin en Python',
       },
     ],
+  },
+  {
+    id: 'csaw-2024',
+    type: 'achievement',
+    title: {
+      fr: 'Compétition de cybersécurité CSAW’24',
+      en: 'CSAW’24 cybersecurity competition',
+      es: 'Competición de ciberseguridad CSAW’24',
+    },
+    organization: 'CSAW',
+    start: '2024',
+    end: '2024',
+    description: {
+      fr: 'Classé 15ᵉ sur 890.',
+      en: 'Ranked 15th out of 890.',
+      es: 'Clasificado en el puesto 15 de 890.',
+    },
   },
   {
     id: 'lycee-galilee-bac',

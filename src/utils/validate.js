@@ -135,7 +135,7 @@ export function normalizeExperience(list, { includeDemo = isDev } = {}) {
     .map((e) => ({
       id: String(e.id),
       demo: Boolean(e.demo),
-      type: e.type === 'experience' ? 'experience' : 'education',
+      type: ['experience', 'achievement'].includes(e.type) ? e.type : 'education',
       title: e.title,
       organization: e.organization ? String(e.organization) : null,
       location: e.location ? String(e.location) : null,
