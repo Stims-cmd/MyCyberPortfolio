@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "title": "Simon DUCHANAUD — Estudiante de ciberseguridad",
+    "description": "Portafolio de Simon DUCHANAUD, estudiante de ciberseguridad."
+  },
+  "nav": {
+    "label": "Navegación principal",
+    "home": "Inicio",
+    "projects": "Proyectos",
+    "about": "Sobre mí",
+    "skills": "Competencias",
+    "contact": "Contacto"
+  },
+  "sections": {
+    "certifications": "Certificaciones",
+    "about": "Sobre mí",
+    "projects": "Proyectos",
+    "skills": "Competencias",
+    "timeline": "Formación y trayectoria",
+    "contact": "Contacto"
+  },
+  "origins": {
+    "pro": "Pro",
+    "perso": "Personal",
+    "ecole": "Escuela"
+  },
+  "common": {
+    "underConstruction": "Sección en construcción.",
+    "demoData": "Datos de demostración"
+  }
+}

@@ -1,0 +1,52 @@
+/*
+ * Tokens de design. Base posée en Phase 1, affinée en Phase 2.
+ * Les composants utilisent uniquement les variables sémantiques (--color-*),
+ * jamais directement la palette brute.
+ */
+:root {
+  /* Palette brute */
+  --magenta: #d4145a;
+  --ink: #111116;
+  --ink-2: #191b2a;
+  --paper: #f0f0ee;
+  --grey: #92929a;
+
+  /* Typographie */
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  /* Espacements, rayons, mise en page */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --space-6: 4rem;
+  --space-7: 6rem;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --container: 72rem;
+}
+
+/* Thème clair */
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --color-bg: var(--paper);
+  --color-surface: #ffffff;
+  --color-text: var(--ink);
+  --color-text-muted: #5c5c66; /* gris assombri : contraste AA sur fond clair */
+  --color-accent: #b8104d; /* magenta légèrement assombri pour le texte sur clair */
+  --color-border: #d9d9d6;
+}
+
+/* Thème sombre */
+[data-theme='dark'] {
+  color-scheme: dark;
+  --color-bg: var(--ink);
+  --color-surface: var(--ink-2);
+  --color-text: var(--paper);
+  --color-text-muted: var(--grey);
+  --color-accent: #e83a78; /* magenta éclairci pour le contraste sur sombre */
+  --color-border: #2a2d40;
+}
