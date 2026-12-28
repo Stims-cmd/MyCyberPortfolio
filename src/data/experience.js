@@ -74,18 +74,18 @@ export const experience = [
     id: 'ens-lyon-stage-rssi',
     type: 'experience',
     title: {
-      fr: 'Stage RSSI — 1re année de Bachelor',
-      en: 'CISO internship — 1st year of Bachelor',
-      es: 'Prácticas de RSSI — 1.er año de Bachelor',
+      fr: 'Stage auprès d’un RSSI',
+      en: 'Internship alongside a CISO',
+      es: 'Prácticas junto a un RSSI (responsable de seguridad)',
     },
     organization: 'École Normale Supérieure de Lyon',
     location: 'Lyon',
     start: '2026-05',
     end: '2026-07',
     description: {
-      fr: 'Stage de deux mois.',
-      en: 'Two-month internship.',
-      es: 'Prácticas de dos meses.',
+      fr: 'Stage de deux mois, en 1re année de Bachelor.',
+      en: 'Two-month internship, during the 1st year of my Bachelor’s.',
+      es: 'Prácticas de dos meses, durante el 1.er año del Bachelor.',
     },
     highlights: [
       {

@@ -83,7 +83,10 @@ export function normalizeCertifications(list, { includeDemo = isDev } = {}) {
       expires: c.expires || null,
       verifyUrl: asUrl(c.verifyUrl),
       description: asText(c.description),
-      featured: c.featured !== false,
+      status: c.status === 'preparing' ? 'preparing' : 'obtained',
+      target: c.target || null,
+      // Seules les certifications obtenues peuvent figurer sous le hero.
+      featured: c.featured !== false && c.status !== 'preparing',
     }));
   return uniqueById(normalized, 'Certifications');
 }

@@ -61,10 +61,12 @@
     "rowLabel": "Certificaciones",
     "issuedBy": "Emitida por {issuer}",
     "issuedOn": "Obtenida en {date}",
-    "intro": "Las certificaciones y formaciones complementarias que he obtenido, con un enlace de verificación cuando existe.",
+    "intro": "Mis certificaciones, obtenidas o en preparación, con un enlace de verificación cuando existe.",
     "empty": "Las certificaciones se añadirán próximamente.",
     "verify": "Verificar la certificación",
-    "expires": "Válida hasta {date}"
+    "expires": "Válida hasta {date}",
+    "preparing": "En preparación",
+    "target": "Objetivo: {date}"
   },
   "projects": {
     "intro": "Una selección de proyectos realizados en clase, en la empresa o en mi tiempo libre. Cada ficha explica de forma sencilla el objetivo y las herramientas utilizadas.",

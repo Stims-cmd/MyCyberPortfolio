@@ -1,10 +1,6 @@
 /**
  * Certifications et formations complémentaires.
- * Aucune vraie certification n'est renseignée pour l'instant : ne pas en inventer.
- *
- * ⚠️ Les entrées `demo: true` sont des DONNÉES FICTIVES DE DÉMONSTRATION,
- * affichées uniquement en développement (`npm run dev`), jamais dans le site
- * compilé. Supprimez-les lorsque les vraies certifications sont ajoutées.
+ * Ne jamais inventer de certification.
  *
  * Modèle (seuls id, name et issuer sont obligatoires) :
  * {
@@ -16,32 +12,25 @@
  *   expires: null,                          // facultatif, AAAA-MM
  *   verifyUrl: 'https://...',               // facultatif
  *   description: { fr, en, es },            // facultatif
- *   featured: true,                         // affiché sous le hero
+ *   featured: true,                         // affiché sous le hero (certifications obtenues uniquement)
+ *   status: 'obtained',                     // 'obtained' (défaut) | 'preparing' (en cours de préparation)
+ *   target: '2027-02',                      // facultatif, AAAA-MM : date visée si 'preparing'
  * }
+ *
+ * Une fois une certification obtenue : passer `status` à 'obtained' (ou le
+ * supprimer), renseigner `issued`, le logo et le lien de vérification.
  */
 export const certifications = [
   {
-    id: 'demo-certification',
-    demo: true,
-    name: {
-      fr: '[Démo] Certification fictive',
-      en: '[Demo] Fictional certification',
-      es: '[Demo] Certificación ficticia',
-    },
-    issuer: '[Démo] Organisme fictif',
-    issued: '2026-06',
+    id: 'stormshield-csna',
+    name: 'CSNA — Certified Stormshield Network Administrator',
+    issuer: 'Stormshield',
+    status: 'preparing',
+    target: '2027-02',
     description: {
-      fr: 'Entrée de démonstration : vérifie l’affichage d’une certification complète.',
-      en: 'Demo entry: checks how a complete certification is displayed.',
-      es: 'Entrada de demostración: comprueba la visualización de una certificación completa.',
+      fr: 'Certification réseau consacrée à l’administration des pare-feux Stormshield.',
+      en: 'Network certification covering the administration of Stormshield firewalls.',
+      es: 'Certificación de redes dedicada a la administración de los cortafuegos Stormshield.',
     },
-    verifyUrl: 'https://example.com/demo-verification',
-  },
-  {
-    id: 'demo-certification-minimale',
-    demo: true,
-    name: '[Démo] Certification minimale',
-    issuer: '[Démo] Organisme fictif',
-    featured: false,
   },
 ];

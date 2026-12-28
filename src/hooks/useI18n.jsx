@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { site } from '../config/site.js';
-import { FALLBACK_LANGUAGE, getPath, interpolate, localize } from '../utils/localize.js';
+import { FALLBACK_LANGUAGE, frenchSpacing, getPath, interpolate, localize } from '../utils/localize.js';
 import fr from '../translations/fr.json';
 import en from '../translations/en.json';
 import es from '../translations/es.json';
@@ -67,13 +67,20 @@ export function I18nProvider({ children }) {
         value = getPath(dictionaries[FALLBACK_LANGUAGE], key);
         if (import.meta.env.DEV) console.warn(`[i18n] clé manquante en « ${lang} » : ${key}`);
       }
-      return interpolate(value ?? key, vars);
+      const text = interpolate(value ?? key, vars);
+      return lang === 'fr' ? frenchSpacing(text) : text;
     },
     [lang],
   );
 
   /** l(champ) : contenu de données traduit ({ fr, en, es }). */
-  const l = useCallback((value, fallback) => localize(value, lang, fallback), [lang]);
+  const l = useCallback(
+    (value, fallback) => {
+      const text = localize(value, lang, fallback);
+      return lang === 'fr' ? frenchSpacing(text) : text;
+    },
+    [lang],
+  );
 
   useEffect(() => {
     document.documentElement.lang = lang;

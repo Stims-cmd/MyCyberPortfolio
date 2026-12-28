@@ -17,6 +17,19 @@ export function localize(value, lang, fallback = '') {
   return fallback;
 }
 
+/**
+ * Typographie française : remplace l'espace ordinaire avant : ; ! ? » et
+ * après « par une espace fine insécable, pour éviter un retour à la ligne
+ * malvenu (« web\n: audit »). Appliqué uniquement aux textes en français.
+ */
+export function frenchSpacing(value) {
+  if (typeof value === 'string') {
+    return value.replace(/ ([:;!?»])/g, '\u202F$1').replace(/« /g, '«\u202F');
+  }
+  if (Array.isArray(value)) return value.map(frenchSpacing);
+  return value;
+}
+
 /** Lit une clé pointée ('nav.projects') dans un dictionnaire imbriqué. */
 export function getPath(dict, key) {
   return key.split('.').reduce((acc, part) => (acc == null ? undefined : acc[part]), dict);

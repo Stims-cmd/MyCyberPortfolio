@@ -34,9 +34,13 @@ function CertificationCard({ cert }) {
       </div>
       <div className={styles.body}>
         {cert.demo && <DemoTag />}
+        {cert.status === 'preparing' && <span className={styles.status}>{t('certifications.preparing')}</span>}
         <h3 className={styles.name}>{name}</h3>
         <p className={styles.issuer}>{t('certifications.issuedBy', { issuer: cert.issuer })}</p>
-        {(cert.issued || cert.expires) && (
+        {cert.status === 'preparing' && cert.target && (
+          <p className={styles.dates}>{t('certifications.target', { date: formatMonth(cert.target, lang) })}</p>
+        )}
+        {cert.status !== 'preparing' && (cert.issued || cert.expires) && (
           <p className={styles.dates}>
             {cert.issued && <span>{t('certifications.issuedOn', { date: formatMonth(cert.issued, lang) })}</span>}
             {cert.expires && <span>{t('certifications.expires', { date: formatMonth(cert.expires, lang) })}</span>}

@@ -61,10 +61,12 @@
     "rowLabel": "Certifications",
     "issuedBy": "Issued by {issuer}",
     "issuedOn": "Earned in {date}",
-    "intro": "The certifications and additional training I have completed, with a verification link when available.",
+    "intro": "My certifications, completed or in preparation, with a verification link when available.",
     "empty": "Certifications will be added soon.",
     "verify": "Verify the certification",
-    "expires": "Valid until {date}"
+    "expires": "Valid until {date}",
+    "preparing": "In preparation",
+    "target": "Target: {date}"
   },
   "projects": {
     "intro": "A selection of projects completed at school, at work or in my spare time. Each one explains in plain words what it was for and which tools were used.",

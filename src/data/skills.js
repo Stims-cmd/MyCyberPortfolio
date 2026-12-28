@@ -8,7 +8,7 @@
  * `items` : liste textuelle accessible des compétences de la thématique
  * (outils, notions), affichée à côté du radar. Chaîne simple ou { fr, en, es }.
  *
- * Outils : repris du CV. Niveaux : à renseigner par Simon (aucun niveau inventé).
+ * Outils : repris du CV et des projets. Niveaux : à renseigner par Simon (aucun niveau inventé).
  */
 export const scale = {
   max: 4,
@@ -20,6 +20,6 @@ export const skills = [
   { id: 'soc', category: 'soc', level: null, items: ['Graylog', 'Shuffle', 'MISP', 'Wazuh', 'Centreon'] },
   { id: 'pentest', category: 'pentest', level: null, items: ['Nmap', 'Burp Suite', 'Root-Me', 'CTF'] },
   { id: 'ai', category: 'ai', level: null, items: [{ fr: 'Ollama (LLM en local)', en: 'Ollama (local LLM)', es: 'Ollama (LLM en local)' }] },
-  { id: 'systems', category: 'systems', level: null, items: ['Windows Server', 'Active Directory'] },
-  { id: 'cloud', category: 'cloud', level: null, items: [] },
+  { id: 'systems', category: 'systems', level: null, items: ['Windows Server', 'Active Directory', 'Linux (Debian, AlmaLinux)'] },
+  { id: 'cloud', category: 'cloud', level: null, items: ['Ansible', 'Git'] },
 ];
