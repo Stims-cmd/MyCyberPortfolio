@@ -8,7 +8,8 @@
  * `items` : liste textuelle accessible des compétences de la thématique
  * (outils, notions), affichée à côté du radar. Chaîne simple ou { fr, en, es }.
  *
- * Outils : repris du CV et des projets. Niveaux : à renseigner par Simon (aucun niveau inventé).
+ * Outils : repris du CV et des projets. Niveaux : estimation volontairement basse
+ * à partir des projets réalisés (déc. 2026), validée par Simon ; à ajuster librement.
  */
 export const scale = {
   max: 4,
@@ -16,10 +17,10 @@ export const scale = {
 };
 
 export const skills = [
-  { id: 'network', category: 'network', level: null, items: ['OPNsense', 'VLAN', 'DNS / DHCP', 'Wireshark'] },
-  { id: 'soc', category: 'soc', level: null, items: ['Graylog', 'Shuffle', 'MISP', 'Wazuh', 'Centreon'] },
-  { id: 'pentest', category: 'pentest', level: null, items: ['Nmap', 'Burp Suite', 'Root-Me', 'CTF'] },
-  { id: 'ai', category: 'ai', level: null, items: [{ fr: 'Ollama (LLM en local)', en: 'Ollama (local LLM)', es: 'Ollama (LLM en local)' }] },
-  { id: 'systems', category: 'systems', level: null, items: ['Windows Server', 'Active Directory', 'Linux (Debian, AlmaLinux)'] },
-  { id: 'cloud', category: 'cloud', level: null, items: ['Ansible', 'Git'] },
+  { id: 'network', category: 'network', level: 2, items: ['OPNsense', 'VLAN', 'DNS / DHCP', 'Wireshark'] },
+  { id: 'soc', category: 'soc', level: 3, items: ['Graylog', 'Shuffle', 'MISP', 'Wazuh', 'Centreon', 'OpenSearch'] },
+  { id: 'pentest', category: 'pentest', level: 2, items: ['Nmap', 'Burp Suite', 'Kali Linux', 'OSINT', 'Root-Me', 'CTF'] },
+  { id: 'ai', category: 'ai', level: 1, items: [{ fr: 'Ollama (LLM en local)', en: 'Ollama (local LLM)', es: 'Ollama (LLM en local)' }] },
+  { id: 'systems', category: 'systems', level: 2, items: ['Windows Server', 'Active Directory', 'Linux (Debian, AlmaLinux)'] },
+  { id: 'cloud', category: 'cloud', level: 1, items: ['Docker', 'GitHub Actions', 'Ansible', 'Git'] },
 ];

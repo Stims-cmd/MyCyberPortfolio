@@ -24,6 +24,135 @@
  */
 export const projects = [
   {
+    id: 'infrastructure-audit-isr',
+    category: 'network',
+    origin: 'ecole',
+    title: {
+      fr: 'Audit et sécurisation d’une infrastructure client',
+      en: 'Auditing and securing a client infrastructure',
+      es: 'Auditoría y protección de la infraestructura de un cliente',
+    },
+    summary: {
+      fr: 'Dans une mise en situation client, auditer une infrastructure informatique, identifier ses failles puis la reconstruire de façon plus fiable et mieux sécurisée.',
+      en: 'In a simulated client engagement, auditing an IT infrastructure, identifying its weaknesses, then rebuilding it to be more reliable and secure.',
+      es: 'En una simulación con un cliente, auditar una infraestructura informática, identificar sus fallos y reconstruirla de forma más fiable y segura.',
+    },
+    presentation: {
+      fr: `Projet réalisé dans le cadre du module « Techniques avancées de sécurisation ISR et automatisation » à Guardia.
+
+Dans une mise en situation de prestataire informatique, j’ai conçu une méthode d’audit et un modèle de rapport technique, puis analysé les systèmes et services réseau existants du client pour repérer les dysfonctionnements et les risques de sécurité.
+
+J’ai ensuite conçu et configuré une infrastructure adaptée à ses besoins (annuaire Active Directory, services DNS et DHCP, serveurs Windows et Linux), en appliquant les bonnes pratiques de sécurisation et en automatisant une partie de la configuration avec Ansible.`,
+      en: `Project carried out as part of the “Advanced security techniques and automation” module (infrastructure, systems and networks) at Guardia.
+
+Acting as an IT service provider, I designed an audit method and a technical report template, then analysed the client’s existing systems and network services to identify malfunctions and security risks.
+
+I then designed and configured an infrastructure suited to the client’s needs (Active Directory, DNS and DHCP services, Windows and Linux servers), applying security best practices and automating part of the configuration with Ansible.`,
+      es: `Proyecto realizado en el marco del módulo «Técnicas avanzadas de protección y automatización» (infraestructuras, sistemas y redes) en Guardia.
+
+En una simulación como proveedor de servicios informáticos, diseñé un método de auditoría y una plantilla de informe técnico, y analicé los sistemas y servicios de red existentes del cliente para detectar disfunciones y riesgos de seguridad.
+
+Después diseñé y configuré una infraestructura adaptada a sus necesidades (Active Directory, servicios DNS y DHCP, servidores Windows y Linux), aplicando buenas prácticas de seguridad y automatizando parte de la configuración con Ansible.`,
+    },
+    objectives: {
+      fr: [
+        'Concevoir une méthodologie d’audit et un modèle de rapport technique',
+        'Analyser l’existant et identifier les risques de sécurité',
+        'Concevoir une infrastructure adaptée aux besoins du client',
+        'Déployer les services essentiels (Active Directory, DNS, DHCP)',
+        'Appliquer les bonnes pratiques de sécurisation et automatiser la configuration',
+      ],
+      en: [
+        'Design an audit methodology and a technical report template',
+        'Analyse the existing setup and identify security risks',
+        'Design an infrastructure suited to the client’s needs',
+        'Deploy core services (Active Directory, DNS, DHCP)',
+        'Apply security best practices and automate configuration',
+      ],
+      es: [
+        'Diseñar una metodología de auditoría y una plantilla de informe técnico',
+        'Analizar la situación existente e identificar los riesgos de seguridad',
+        'Diseñar una infraestructura adaptada a las necesidades del cliente',
+        'Desplegar los servicios esenciales (Active Directory, DNS, DHCP)',
+        'Aplicar buenas prácticas de seguridad y automatizar la configuración',
+      ],
+    },
+    tools: ['Active Directory', 'Windows Server', 'Linux', 'DNS', 'DHCP', 'Ansible'],
+    keywords: [
+      'audit d’infrastructure',
+      'administration systèmes',
+      'administration réseau',
+      'sécurité des infrastructures',
+      'analyse des besoins',
+      'documentation technique',
+      'automatisation',
+    ],
+  },
+  {
+    id: 'supervision-isr',
+    category: 'soc',
+    origin: 'ecole',
+    title: {
+      fr: 'Supervision multi-sites et sondes sur mesure',
+      en: 'Multi-site monitoring and custom probes',
+      es: 'Supervisión multisede y sondas a medida',
+    },
+    summary: {
+      fr: 'Mettre en place un outil qui surveille en continu l’état des serveurs et du réseau de plusieurs sites, avec des sondes adaptées aux besoins.',
+      en: 'Setting up a tool that continuously monitors the health of servers and networks across several sites, with probes tailored to specific needs.',
+      es: 'Implantar una herramienta que vigila de forma continua el estado de los servidores y de la red de varias sedes, con sondas adaptadas a las necesidades.',
+    },
+    presentation: {
+      fr: `Projet réalisé dans le cadre du module « Techniques avancées de supervision & surveillance ISR » à Guardia.
+
+La supervision permet de savoir en temps réel si les serveurs et le réseau fonctionnent correctement, et d’être alerté avant qu’un problème ne gêne les utilisateurs. J’ai installé et configuré une solution centralisée, Centreon, pour collecter et afficher les indicateurs essentiels (processeur, mémoire, réseau) de plusieurs sites.
+
+J’ai ensuite développé et déployé des sondes sur mesure pour surveiller des besoins spécifiques, puis configuré l’authentification et les droits d’accès à la plateforme.`,
+      en: `Project carried out as part of the “Advanced monitoring & surveillance techniques” module (infrastructure, systems and networks) at Guardia.
+
+Monitoring shows in real time whether servers and networks are working properly, and raises an alert before a problem affects users. I installed and configured a centralised solution, Centreon, to collect and display key indicators (CPU, memory, network) across several sites.
+
+I then developed and deployed custom probes to cover specific needs, and configured authentication and access rights for the platform.`,
+      es: `Proyecto realizado en el marco del módulo «Técnicas avanzadas de supervisión y vigilancia» (infraestructuras, sistemas y redes) en Guardia.
+
+La supervisión permite saber en tiempo real si los servidores y la red funcionan correctamente, y recibir una alerta antes de que un problema afecte a los usuarios. Instalé y configuré una solución centralizada, Centreon, para recopilar y mostrar los indicadores esenciales (procesador, memoria, red) de varias sedes.
+
+Después desarrollé y desplegué sondas a medida para cubrir necesidades específicas, y configuré la autenticación y los derechos de acceso a la plataforma.`,
+    },
+    objectives: {
+      fr: [
+        'Déployer une supervision centralisée couvrant plusieurs sites',
+        'Collecter et visualiser les métriques systèmes et réseau (CPU, RAM, réseau)',
+        'Intégrer la supervision à l’infrastructure existante',
+        'Développer et déployer des sondes personnalisées',
+        'Configurer l’authentification et la gestion des droits d’accès',
+      ],
+      en: [
+        'Deploy centralised monitoring across several sites',
+        'Collect and visualise system and network metrics (CPU, RAM, network)',
+        'Integrate monitoring into the existing infrastructure',
+        'Develop and deploy custom probes',
+        'Configure authentication and access rights management',
+      ],
+      es: [
+        'Desplegar una supervisión centralizada que cubra varias sedes',
+        'Recopilar y visualizar métricas de sistemas y red (CPU, RAM, red)',
+        'Integrar la supervisión en la infraestructura existente',
+        'Desarrollar y desplegar sondas personalizadas',
+        'Configurar la autenticación y la gestión de los derechos de acceso',
+      ],
+    },
+    tools: ['Centreon', 'OPNsense', 'Linux', 'AlmaLinux', 'Debian'],
+    keywords: [
+      'supervision',
+      'monitoring',
+      'administration Linux',
+      'sondes',
+      'métriques',
+      'gestion des accès',
+    ],
+  },
+  {
     id: 'web-security-forensic',
     category: 'pentest',
     origin: 'ecole',
@@ -157,132 +286,636 @@ Basándome en los requisitos normativos y las recomendaciones aplicables, en par
     ],
   },
   {
-    id: 'supervision-isr',
+    id: 'soar-shuffle-misp',
     category: 'soc',
-    origin: 'ecole',
+    origin: 'pro',
     title: {
-      fr: 'Supervision multi-sites et sondes sur mesure',
-      en: 'Multi-site monitoring and custom probes',
-      es: 'Supervisión multisede y sondas a medida',
+      fr: 'Enrichissement automatique des alertes par la threat intelligence',
+      en: 'Automatic alert enrichment with threat intelligence',
+      es: 'Enriquecimiento automático de alertas con inteligencia de amenazas',
     },
     summary: {
-      fr: 'Mettre en place un outil qui surveille en continu l’état des serveurs et du réseau de plusieurs sites, avec des sondes adaptées aux besoins.',
-      en: 'Setting up a tool that continuously monitors the health of servers and networks across several sites, with probes tailored to specific needs.',
-      es: 'Implantar una herramienta que vigila de forma continua el estado de los servidores y de la red de varias sedes, con sondas adaptadas a las necesidades.',
+      fr: 'Un processus automatisé qui repère les connexions vers des adresses connues comme malveillantes et les e-mails rejetés, pour aider les analystes à réagir plus vite.',
+      en: 'An automated process that flags connections to known malicious addresses and rejected emails, helping analysts respond faster.',
+      es: 'Un proceso automatizado que detecta las conexiones a direcciones conocidas como maliciosas y los correos rechazados, para ayudar a los analistas a reaccionar más rápido.',
     },
     presentation: {
-      fr: `Projet réalisé dans le cadre du module « Techniques avancées de supervision & surveillance ISR » à Guardia.
+      fr: `Mission réalisée en tant que prestataire pour l’École Normale Supérieure de Lyon.
 
-La supervision permet de savoir en temps réel si les serveurs et le réseau fonctionnent correctement, et d’être alerté avant qu’un problème ne gêne les utilisateurs. J’ai installé et configuré une solution centralisée, Centreon, pour collecter et afficher les indicateurs essentiels (processeur, mémoire, réseau) de plusieurs sites.
+J’ai conçu un workflow d’automatisation (SOAR) avec Shuffle. Il compare les journaux de sécurité aux indicateurs de menace partagés sur MISP, comme des adresses IP connues pour être malveillantes, et fait ressortir les connexions suspectes ainsi que les e-mails rejetés par le filtrage.
 
-J’ai ensuite développé et déployé des sondes sur mesure pour surveiller des besoins spécifiques, puis configuré l’authentification et les droits d’accès à la plateforme.`,
-      en: `Project carried out as part of the “Advanced monitoring & surveillance techniques” module (infrastructure, systems and networks) at Guardia.
+Lorsqu’une correspondance est trouvée, le workflow produit des logs enrichis, exploités ensuite par un corrélateur pour faciliter la détection et l’analyse.`,
+      en: `Assignment carried out as a contractor for the École Normale Supérieure de Lyon.
 
-Monitoring shows in real time whether servers and networks are working properly, and raises an alert before a problem affects users. I installed and configured a centralised solution, Centreon, to collect and display key indicators (CPU, memory, network) across several sites.
+I designed an automation workflow (SOAR) with Shuffle. It compares security logs with the threat indicators shared on MISP, such as IP addresses known to be malicious, and highlights suspicious connections as well as emails rejected by filtering.
 
-I then developed and deployed custom probes to cover specific needs, and configured authentication and access rights for the platform.`,
-      es: `Proyecto realizado en el marco del módulo «Técnicas avanzadas de supervisión y vigilancia» (infraestructuras, sistemas y redes) en Guardia.
+Whenever a match is found, the workflow produces enriched logs, which are then used by a correlation engine to make detection and analysis easier.`,
+      es: `Misión realizada como proveedor externo para la École Normale Supérieure de Lyon.
 
-La supervisión permite saber en tiempo real si los servidores y la red funcionan correctamente, y recibir una alerta antes de que un problema afecte a los usuarios. Instalé y configuré una solución centralizada, Centreon, para recopilar y mostrar los indicadores esenciales (procesador, memoria, red) de varias sedes.
+Diseñé un workflow de automatización (SOAR) con Shuffle. Compara los registros de seguridad con los indicadores de amenaza compartidos en MISP, como direcciones IP conocidas por ser maliciosas, y destaca las conexiones sospechosas y los correos rechazados por el filtrado.
 
-Después desarrollé y desplegué sondas a medida para cubrir necesidades específicas, y configuré la autenticación y los derechos de acceso a la plataforma.`,
+Cuando se encuentra una coincidencia, el workflow genera logs enriquecidos, que luego utiliza un correlador para facilitar la detección y el análisis.`,
     },
     objectives: {
       fr: [
-        'Déployer une supervision centralisée couvrant plusieurs sites',
-        'Collecter et visualiser les métriques systèmes et réseau (CPU, RAM, réseau)',
-        'Intégrer la supervision à l’infrastructure existante',
-        'Développer et déployer des sondes personnalisées',
-        'Configurer l’authentification et la gestion des droits d’accès',
+        'Automatiser la comparaison entre les journaux et les indicateurs de menace MISP',
+        'Faire ressortir les connexions vers des IP malveillantes et les e-mails rejetés',
+        'Produire des logs enrichis exploitables par un corrélateur',
       ],
       en: [
-        'Deploy centralised monitoring across several sites',
-        'Collect and visualise system and network metrics (CPU, RAM, network)',
-        'Integrate monitoring into the existing infrastructure',
-        'Develop and deploy custom probes',
-        'Configure authentication and access rights management',
+        'Automate the comparison between logs and MISP threat indicators',
+        'Highlight connections to malicious IPs and rejected emails',
+        'Produce enriched logs that a correlation engine can use',
       ],
       es: [
-        'Desplegar una supervisión centralizada que cubra varias sedes',
-        'Recopilar y visualizar métricas de sistemas y red (CPU, RAM, red)',
-        'Integrar la supervisión en la infraestructura existente',
-        'Desarrollar y desplegar sondas personalizadas',
-        'Configurar la autenticación y la gestión de los derechos de acceso',
+        'Automatizar la comparación entre los registros y los indicadores de amenaza de MISP',
+        'Destacar las conexiones a IP maliciosas y los correos rechazados',
+        'Generar logs enriquecidos utilizables por un correlador',
       ],
     },
-    tools: ['Centreon', 'OPNsense', 'Linux', 'AlmaLinux', 'Debian'],
-    keywords: [
-      'supervision',
-      'monitoring',
-      'administration Linux',
-      'sondes',
-      'métriques',
-      'gestion des accès',
-    ],
+    tools: ['Shuffle', 'MISP', 'Graylog', 'Webhook.site'],
+    keywords: ['SOAR', 'threat intelligence', 'automatisation', 'enrichissement', 'IOC', 'ENS de Lyon'],
   },
   {
-    id: 'infrastructure-audit-isr',
+    id: 'ia-analyse-logs',
+    category: 'ai',
+    origin: 'pro',
+    title: {
+      fr: 'Analyse de logs assistée par intelligence artificielle',
+      en: 'AI-assisted log analysis',
+      es: 'Análisis de logs asistido por inteligencia artificial',
+    },
+    summary: {
+      fr: 'Un outil qui permet d’interroger des journaux de sécurité en langage courant et de générer automatiquement des rapports d’analyse, grâce à une IA installée en local.',
+      en: 'A tool for querying security logs in plain language and automatically generating analysis reports, powered by a locally hosted AI.',
+      es: 'Una herramienta que permite consultar registros de seguridad en lenguaje corriente y generar automáticamente informes de análisis, gracias a una IA instalada en local.',
+    },
+    presentation: {
+      fr: `Projet réalisé pendant mon stage à l’École Normale Supérieure de Lyon.
+
+Analyser des milliers de lignes de journaux demande du temps et des requêtes techniques. J’ai conçu un outil qui s’appuie sur un modèle de langage (Qwen 72B) déployé localement avec Ollama : on pose une question en langage naturel, l’outil interroge la base de logs OpenSearch, puis génère automatiquement un rapport d’analyse utile à la rédaction de rapports forensic.
+
+Le modèle fonctionnant en local, les journaux analysés n’ont pas besoin d’être envoyés à un service extérieur.`,
+      en: `Project carried out during my internship at the École Normale Supérieure de Lyon.
+
+Analysing thousands of log lines takes time and technical queries. I designed a tool built on a language model (Qwen 72B) deployed locally with Ollama: you ask a question in natural language, the tool queries the OpenSearch log database, then automatically generates an analysis report to support forensic reporting.
+
+Because the model runs locally, the logs being analysed do not need to be sent to an external service.`,
+      es: `Proyecto realizado durante mis prácticas en la École Normale Supérieure de Lyon.
+
+Analizar miles de líneas de registros requiere tiempo y consultas técnicas. Diseñé una herramienta basada en un modelo de lenguaje (Qwen 72B) desplegado en local con Ollama: se formula una pregunta en lenguaje natural, la herramienta consulta la base de logs OpenSearch y genera automáticamente un informe de análisis útil para redactar informes forenses.
+
+Como el modelo funciona en local, los registros analizados no necesitan enviarse a un servicio externo.`,
+    },
+    objectives: {
+      fr: [
+        'Déployer un modèle de langage en local avec Ollama',
+        'Interroger une base OpenSearch en langage naturel',
+        'Générer automatiquement des rapports d’analyse pour le forensic',
+      ],
+      en: [
+        'Deploy a language model locally with Ollama',
+        'Query an OpenSearch database in natural language',
+        'Automatically generate analysis reports for forensics',
+      ],
+      es: [
+        'Desplegar un modelo de lenguaje en local con Ollama',
+        'Consultar una base OpenSearch en lenguaje natural',
+        'Generar automáticamente informes de análisis para el análisis forense',
+      ],
+    },
+    tools: ['Ollama', 'OpenSearch', 'LLM', 'Qwen 72B'],
+    keywords: ['IA', 'AI', 'analyse de logs', 'automatisation', 'forensic', 'langage naturel', 'ENS de Lyon'],
+  },
+  {
+    id: 'graylog-normalisation-ecs',
+    category: 'soc',
+    origin: 'pro',
+    title: {
+      fr: 'Normalisation des logs de sécurité sur Graylog',
+      en: 'Normalising security logs in Graylog',
+      es: 'Normalización de los logs de seguridad en Graylog',
+    },
+    summary: {
+      fr: 'Harmoniser le format de tous les journaux de sécurité d’un établissement pour les rendre plus simples à analyser, avec documentation complète et tableaux de bord reconstruits.',
+      en: 'Standardising the format of all of an organisation’s security logs to make them easier to analyse, with full documentation and rebuilt dashboards.',
+      es: 'Unificar el formato de todos los registros de seguridad de una institución para facilitar su análisis, con documentación completa y paneles reconstruidos.',
+    },
+    presentation: {
+      fr: `Projet réalisé pendant mon stage à l’École Normale Supérieure de Lyon.
+
+Les journaux de sécurité proviennent de nombreuses sources, chacune avec son propre format, ce qui complique leur analyse. J’ai repris l’ensemble des règles de traitement des logs de sécurité de l’établissement pour les normaliser au format ECS (Elastic Common Schema), un standard commun.
+
+J’ai mis en place un environnement de test dédié, documenté chaque règle (avant / après) et reconstruit les tableaux de bord de supervision.`,
+      en: `Project carried out during my internship at the École Normale Supérieure de Lyon.
+
+Security logs come from many sources, each with its own format, which makes them harder to analyse. I reworked all of the organisation’s security log processing rules to normalise them to ECS (Elastic Common Schema), a shared standard.
+
+I set up a dedicated test environment, documented every rule (before / after) and rebuilt the monitoring dashboards.`,
+      es: `Proyecto realizado durante mis prácticas en la École Normale Supérieure de Lyon.
+
+Los registros de seguridad proceden de numerosas fuentes, cada una con su propio formato, lo que complica su análisis. Revisé todas las reglas de tratamiento de los logs de seguridad de la institución para normalizarlas al formato ECS (Elastic Common Schema), un estándar común.
+
+Preparé un entorno de pruebas dedicado, documenté cada regla (antes / después) y reconstruí los paneles de supervisión.`,
+    },
+    objectives: {
+      fr: [
+        'Normaliser l’ensemble des règles de traitement au format ECS',
+        'Valider les modifications dans un environnement de test dédié',
+        'Documenter chaque règle (avant / après)',
+        'Reconstruire les tableaux de bord de supervision',
+      ],
+      en: [
+        'Normalise all processing rules to the ECS format',
+        'Validate changes in a dedicated test environment',
+        'Document every rule (before / after)',
+        'Rebuild the monitoring dashboards',
+      ],
+      es: [
+        'Normalizar todas las reglas de tratamiento al formato ECS',
+        'Validar los cambios en un entorno de pruebas dedicado',
+        'Documentar cada regla (antes / después)',
+        'Reconstruir los paneles de supervisión',
+      ],
+    },
+    tools: ['Graylog', 'ECS', 'OpenSearch'],
+    keywords: ['SOC', 'SIEM', 'supervision', 'normalisation', 'documentation', 'logs', 'ENS de Lyon'],
+  },
+  {
+    id: 'gestion-de-crise',
+    category: 'grc',
+    origin: 'ecole',
+    title: {
+      fr: 'Gestion de crise cyber en cellule de crise',
+      en: 'Cyber crisis management in a crisis unit',
+      es: 'Gestión de crisis cibernética en una célula de crisis',
+    },
+    summary: {
+      fr: 'Simulation en équipe d’une crise cyber : analyser la situation, organiser la prise de décision, planifier les actions et communiquer.',
+      en: 'A team simulation of a cyber crisis: analysing the situation, organising decision-making, planning actions and communicating.',
+      es: 'Simulación en equipo de una crisis cibernética: analizar la situación, organizar la toma de decisiones, planificar las acciones y comunicar.',
+    },
+    presentation: {
+      fr: `Projet réalisé dans le cadre du module « Gestion de crise » à Guardia.
+
+En équipe, nous avons travaillé en cellule de crise sur un scénario réaliste inspiré d’exercices de la Gendarmerie nationale. Il fallait analyser une situation complexe, identifier les risques et les impacts, puis organiser la gouvernance de la crise : qui décide et qui fait quoi.
+
+Nous avons élaboré un plan d’actions pour maintenir puis reprendre l’activité (PCA / PRA) et géré la communication interne et externe, en suivant les référentiels ISO 22361 et ANSSI.`,
+      en: `Project carried out as part of the “Crisis management” module at Guardia.
+
+As a team, we worked as a crisis unit on a realistic scenario inspired by French Gendarmerie exercises. We had to analyse a complex situation, identify risks and impacts, then organise crisis governance: who decides and who does what.
+
+We drew up an action plan to keep the business running and then restore it (business continuity and disaster recovery plans) and handled internal and external communication, following the ISO 22361 and ANSSI frameworks.`,
+      es: `Proyecto realizado en el marco del módulo «Gestión de crisis» en Guardia.
+
+En equipo, trabajamos como célula de crisis sobre un escenario realista inspirado en ejercicios de la Gendarmería francesa. Había que analizar una situación compleja, identificar los riesgos y los impactos y organizar la gobernanza de la crisis: quién decide y quién hace qué.
+
+Elaboramos un plan de acción para mantener y después recuperar la actividad (planes de continuidad y de recuperación) y gestionamos la comunicación interna y externa, siguiendo los marcos ISO 22361 y ANSSI.`,
+    },
+    objectives: {
+      fr: [
+        'Analyser une situation de crise, ses risques et ses impacts',
+        'Définir une gouvernance de crise',
+        'Élaborer un plan d’actions de continuité et de reprise (PCA / PRA)',
+        'Gérer la communication de crise interne et externe',
+      ],
+      en: [
+        'Analyse a crisis situation, its risks and its impacts',
+        'Define crisis governance',
+        'Draw up a business continuity and recovery plan',
+        'Manage internal and external crisis communication',
+      ],
+      es: [
+        'Analizar una situación de crisis, sus riesgos y sus impactos',
+        'Definir una gobernanza de crisis',
+        'Elaborar un plan de continuidad y de recuperación',
+        'Gestionar la comunicación de crisis interna y externa',
+      ],
+    },
+    tools: ['PCA / PRA', 'ISO 22361', 'ANSSI'],
+    keywords: ['gestion de crise', 'analyse de risques', 'communication de crise', 'travail d’équipe', 'continuité d’activité', 'crisis'],
+  },
+  {
+    id: 'pentest-web-dvwa',
+    category: 'pentest',
+    origin: 'ecole',
+    title: {
+      fr: 'Tests d’intrusion web en environnement virtualisé',
+      en: 'Web penetration testing in a virtual lab',
+      es: 'Pruebas de intrusión web en un entorno virtualizado',
+    },
+    summary: {
+      fr: 'Trouver et exploiter des failles dans une application web volontairement vulnérable, puis rédiger un rapport d’audit avec des recommandations.',
+      en: 'Finding and exploiting flaws in a deliberately vulnerable web application, then writing an audit report with recommendations.',
+      es: 'Encontrar y explotar fallos en una aplicación web deliberadamente vulnerable y redactar un informe de auditoría con recomendaciones.',
+    },
+    presentation: {
+      fr: `Projet réalisé dans le cadre du module « Techniques de base de pentesting » à Guardia.
+
+Dans un environnement virtualisé, j’ai utilisé une application web volontairement vulnérable (DVWA) pour apprendre à identifier et exploiter des failles courantes, comme l’injection SQL ou le cross-site scripting (XSS), en analysant les échanges entre le navigateur et le serveur.
+
+Le projet s’est conclu par un audit de sécurité complet et la rédaction d’un rapport détaillé, avec des recommandations de correction.`,
+      en: `Project carried out as part of the “Penetration testing fundamentals” module at Guardia.
+
+In a virtual lab, I used a deliberately vulnerable web application (DVWA) to learn how to identify and exploit common flaws such as SQL injection and cross-site scripting (XSS), by analysing the traffic between the browser and the server.
+
+The project ended with a full security audit and a detailed report with remediation recommendations.`,
+      es: `Proyecto realizado en el marco del módulo «Técnicas básicas de pentesting» en Guardia.
+
+En un entorno virtualizado, utilicé una aplicación web deliberadamente vulnerable (DVWA) para aprender a identificar y explotar fallos comunes, como la inyección SQL o el cross-site scripting (XSS), analizando los intercambios entre el navegador y el servidor.
+
+El proyecto concluyó con una auditoría de seguridad completa y la redacción de un informe detallado con recomendaciones de corrección.`,
+    },
+    objectives: {
+      fr: [
+        'Mettre en place un laboratoire de test virtualisé',
+        'Identifier et exploiter des failles web (injection SQL, XSS)',
+        'Analyser les requêtes HTTP',
+        'Rédiger un rapport d’audit avec des recommandations',
+      ],
+      en: [
+        'Set up a virtual test lab',
+        'Identify and exploit web flaws (SQL injection, XSS)',
+        'Analyse HTTP requests',
+        'Write an audit report with recommendations',
+      ],
+      es: [
+        'Montar un laboratorio de pruebas virtualizado',
+        'Identificar y explotar fallos web (inyección SQL, XSS)',
+        'Analizar las peticiones HTTP',
+        'Redactar un informe de auditoría con recomendaciones',
+      ],
+    },
+    tools: ['Burp Suite', 'Kali Linux', 'VirtualBox', 'DVWA', 'Linux'],
+    keywords: ['pentest', 'sécurité web', 'HTTP', 'méthodologie d’audit', 'injection SQL', 'XSS'],
+  },
+  {
+    id: 'osint-analyse-information',
+    category: 'pentest',
+    origin: 'ecole',
+    title: {
+      fr: 'Enquête en sources ouvertes (OSINT)',
+      en: 'Open-source intelligence investigation (OSINT)',
+      es: 'Investigación en fuentes abiertas (OSINT)',
+    },
+    summary: {
+      fr: 'Étudier une organisation uniquement à partir d’informations publiques, vérifier leur fiabilité et en tirer une synthèse argumentée.',
+      en: 'Studying an organisation using only public information, checking its reliability and producing a well-argued summary.',
+      es: 'Estudiar una organización solo a partir de información pública, verificar su fiabilidad y elaborar una síntesis argumentada.',
+    },
+    presentation: {
+      fr: `Projet réalisé dans le cadre du module « Techniques de base de la maîtrise de l’information » à Guardia.
+
+L’OSINT consiste à rechercher et analyser des informations accessibles publiquement. J’ai mené une étude structurée sur une organisation : collecte d’informations publiques, puis vérification de chacune (recoupement, datation, fiabilité de la source).
+
+Le travail a abouti à une synthèse argumentée, avec la traçabilité de chaque source, dans le respect du cadre éthique et légal.`,
+      en: `Project carried out as part of the “Information control fundamentals” module at Guardia.
+
+OSINT means searching for and analysing publicly available information. I conducted a structured study of an organisation: collecting public information, then verifying each item (cross-checking, dating, source reliability).
+
+The work resulted in a well-argued summary with every source traceable, within the applicable ethical and legal framework.`,
+      es: `Proyecto realizado en el marco del módulo «Técnicas básicas de control de la información» en Guardia.
+
+El OSINT consiste en buscar y analizar información accesible públicamente. Realicé un estudio estructurado sobre una organización: recopilación de información pública y verificación de cada dato (contraste, datación, fiabilidad de la fuente).
+
+El trabajo dio lugar a una síntesis argumentada, con la trazabilidad de cada fuente, respetando el marco ético y legal.`,
+    },
+    objectives: {
+      fr: [
+        'Collecter des informations publiques de façon structurée',
+        'Vérifier chaque information (recoupement, datation, fiabilité)',
+        'Rédiger une synthèse argumentée et sourcée',
+        'Respecter le cadre éthique et légal',
+      ],
+      en: [
+        'Collect public information in a structured way',
+        'Verify each item (cross-checking, dating, reliability)',
+        'Write a well-argued, sourced summary',
+        'Respect the ethical and legal framework',
+      ],
+      es: [
+        'Recopilar información pública de forma estructurada',
+        'Verificar cada dato (contraste, datación, fiabilidad)',
+        'Redactar una síntesis argumentada y con fuentes',
+        'Respetar el marco ético y legal',
+      ],
+    },
+    tools: ['OSINT'],
+    keywords: ['veille', 'fact-checking', 'évaluation de sources', 'esprit critique', 'renseignement', 'sources ouvertes'],
+  },
+  {
+    id: 'ot-iot-incidents',
+    category: 'grc',
+    origin: 'ecole',
+    title: {
+      fr: 'Cybersécurité industrielle : analyse d’incidents réels',
+      en: 'Industrial cybersecurity: analysing real incidents',
+      es: 'Ciberseguridad industrial: análisis de incidentes reales',
+    },
+    summary: {
+      fr: 'Comprendre, à partir d’attaques réelles contre des sites industriels, comment elles se sont produites et comment s’en protéger.',
+      en: 'Using real attacks on industrial sites to understand how they happened and how to defend against them.',
+      es: 'Comprender, a partir de ataques reales contra instalaciones industriales, cómo se produjeron y cómo protegerse.',
+    },
+    presentation: {
+      fr: `Projet réalisé dans le cadre du module « Introduction à la cybersécurité industrielle » à Guardia.
+
+J’ai étudié des incidents réels ayant touché des environnements industriels : Oldsmar (station de traitement de l’eau), Colonial Pipeline (oléoduc) et Norsk Hydro (production d’aluminium). L’objectif était d’identifier les vulnérabilités exploitées, les risques et les conséquences sur la continuité d’activité.
+
+À partir de ces cas, j’ai proposé des mesures de sécurisation couvrant la prévention, la détection et la réponse, en m’appuyant sur les référentiels de l’ANSSI.`,
+      en: `Project carried out as part of the “Introduction to industrial cybersecurity” module at Guardia.
+
+I studied real incidents that hit industrial environments: Oldsmar (water treatment plant), Colonial Pipeline (oil pipeline) and Norsk Hydro (aluminium production). The goal was to identify the vulnerabilities exploited, the risks and the impact on business continuity.
+
+Based on these cases, I proposed security measures covering prevention, detection and response, drawing on ANSSI (French national cybersecurity agency) guidelines.`,
+      es: `Proyecto realizado en el marco del módulo «Introducción a la ciberseguridad industrial» en Guardia.
+
+Estudié incidentes reales que afectaron a entornos industriales: Oldsmar (planta de tratamiento de agua), Colonial Pipeline (oleoducto) y Norsk Hydro (producción de aluminio). El objetivo era identificar las vulnerabilidades explotadas, los riesgos y las consecuencias para la continuidad de la actividad.
+
+A partir de estos casos, propuse medidas de seguridad que abarcan la prevención, la detección y la respuesta, basándome en las guías de la ANSSI (agencia francesa de ciberseguridad).`,
+    },
+    objectives: {
+      fr: [
+        'Analyser des incidents réels en environnement OT / IoT',
+        'Identifier les vulnérabilités, les risques et les impacts',
+        'Proposer des mesures de prévention, de détection et de réponse',
+        'S’appuyer sur les référentiels de l’ANSSI',
+      ],
+      en: [
+        'Analyse real incidents in OT / IoT environments',
+        'Identify vulnerabilities, risks and impacts',
+        'Propose prevention, detection and response measures',
+        'Draw on ANSSI guidelines',
+      ],
+      es: [
+        'Analizar incidentes reales en entornos OT / IoT',
+        'Identificar las vulnerabilidades, los riesgos y los impactos',
+        'Proponer medidas de prevención, detección y respuesta',
+        'Basarse en las guías de la ANSSI',
+      ],
+    },
+    tools: ['OT', 'IoT', 'ANSSI'],
+    keywords: ['analyse de risques', 'cybersécurité industrielle', 'Colonial Pipeline', 'Norsk Hydro', 'Oldsmar', 'incident'],
+  },
+  {
+    id: 'api-python-devsecops',
+    category: 'cloud',
+    origin: 'ecole',
+    title: {
+      fr: 'API Python sécurisée avec pipeline CI/CD',
+      en: 'Secure Python API with a CI/CD pipeline',
+      es: 'API segura en Python con pipeline de CI/CD',
+    },
+    summary: {
+      fr: 'Développer une application Python testée et conteneurisée, dont chaque modification est vérifiée automatiquement, y compris sur le plan de la sécurité.',
+      en: 'Building a tested, containerised Python application where every change is checked automatically, including for security.',
+      es: 'Desarrollar una aplicación Python probada y en contenedores, en la que cada cambio se verifica automáticamente, también en materia de seguridad.',
+    },
+    presentation: {
+      fr: `Projet réalisé dans le cadre du module « Programmation algorithmique sécurisée » à Guardia.
+
+J’ai développé une API REST en Python permettant de créer, lire, modifier et supprimer des données (CRUD), et intégrant des API externes. Le code est versionné avec Git et GitHub et vérifié par des tests automatisés (pytest).
+
+L’application est conteneurisée avec Docker, et un pipeline CI/CD (GitHub Actions) contrôle automatiquement la qualité et la sécurité du code à chaque modification.`,
+      en: `Project carried out as part of the “Secure algorithmic programming” module at Guardia.
+
+I developed a REST API in Python to create, read, update and delete data (CRUD), integrating external APIs. The code is versioned with Git and GitHub and checked by automated tests (pytest).
+
+The application is containerised with Docker, and a CI/CD pipeline (GitHub Actions) automatically checks code quality and security on every change.`,
+      es: `Proyecto realizado en el marco del módulo «Programación algorítmica segura» en Guardia.
+
+Desarrollé una API REST en Python que permite crear, leer, modificar y eliminar datos (CRUD) e integra API externas. El código se versiona con Git y GitHub y se verifica con pruebas automatizadas (pytest).
+
+La aplicación se ejecuta en contenedores Docker y un pipeline de CI/CD (GitHub Actions) controla automáticamente la calidad y la seguridad del código en cada cambio.`,
+    },
+    objectives: {
+      fr: [
+        'Développer une API REST (CRUD) en Python',
+        'Intégrer des API externes (JSON)',
+        'Écrire des tests automatisés avec pytest',
+        'Conteneuriser l’application avec Docker',
+        'Automatiser les contrôles de qualité et de sécurité (CI/CD)',
+      ],
+      en: [
+        'Develop a REST API (CRUD) in Python',
+        'Integrate external APIs (JSON)',
+        'Write automated tests with pytest',
+        'Containerise the application with Docker',
+        'Automate quality and security checks (CI/CD)',
+      ],
+      es: [
+        'Desarrollar una API REST (CRUD) en Python',
+        'Integrar API externas (JSON)',
+        'Escribir pruebas automatizadas con pytest',
+        'Ejecutar la aplicación en contenedores Docker',
+        'Automatizar los controles de calidad y seguridad (CI/CD)',
+      ],
+    },
+    tools: ['Python', 'API REST', 'pytest', 'Docker', 'GitHub Actions', 'Git'],
+    keywords: ['DevSecOps', 'DevOps', 'CI/CD', 'sécurité applicative', 'automatisation', 'conteneur'],
+  },
+  {
+    id: 'cyberfolio-full-stack',
+    category: 'dev',
+    origin: 'ecole',
+    title: {
+      fr: 'Application web full stack sécurisée (Cyberfolio)',
+      en: 'Secure full-stack web application (Cyberfolio)',
+      es: 'Aplicación web full stack segura (Cyberfolio)',
+    },
+    summary: {
+      fr: 'Développer en équipe un site web complet (interface, serveur, base de données) protégé contre les attaques web les plus courantes.',
+      en: 'Building a complete website as a team (interface, server, database) protected against the most common web attacks.',
+      es: 'Desarrollar en equipo un sitio web completo (interfaz, servidor, base de datos) protegido contra los ataques web más comunes.',
+    },
+    presentation: {
+      fr: `Projet d’équipe réalisé à Guardia.
+
+Nous avons développé une application web complète : l’interface visible par l’utilisateur (frontend), la partie serveur (backend), une base de données et une API.
+
+L’application intègre des mécanismes de protection contre les vulnérabilités web courantes.`,
+      en: `Team project carried out at Guardia.
+
+We developed a complete web application: the user-facing interface (frontend), the server side (backend), a database and an API.
+
+The application includes protection mechanisms against common web vulnerabilities.`,
+      es: `Proyecto en equipo realizado en Guardia.
+
+Desarrollamos una aplicación web completa: la interfaz visible para el usuario (frontend), la parte del servidor (backend), una base de datos y una API.
+
+La aplicación integra mecanismos de protección contra las vulnerabilidades web más comunes.`,
+    },
+    objectives: {
+      fr: [
+        'Développer une application web full stack en équipe',
+        'Concevoir la base de données et l’API REST',
+        'Protéger l’application contre les vulnérabilités web courantes',
+      ],
+      en: [
+        'Build a full-stack web application as a team',
+        'Design the database and the REST API',
+        'Protect the application against common web vulnerabilities',
+      ],
+      es: [
+        'Desarrollar en equipo una aplicación web full stack',
+        'Diseñar la base de datos y la API REST',
+        'Proteger la aplicación contra las vulnerabilidades web comunes',
+      ],
+    },
+    tools: ['HTML', 'CSS', 'PHP', 'MySQL', 'API REST'],
+    keywords: ['développement full stack', 'sécurité web', 'travail d’équipe', 'base de données'],
+  },
+  {
+    id: 'reseau-siem',
     category: 'network',
     origin: 'ecole',
     title: {
-      fr: 'Audit et sécurisation d’une infrastructure client',
-      en: 'Auditing and securing a client infrastructure',
-      es: 'Auditoría y protección de la infraestructura de un cliente',
+      fr: 'Sécurisation d’un réseau et supervision SIEM',
+      en: 'Network hardening and SIEM monitoring',
+      es: 'Protección de una red y supervisión SIEM',
     },
     summary: {
-      fr: 'Dans une mise en situation client, auditer une infrastructure informatique, identifier ses failles puis la reconstruire de façon plus fiable et mieux sécurisée.',
-      en: 'In a simulated client engagement, auditing an IT infrastructure, identifying its weaknesses, then rebuilding it to be more reliable and secure.',
-      es: 'En una simulación con un cliente, auditar una infraestructura informática, identificar sus fallos y reconstruirla de forma más fiable y segura.',
+      fr: 'Déployer et sécuriser en équipe un réseau virtualisé : filtrage, proxy, supervision des événements de sécurité et recherche de vulnérabilités.',
+      en: 'Deploying and securing a virtualised network as a team: filtering, proxy, security event monitoring and vulnerability scanning.',
+      es: 'Desplegar y proteger en equipo una red virtualizada: filtrado, proxy, supervisión de eventos de seguridad y búsqueda de vulnerabilidades.',
     },
     presentation: {
-      fr: `Projet réalisé dans le cadre du module « Techniques avancées de sécurisation ISR et automatisation » à Guardia.
+      fr: `Projet d’équipe réalisé à Guardia.
 
-Dans une mise en situation de prestataire informatique, j’ai conçu une méthode d’audit et un modèle de rapport technique, puis analysé les systèmes et services réseau existants du client pour repérer les dysfonctionnements et les risques de sécurité.
+Nous avons déployé une infrastructure réseau virtualisée, puis renforcé sa sécurité : filtrage réseau avec le pare-feu OPNsense, proxy SSL (Squid) pour contrôler le trafic web, et analyse de vulnérabilités.
 
-J’ai ensuite conçu et configuré une infrastructure adaptée à ses besoins (annuaire Active Directory, services DNS et DHCP, serveurs Windows et Linux), en appliquant les bonnes pratiques de sécurisation et en automatisant une partie de la configuration avec Ansible.`,
-      en: `Project carried out as part of the “Advanced security techniques and automation” module (infrastructure, systems and networks) at Guardia.
+Un SIEM (Wazuh) centralise les événements de sécurité afin de repérer les comportements suspects.`,
+      en: `Team project carried out at Guardia.
 
-Acting as an IT service provider, I designed an audit method and a technical report template, then analysed the client’s existing systems and network services to identify malfunctions and security risks.
+We deployed a virtualised network infrastructure, then strengthened its security: network filtering with the OPNsense firewall, an SSL proxy (Squid) to control web traffic, and vulnerability analysis.
 
-I then designed and configured an infrastructure suited to the client’s needs (Active Directory, DNS and DHCP services, Windows and Linux servers), applying security best practices and automating part of the configuration with Ansible.`,
-      es: `Proyecto realizado en el marco del módulo «Técnicas avanzadas de protección y automatización» (infraestructuras, sistemas y redes) en Guardia.
+A SIEM (Wazuh) centralises security events to spot suspicious behaviour.`,
+      es: `Proyecto en equipo realizado en Guardia.
 
-En una simulación como proveedor de servicios informáticos, diseñé un método de auditoría y una plantilla de informe técnico, y analicé los sistemas y servicios de red existentes del cliente para detectar disfunciones y riesgos de seguridad.
+Desplegamos una infraestructura de red virtualizada y reforzamos su seguridad: filtrado de red con el cortafuegos OPNsense, proxy SSL (Squid) para controlar el tráfico web y análisis de vulnerabilidades.
 
-Después diseñé y configuré una infraestructura adaptada a sus necesidades (Active Directory, servicios DNS y DHCP, servidores Windows y Linux), aplicando buenas prácticas de seguridad y automatizando parte de la configuración con Ansible.`,
+Un SIEM (Wazuh) centraliza los eventos de seguridad para detectar comportamientos sospechosos.`,
     },
     objectives: {
       fr: [
-        'Concevoir une méthodologie d’audit et un modèle de rapport technique',
-        'Analyser l’existant et identifier les risques de sécurité',
-        'Concevoir une infrastructure adaptée aux besoins du client',
-        'Déployer les services essentiels (Active Directory, DNS, DHCP)',
-        'Appliquer les bonnes pratiques de sécurisation et automatiser la configuration',
+        'Déployer une infrastructure réseau virtualisée',
+        'Mettre en place le filtrage réseau et un proxy SSL',
+        'Superviser la sécurité avec un SIEM',
+        'Analyser les vulnérabilités de l’infrastructure',
       ],
       en: [
-        'Design an audit methodology and a technical report template',
-        'Analyse the existing setup and identify security risks',
-        'Design an infrastructure suited to the client’s needs',
-        'Deploy core services (Active Directory, DNS, DHCP)',
-        'Apply security best practices and automate configuration',
+        'Deploy a virtualised network infrastructure',
+        'Set up network filtering and an SSL proxy',
+        'Monitor security with a SIEM',
+        'Analyse the infrastructure’s vulnerabilities',
       ],
       es: [
-        'Diseñar una metodología de auditoría y una plantilla de informe técnico',
-        'Analizar la situación existente e identificar los riesgos de seguridad',
-        'Diseñar una infraestructura adaptada a las necesidades del cliente',
-        'Desplegar los servicios esenciales (Active Directory, DNS, DHCP)',
-        'Aplicar buenas prácticas de seguridad y automatizar la configuración',
+        'Desplegar una infraestructura de red virtualizada',
+        'Implantar el filtrado de red y un proxy SSL',
+        'Supervisar la seguridad con un SIEM',
+        'Analizar las vulnerabilidades de la infraestructura',
       ],
     },
-    tools: ['Active Directory', 'Windows Server', 'Linux', 'DNS', 'DHCP', 'Ansible'],
-    keywords: [
-      'audit d’infrastructure',
-      'administration systèmes',
-      'administration réseau',
-      'sécurité des infrastructures',
-      'analyse des besoins',
-      'documentation technique',
-      'automatisation',
-    ],
+    tools: ['OPNsense', 'Wazuh', 'Squid', 'Proxy SSL', 'SIEM'],
+    keywords: ['sécurité réseau', 'administration réseau', 'pare-feu', 'supervision', 'firewall'],
+  },
+  {
+    id: 'reseau-entreprise',
+    category: 'network',
+    origin: 'ecole',
+    title: {
+      fr: 'Déploiement d’une infrastructure réseau d’entreprise',
+      en: 'Deploying an enterprise network infrastructure',
+      es: 'Despliegue de una infraestructura de red empresarial',
+    },
+    summary: {
+      fr: 'Concevoir et déployer en équipe le réseau virtualisé d’une entreprise, découpé en zones et sécurisé, avec ses services essentiels.',
+      en: 'Designing and deploying a company’s virtualised network as a team, split into zones and secured, with its core services.',
+      es: 'Diseñar y desplegar en equipo la red virtualizada de una empresa, dividida en zonas y protegida, con sus servicios esenciales.',
+    },
+    presentation: {
+      fr: `Projet d’équipe réalisé à Guardia.
+
+Nous avons conçu et déployé une infrastructure réseau d’entreprise virtualisée. Le réseau est segmenté, c’est-à-dire découpé en zones séparées, et protégé par le pare-feu OPNsense.
+
+Nous avons également mis en place les services essentiels d’une entreprise sur des serveurs Windows Server et Linux : annuaire Active Directory, DNS et DHCP.`,
+      en: `Team project carried out at Guardia.
+
+We designed and deployed a virtualised enterprise network infrastructure. The network is segmented, meaning split into separate zones, and protected by the OPNsense firewall.
+
+We also set up a company’s core services on Windows Server and Linux servers: Active Directory, DNS and DHCP.`,
+      es: `Proyecto en equipo realizado en Guardia.
+
+Diseñamos y desplegamos una infraestructura de red empresarial virtualizada. La red está segmentada, es decir, dividida en zonas separadas, y protegida por el cortafuegos OPNsense.
+
+También implantamos los servicios esenciales de una empresa en servidores Windows Server y Linux: Active Directory, DNS y DHCP.`,
+    },
+    objectives: {
+      fr: [
+        'Concevoir une architecture réseau segmentée',
+        'Déployer et configurer le pare-feu OPNsense',
+        'Mettre en place Active Directory, DNS et DHCP',
+        'Mener un projet d’infrastructure en équipe',
+      ],
+      en: [
+        'Design a segmented network architecture',
+        'Deploy and configure the OPNsense firewall',
+        'Set up Active Directory, DNS and DHCP',
+        'Run an infrastructure project as a team',
+      ],
+      es: [
+        'Diseñar una arquitectura de red segmentada',
+        'Desplegar y configurar el cortafuegos OPNsense',
+        'Implantar Active Directory, DNS y DHCP',
+        'Llevar a cabo un proyecto de infraestructura en equipo',
+      ],
+    },
+    tools: ['OPNsense', 'Active Directory', 'DNS', 'DHCP', 'Windows Server', 'Linux'],
+    keywords: ['administration réseau', 'segmentation', 'travail d’équipe', 'pare-feu', 'firewall'],
+  },
+  {
+    id: 'algosecure-plugin-python',
+    category: 'dev',
+    origin: 'pro',
+    title: {
+      fr: 'Plugin Python pour une plateforme d’analyse d’attaques externes',
+      en: 'Python plugin for an external attack analysis platform',
+      es: 'Plugin en Python para una plataforma de análisis de ataques externos',
+    },
+    summary: {
+      fr: 'Pendant mon stage chez AlgoSecure, développement d’un module ajouté à leur plateforme d’analyse des attaques venant de l’extérieur.',
+      en: 'During my internship at AlgoSecure, developing a module added to their platform for analysing external attacks.',
+      es: 'Durante mis prácticas en AlgoSecure, desarrollo de un módulo añadido a su plataforma de análisis de ataques externos.',
+    },
+    presentation: {
+      fr: `Projet réalisé pendant mon stage chez AlgoSecure, à Villeurbanne.
+
+Après avoir réalisé le CTF de recrutement de l’entreprise, un challenge de pentest web, j’ai développé un plugin en Python, intégré à leur plateforme d’analyse d’attaques externes.`,
+      en: `Project carried out during my internship at AlgoSecure in Villeurbanne.
+
+After completing the company’s recruitment CTF, a web pentesting challenge, I developed a Python plugin that was added to their external attack analysis platform.`,
+      es: `Proyecto realizado durante mis prácticas en AlgoSecure, en Villeurbanne.
+
+Tras realizar el CTF de selección de la empresa, un reto de pentest web, desarrollé un plugin en Python integrado en su plataforma de análisis de ataques externos.`,
+    },
+    objectives: {
+      fr: [
+        'Réaliser le CTF de recrutement de l’entreprise (pentest web)',
+        'Développer un plugin en Python',
+        'L’intégrer à une plateforme existante',
+      ],
+      en: [
+        'Complete the company’s recruitment CTF (web pentesting)',
+        'Develop a Python plugin',
+        'Integrate it into an existing platform',
+      ],
+      es: [
+        'Realizar el CTF de selección de la empresa (pentest web)',
+        'Desarrollar un plugin en Python',
+        'Integrarlo en una plataforma existente',
+      ],
+    },
+    tools: ['Python', 'HTML', 'JSON', 'Linux'],
+    keywords: ['pentest', 'développement', 'plugin', 'CTF', 'AlgoSecure'],
   },
 ];
