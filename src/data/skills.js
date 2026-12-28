@@ -18,13 +18,14 @@ export const scale = {
   // Libellés des paliers (légende du radar), dans src/translations/ : skills.levels.1..4
 };
 
-const demo = (level, items) => ({ level, items });
+const demoItem = (n) => ({ fr: `[Démo] Élément ${n}`, en: `[Demo] Item ${n}`, es: `[Demo] Elemento ${n}` });
+const demo = (level, items) => ({ level, items: items.map(demoItem) });
 
 export const skills = [
-  { id: 'network', category: 'network', level: null, items: [], demo: demo(3, ['[Démo] Outil A', '[Démo] Notion B']) },
-  { id: 'soc', category: 'soc', level: null, items: [], demo: demo(2, ['[Démo] Outil C']) },
-  { id: 'pentest', category: 'pentest', level: null, items: [], demo: demo(2, ['[Démo] Outil D', '[Démo] Notion E']) },
-  { id: 'ai', category: 'ai', level: null, items: [], demo: demo(1, ['[Démo] Notion F']) },
-  { id: 'systems', category: 'systems', level: null, items: [], demo: demo(3, ['[Démo] Outil G']) },
-  { id: 'cloud', category: 'cloud', level: null, items: [], demo: demo(1, ['[Démo] Notion H']) },
+  { id: 'network', category: 'network', level: null, items: [], demo: demo(3, ['A', 'B']) },
+  { id: 'soc', category: 'soc', level: null, items: [], demo: demo(2, ['C']) },
+  { id: 'pentest', category: 'pentest', level: null, items: [], demo: demo(2, ['D', 'E']) },
+  { id: 'ai', category: 'ai', level: null, items: [], demo: demo(1, ['F']) },
+  { id: 'systems', category: 'systems', level: null, items: [], demo: demo(3, ['G']) },
+  { id: 'cloud', category: 'cloud', level: null, items: [], demo: demo(1, ['H']) },
 ];

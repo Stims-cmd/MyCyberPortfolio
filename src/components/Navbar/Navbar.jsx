@@ -7,7 +7,8 @@ import { useActiveSection, useScrolled } from '../../hooks/useScrollState.js';
 import CvButton from '../common/CvButton.jsx';
 import styles from './Navbar.module.css';
 
-export const NAV_ITEMS = ['home', 'projects', 'about', 'skills', 'contact'];
+// Même ordre que les sections de la page (src/App.jsx).
+export const NAV_ITEMS = ['home', 'about', 'projects', 'skills', 'contact'];
 const MOBILE_QUERY = '(max-width: 899.98px)';
 
 function LanguageSwitcher({ className }) {

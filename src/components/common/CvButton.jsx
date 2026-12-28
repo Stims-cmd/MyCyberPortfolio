@@ -13,8 +13,9 @@ import styles from './CvButton.module.css';
  * variant : 'primary' (hero) | 'compact' (en-tête)
  */
 export default function CvButton({ variant = 'primary' }) {
-  const { t } = useI18n();
-  const url = assetUrl(site.cv.file);
+  const { t, l } = useI18n();
+  const file = l(site.cv?.file, null); // chemin unique ou { fr, en, es }
+  const url = assetUrl(file);
   const status = useAssetAvailable(url);
   const className = `${styles.button} ${styles[variant]}`;
 
@@ -28,7 +29,7 @@ export default function CvButton({ variant = 'primary' }) {
     );
   }
 
-  const fileName = site.cv.file.split('/').pop();
+  const fileName = file.split('/').pop();
   return (
     <a className={className} href={url} download={fileName} type="application/pdf">
       <Download size={18} aria-hidden="true" />

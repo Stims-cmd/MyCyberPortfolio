@@ -1,8 +1,7 @@
 import { site } from '../../config/site.js';
 import { useI18n } from '../../hooks/useI18n.jsx';
 import { formatMonth } from '../../utils/localize.js';
-import { externalUrl } from '../../utils/links.js';
-import { GithubIcon, LinkedinIcon } from '../common/BrandIcons.jsx';
+import { socialLinks } from '../common/social.js';
 import CvButton from '../common/CvButton.jsx';
 import CertificationBadges from '../Certifications/CertificationBadges.jsx';
 import Portrait from './Portrait.jsx';
@@ -41,15 +40,11 @@ function Availability() {
 
 function SocialLinks() {
   const { t } = useI18n();
-  const items = [
-    { key: 'linkedin', url: externalUrl(site.social?.linkedin), Icon: LinkedinIcon },
-    { key: 'github', url: externalUrl(site.social?.github), Icon: GithubIcon },
-  ].filter((i) => i.url);
-  if (!items.length) return null;
+  if (!socialLinks.length) return null;
 
   return (
     <ul className={styles.social} aria-label={t('hero.socialLabel')}>
-      {items.map(({ key, url, Icon }) => (
+      {socialLinks.map(({ key, url, Icon }) => (
         <li key={key}>
           <a href={url} target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
             <Icon size={20} />

@@ -13,7 +13,7 @@ function Period({ start, end }) {
   if (!start && !end) return null;
   return (
     <p className={styles.period}>
-      <span className="visually-hidden">{t('timeline.period')} : </span>
+      <span className="visually-hidden">{t('timeline.period')} </span>
       {start && <time dateTime={start}>{formatMonth(start, lang)}</time>}
       {start && ' – '}
       {end ? <time dateTime={end}>{formatMonth(end, lang)}</time> : t('timeline.present')}

@@ -9,14 +9,33 @@ const dictionaries = { fr, en, es };
 const STORAGE_KEY = 'sd-lang';
 const available = site.languages.filter((l) => dictionaries[l]);
 
+const URL_PARAM = 'lang';
+const pick = (code) => {
+  const short = String(code ?? '').toLowerCase().split('-')[0];
+  return available.includes(short) ? short : null;
+};
+
+/**
+ * Langue au chargement, par ordre de priorité :
+ * 1. paramètre d'URL (?lang=en), pour partager un lien dans une langue précise ;
+ * 2. choix mémorisé lors d'une visite précédente ;
+ * 3. langue du navigateur, si `site.detectBrowserLanguage` est activé ;
+ * 4. langue par défaut de la configuration, puis français.
+ */
 function initialLanguage() {
+  const fromUrl = pick(new URLSearchParams(window.location.search).get(URL_PARAM));
+  if (fromUrl) return fromUrl;
   try {
-    const stored = localStorage.getItem(STORAGE_KEY);
-    if (available.includes(stored)) return stored;
+    const stored = pick(localStorage.getItem(STORAGE_KEY));
+    if (stored) return stored;
   } catch {
     /* stockage indisponible */
   }
-  return available.includes(site.defaultLanguage) ? site.defaultLanguage : FALLBACK_LANGUAGE;
+  if (site.detectBrowserLanguage) {
+    const fromBrowser = (navigator.languages ?? [navigator.language]).map(pick).find(Boolean);
+    if (fromBrowser) return fromBrowser;
+  }
+  return pick(site.defaultLanguage) ?? FALLBACK_LANGUAGE;
 }
 
 const I18nContext = createContext(null);
@@ -31,6 +50,12 @@ export function I18nProvider({ children }) {
       localStorage.setItem(STORAGE_KEY, next);
     } catch {
       /* stockage indisponible */
+    }
+    // Garde un éventuel ?lang= de l'URL cohérent avec le choix, sans recharger.
+    const url = new URL(window.location.href);
+    if (url.searchParams.has(URL_PARAM)) {
+      url.searchParams.set(URL_PARAM, next);
+      window.history.replaceState(window.history.state, '', url);
     }
   }, []);
 

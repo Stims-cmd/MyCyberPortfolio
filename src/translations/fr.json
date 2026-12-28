@@ -32,7 +32,6 @@
     "ecole": "École"
   },
   "common": {
-    "underConstruction": "Section en construction.",
     "demoData": "Données de démonstration",
     "newTab": "(s’ouvre dans un nouvel onglet)"
   },
@@ -142,6 +141,29 @@
       "experience": "Expérience"
     },
     "modules": "Modules de cours ({count})",
-    "period": "Période"
+    "period": "Période :"
+  },
+  "contact": {
+    "intro": "Une question, une proposition d’alternance ou simplement l’envie d’échanger ? Le plus simple est de m’écrire par e-mail ou sur LinkedIn.",
+    "emailLabel": "Adresse e-mail",
+    "write": "M’écrire",
+    "copy": "Copier l’adresse",
+    "copied": "Adresse copiée",
+    "copiedAnnounce": "Adresse e-mail copiée dans le presse-papiers.",
+    "empty": "Les coordonnées seront ajoutées prochainement.",
+    "channels": {
+      "linkedin": {
+        "name": "LinkedIn",
+        "hint": "Échanger et suivre mon parcours"
+      },
+      "github": {
+        "name": "GitHub",
+        "hint": "Consulter mon code et mes projets"
+      }
+    }
+  },
+  "footer": {
+    "note": "Conçu et développé par mes soins, hébergé sur GitHub Pages.",
+    "backToTop": "Retour en haut"
   }
 }

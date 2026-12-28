@@ -6,8 +6,10 @@ import About from './components/About/About.jsx';
 import Projects from './components/Projects/Projects.jsx';
 import Skills from './components/Skills/Skills.jsx';
 import Timeline from './components/Timeline/Timeline.jsx';
-import styles from './App.module.css';
+import Contact from './components/Contact/Contact.jsx';
+import Footer from './components/Footer/Footer.jsx';
 
+// L'ordre des sections doit rester cohérent avec NAV_ITEMS (Navbar.jsx).
 export default function App() {
   const { t } = useI18n();
 
@@ -24,12 +26,9 @@ export default function App() {
         <Projects />
         <Skills />
         <Timeline />
-        {/* Contact : squelette provisoire, à construire. */}
-        <section id="contact" className={`container ${styles.section}`} aria-labelledby="contact-title">
-          <h2 id="contact-title">{t('sections.contact')}</h2>
-          <p className={styles.muted}>{t('common.underConstruction')}</p>
-        </section>
+        <Contact />
       </main>
+      <Footer />
     </>
   );
 }

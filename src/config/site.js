@@ -32,6 +32,8 @@ export const site = {
 
   // CV — déposer le PDF dans public/assets/cv/ puis renseigner le chemin
   // relatif, ex. 'assets/cv/CV-Simon-Duchanaud.pdf'. Respecter la casse exacte.
+  // Un CV par langue est possible : file: { fr: '…-fr.pdf', en: '…-en.pdf', es: '…-es.pdf' }
+  // (une langue sans CV utilise la version française).
   cv: {
     file: null,
   },
@@ -48,8 +50,12 @@ export const site = {
   },
 
   // Langue par défaut et langues disponibles (doivent exister dans src/translations/).
+  // Au premier passage, la langue du navigateur est utilisée si elle est
+  // disponible (sinon la langue par défaut). Le choix du visiteur est ensuite
+  // mémorisé. Un lien peut forcer une langue : …/MyCyberPortfolio/?lang=en
   defaultLanguage: 'fr',
   languages: ['fr', 'en', 'es'],
+  detectBrowserLanguage: true,
 
   // Recherche d'alternance.
   availability: {

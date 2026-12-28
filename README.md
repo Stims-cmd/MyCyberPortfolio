@@ -2,7 +2,7 @@
 
 Portfolio de Simon DUCHANAUD, étudiant en cybersécurité. Site statique : React et Vite, publié sur GitHub Pages.
 
-> Développement par phases : voir `Claude.md`. Phase 1 (fondations) terminée.
+> Développement par phases : voir `Claude.md`. Phases 1 à 5 terminées.
 
 ## Démarrer
 
@@ -31,6 +31,14 @@ Aucun composant n'est à modifier pour mettre à jour le contenu :
 - Une valeur à `null` signifie que l'information n'a pas encore été fournie : l'élément est simplement masqué.
 - Les fichiers (photo, CV, logos, images de projets) vont dans `public/assets/…`. Ils sont référencés sans `/` initial, par exemple `assets/cv/CV.pdf`. **Respectez la casse exacte** : GitHub Pages distingue les majuscules des minuscules.
 - Les projets `demo: true` ne s'affichent qu'en développement. Ils sont exclus du site compilé.
+
+## Langues (FR / EN / ES)
+
+- Textes de l'interface : `src/translations/fr.json`, `en.json`, `es.json`. Les trois fichiers doivent avoir les mêmes clés ; une clé absente retombe sur le français (avertissement dans la console en développement).
+- Contenus (projets, compétences, parcours, À propos, configuration) : champs `{ fr, en, es }` directement dans les fichiers de données. Une langue manquante retombe sur le français. Une simple chaîne (nom d'outil, d'organisme…) est affichée telle quelle dans toutes les langues.
+- Langue au chargement : paramètre d'URL `?lang=en`, sinon le choix mémorisé du visiteur, sinon la langue du navigateur (`detectBrowserLanguage` dans `site.js`), sinon `defaultLanguage`.
+- Pour partager le portfolio dans une langue précise : `https://<compte>.github.io/MyCyberPortfolio/?lang=en` (ou `es`).
+- Un CV par langue est possible : `cv.file: { fr: '…', en: '…', es: '…' }` dans `site.js`.
 
 ## Chemin de base GitHub Pages
 
