@@ -163,7 +163,7 @@
     }
   },
   "footer": {
-    "note": "Diseñado y desarrollado por mí, alojado en GitHub Pages.",
+    "note": "Diseñado y desarrollado con Claude (Gracias Anthropic), alojado en GitHub Pages.",
     "backToTop": "Volver arriba"
   }
 }

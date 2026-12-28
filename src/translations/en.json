@@ -163,7 +163,7 @@
     }
   },
   "footer": {
-    "note": "Designed and built by me, hosted on GitHub Pages.",
+    "note": "Designed and built with Claude (Thank you Anthropic), hosted on GitHub Pages.",
     "backToTop": "Back to top"
   }
 }
