@@ -62,5 +62,36 @@
     "rowLabel": "Certificaciones",
     "issuedBy": "Emitida por {issuer}",
     "issuedOn": "Obtenida en {date}"
+  },
+  "projects": {
+    "intro": "Una selección de proyectos realizados en clase, en la empresa o en mi tiempo libre. Cada ficha explica de forma sencilla el objetivo y las herramientas utilizadas.",
+    "searchLabel": "Buscar un proyecto",
+    "searchPlaceholder": "Buscar un proyecto, una herramienta, una palabra clave…",
+    "clearSearch": "Borrar la búsqueda",
+    "filterLabel": "Filtrar por categoría",
+    "all": "Todos",
+    "reset": "Restablecer los filtros",
+    "results": {
+      "zero": "Ningún proyecto mostrado",
+      "one": "1 proyecto mostrado",
+      "other": "{count} proyectos mostrados"
+    },
+    "emptyTitle": "Ningún proyecto coincide con su búsqueda",
+    "emptyHint": "Pruebe con otra palabra clave o quite un filtro.",
+    "noProjects": "Los proyectos se añadirán muy pronto.",
+    "view": "Ver el proyecto",
+    "toolsLabel": "Herramientas utilizadas",
+    "moreTools": "y {count} herramienta(s) más",
+    "originLabel": "Origen:",
+    "categoryLabel": "Categoría:",
+    "demoTag": "Demo"
+  },
+  "modal": {
+    "close": "Cerrar",
+    "objectives": "Objetivos",
+    "tools": "Software y herramientas",
+    "links": "Enlaces",
+    "github": "Ver el código en GitHub",
+    "demoNotice": "Proyecto ficticio de demostración: será sustituido por un proyecto real."
   }
 }

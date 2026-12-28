@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <!-- Image de DÉMONSTRATION, à supprimer avec les projets fictifs. -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#191B2A"/>
+      <stop offset="1" stop-color="#2a1424"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#g)"/>
+  <g fill="none" stroke="#F0F0EE" stroke-opacity="0.12">
+    <circle cx="1100" cy="420" r="320"/>
+    <circle cx="1100" cy="420" r="210"/>
+    <line x1="0" y1="760" x2="1600" y2="760"/>
+  </g>
+  <path d="M780 420 A320 320 0 0 1 1100 100" fill="none" stroke="#D4145A" stroke-width="4"/>
+  <text x="120" y="880" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" fill="#F0F0EE" fill-opacity="0.5">IMAGE DE DÉMONSTRATION</text>
+</svg>

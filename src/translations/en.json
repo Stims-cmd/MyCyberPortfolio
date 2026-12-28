@@ -62,5 +62,36 @@
     "rowLabel": "Certifications",
     "issuedBy": "Issued by {issuer}",
     "issuedOn": "Earned in {date}"
+  },
+  "projects": {
+    "intro": "A selection of projects completed at school, at work or in my spare time. Each one explains in plain words what it was for and which tools were used.",
+    "searchLabel": "Search projects",
+    "searchPlaceholder": "Search a project, a tool, a keyword…",
+    "clearSearch": "Clear search",
+    "filterLabel": "Filter by category",
+    "all": "All",
+    "reset": "Reset filters",
+    "results": {
+      "zero": "No projects shown",
+      "one": "1 project shown",
+      "other": "{count} projects shown"
+    },
+    "emptyTitle": "No project matches your search",
+    "emptyHint": "Try another keyword or remove a filter.",
+    "noProjects": "Projects will be added very soon.",
+    "view": "View project",
+    "toolsLabel": "Tools used",
+    "moreTools": "and {count} more tool(s)",
+    "originLabel": "Origin:",
+    "categoryLabel": "Category:",
+    "demoTag": "Demo"
+  },
+  "modal": {
+    "close": "Close",
+    "objectives": "Goals",
+    "tools": "Software and tools",
+    "links": "Links",
+    "github": "View the code on GitHub",
+    "demoNotice": "Fictional demo project: it will be replaced by a real one."
   }
 }

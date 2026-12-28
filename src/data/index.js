@@ -16,6 +16,7 @@ import {
 } from '../utils/validate.js';
 
 export { categories, origins, scale, about };
+export const categoriesById = Object.fromEntries(categories.map((c) => [c.id, c]));
 export const projects = normalizeProjects(rawProjects);
 export const certifications = normalizeCertifications(rawCertifications);
 export const skills = normalizeSkills(rawSkills, scale.max);

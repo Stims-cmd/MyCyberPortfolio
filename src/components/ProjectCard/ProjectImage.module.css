@@ -1,0 +1,13 @@
+.media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--ink-2);
+}
+
+.media img,
+.visual {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
