@@ -9,7 +9,14 @@
     "projects": "Projects",
     "about": "About",
     "skills": "Skills",
-    "contact": "Contact"
+    "contact": "Contact",
+    "homeLink": "{name} — back to home",
+    "language": "Language",
+    "themeToDark": "Switch to dark theme",
+    "themeToLight": "Switch to light theme",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skip": "Skip to content"
   },
   "sections": {
     "certifications": "Certifications",
@@ -26,6 +33,34 @@
   },
   "common": {
     "underConstruction": "Section under construction.",
-    "demoData": "Demo data"
+    "demoData": "Demo data",
+    "newTab": "(opens in a new tab)"
+  },
+  "languages": {
+    "fr": "Français",
+    "en": "English",
+    "es": "Español"
+  },
+  "hero": {
+    "greeting": "Hi, I’m",
+    "socialLabel": "Professional networks",
+    "availability": {
+      "start": "Start date",
+      "rhythm": "Schedule"
+    }
+  },
+  "social": {
+    "linkedin": "{name}’s LinkedIn profile",
+    "github": "{name}’s GitHub profile"
+  },
+  "cv": {
+    "download": "Download my résumé",
+    "short": "CV",
+    "unavailable": "Résumé coming soon"
+  },
+  "certifications": {
+    "rowLabel": "Certifications",
+    "issuedBy": "Issued by {issuer}",
+    "issuedOn": "Earned in {date}"
   }
 }

@@ -23,11 +23,11 @@ export const site = {
     es: '[Frase provisional] Una frase breve que presente su enfoque de la ciberseguridad.',
   },
 
-  // Coordonnées — À FOURNIR. Ne pas inventer.
-  email: null, // ex. 'prenom.nom@exemple.fr'
+  // Coordonnées. Laisser `null` si non disponible.
+  email: 'sduchanaud@guardiaschool.fr',
   social: {
-    linkedin: null, // ex. 'https://www.linkedin.com/in/votre-profil/'
-    github: null, // ex. 'https://github.com/votre-compte'
+    linkedin: 'https://www.linkedin.com/in/simon-duchanaud',
+    github: 'https://github.com/Stims-cmd',
   },
 
   // CV — déposer le PDF dans public/assets/cv/ puis renseigner le chemin
@@ -54,10 +54,10 @@ export const site = {
   // Recherche d'alternance.
   availability: {
     open: true, // passer à false pour masquer l'encart
-    field: {
-      fr: 'Alternance en cybersécurité',
-      en: 'Cybersecurity work-study position',
-      es: 'Contrato de alternancia en ciberseguridad',
+    headline: {
+      fr: 'Recherche d’alternance en cybersécurité',
+      en: 'Seeking a cybersecurity work-study position',
+      es: 'Busco contrato de alternancia en ciberseguridad',
     },
     startDate: '2027-09', // AAAA-MM, formaté selon la langue à l'affichage
     rhythm: {

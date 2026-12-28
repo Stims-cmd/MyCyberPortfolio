@@ -9,7 +9,14 @@
     "projects": "Proyectos",
     "about": "Sobre mí",
     "skills": "Competencias",
-    "contact": "Contacto"
+    "contact": "Contacto",
+    "homeLink": "{name} — volver al inicio",
+    "language": "Idioma",
+    "themeToDark": "Activar el tema oscuro",
+    "themeToLight": "Activar el tema claro",
+    "openMenu": "Abrir el menú",
+    "closeMenu": "Cerrar el menú",
+    "skip": "Ir al contenido"
   },
   "sections": {
     "certifications": "Certificaciones",
@@ -26,6 +33,34 @@
   },
   "common": {
     "underConstruction": "Sección en construcción.",
-    "demoData": "Datos de demostración"
+    "demoData": "Datos de demostración",
+    "newTab": "(se abre en una pestaña nueva)"
+  },
+  "languages": {
+    "fr": "Français",
+    "en": "English",
+    "es": "Español"
+  },
+  "hero": {
+    "greeting": "Hola, soy",
+    "socialLabel": "Redes profesionales",
+    "availability": {
+      "start": "Incorporación",
+      "rhythm": "Ritmo"
+    }
+  },
+  "social": {
+    "linkedin": "Perfil de LinkedIn de {name}",
+    "github": "Perfil de GitHub de {name}"
+  },
+  "cv": {
+    "download": "Descargar mi CV",
+    "short": "CV",
+    "unavailable": "CV disponible próximamente"
+  },
+  "certifications": {
+    "rowLabel": "Certificaciones",
+    "issuedBy": "Emitida por {issuer}",
+    "issuedOn": "Obtenida en {date}"
   }
 }
