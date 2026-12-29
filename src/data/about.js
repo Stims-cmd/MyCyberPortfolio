@@ -52,6 +52,19 @@ Curioso por naturaleza, me gusta descubrir cómo funcionan las cosas y profundiz
     es: `Curioso, riguroso y organizado, me gusta analizar y comprender los problemas. Valoro tanto la autonomía como el trabajo en equipo, y el rally refuerza mi sentido de la responsabilidad y mi atención al detalle. Ante todo, intento comprender lo que hago, aprender de mis errores y progresar.`,
   },
 
+  // Rapport à l'IA
+  ai: {
+    fr: `J'utilise l'IA avant tout pour apprendre et pour m'assister dans mes projets. Je me sers notamment d'agents IA pour me créer des TP sur lesquels m'entraîner, ou pour développer des idées de projets.
+
+Mon but n'est pas de la laisser réfléchir à ma place, mais de pratiquer et de comprendre ce que je fais. Je garde aussi un regard critique sur ses réponses, car elle peut se tromper.`,
+    en: `I use AI first and foremost to learn and to support me in my projects. In particular, I use AI agents to create hands-on labs to practise on, or to develop project ideas.
+
+My aim is not to let it think for me, but to practise and understand what I am doing. I also keep a critical eye on its answers, because it can be wrong.`,
+    es: `Utilizo la IA ante todo para aprender y para que me ayude en mis proyectos. En particular, uso agentes de IA para crearme prácticas con las que entrenarme o para desarrollar ideas de proyectos.
+
+Mi objetivo no es dejar que piense por mí, sino practicar y comprender lo que hago. También mantengo una mirada crítica sobre sus respuestas, porque puede equivocarse.`,
+  },
+
   // Objectif professionnel
   goal: {
     fr: `Je souhaite construire mon parcours dans la cybersécurité et rejoindre une équipe où je pourrai mettre en pratique mes connaissances, participer à des projets concrets et progresser aux côtés de professionnels expérimentés.

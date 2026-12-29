@@ -4,7 +4,7 @@ import SectionHeader from '../common/SectionHeader.jsx';
 import styles from './About.module.css';
 
 // Ordre d'affichage des blocs ; un bloc à `null` dans src/data/about.js est masqué.
-const BLOCKS = ['background', 'interests', 'motivation', 'approach', 'qualities'];
+const BLOCKS = ['background', 'interests', 'motivation', 'approach', 'qualities', 'ai'];
 
 /** Découpe un texte en paragraphes (séparés par une ligne vide). */
 function Paragraphs({ text, className, firstClassName }) {
