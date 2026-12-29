@@ -89,6 +89,133 @@ Después diseñé y configuré una infraestructura adaptada a sus necesidades (A
     ],
   },
   {
+    id: 'applyswipe',
+    category: 'dev',
+    origin: 'perso',
+    title: {
+      fr: 'ApplySwipe, trier les offres de stage et d’alternance d’un geste',
+      en: 'ApplySwipe, sorting internship and work-study offers with a swipe',
+      es: 'ApplySwipe, clasificar ofertas de prácticas y alternancia con un gesto',
+    },
+    summary: {
+      fr: 'Une application web qui rassemble les offres de stage et d’alternance en cybersécurité et permet de les trier une par une en les faisant glisser, comme sur une appli de rencontre.',
+      en: 'A web app that gathers cybersecurity internship and work-study offers and lets you sort them one by one with a swipe, like a dating app.',
+      es: 'Una aplicación web que reúne las ofertas de prácticas y alternancia en ciberseguridad y permite clasificarlas una a una deslizándolas, como en una app de citas.',
+    },
+    presentation: {
+      fr: `Projet personnel réalisé en décembre 2026, pour faciliter ma propre recherche de stage et d’alternance.
+
+ApplySwipe collecte les offres uniquement depuis des API officielles (La bonne alternance, Jooble, pages carrières d’entreprises), sans aspirer de site. Chaque offre devient une fiche claire (rémunération, durée, télétravail, missions, profil recherché), classée selon sa pertinence pour la cybersécurité. Il suffit de la faire glisser à droite pour la garder, ou à gauche pour l’écarter, y compris sur téléphone.
+
+Même pour un outil personnel, j’ai appliqué les bonnes pratiques de sécurité web : contenu des offres traité comme non fiable, requêtes SQL paramétrées, protection CSRF, politique de sécurité du contenu (CSP), clés d’API hors du code et dépendances vérifiées. L’application est couverte par des tests automatisés.`,
+      en: `Personal project built in December 2026 to make my own internship and work-study search easier.
+
+ApplySwipe collects offers only from official APIs (La bonne alternance, Jooble, company career pages), without scraping any website. Each offer becomes a clear card (pay, duration, remote work, tasks, desired profile), ranked by its relevance to cybersecurity. Swipe right to keep it or left to dismiss it, on a phone too.
+
+Even for a personal tool, I applied web security best practices: offer content treated as untrusted, parameterised SQL queries, CSRF protection, a content security policy (CSP), API keys kept out of the code and audited dependencies. The application is covered by automated tests.`,
+      es: `Proyecto personal realizado en diciembre de 2026 para facilitar mi propia búsqueda de prácticas y alternancia.
+
+ApplySwipe recopila las ofertas únicamente desde API oficiales (La bonne alternance, Jooble, páginas de empleo de empresas), sin extraer datos de ningún sitio web. Cada oferta se convierte en una ficha clara (remuneración, duración, teletrabajo, misiones, perfil buscado), ordenada según su pertinencia para la ciberseguridad. Basta con deslizarla a la derecha para guardarla o a la izquierda para descartarla, también en el móvil.
+
+Incluso para una herramienta personal, apliqué buenas prácticas de seguridad web: contenido de las ofertas tratado como no fiable, consultas SQL parametrizadas, protección CSRF, política de seguridad de contenido (CSP), claves de API fuera del código y dependencias auditadas. La aplicación está cubierta por pruebas automatizadas.`,
+    },
+    objectives: {
+      fr: [
+        'Rassembler des offres issues de plusieurs API officielles, sans doublon',
+        'Présenter chaque offre de façon claire et la classer par pertinence',
+        'Proposer une interface tactile utilisable sur téléphone',
+        'Appliquer les bonnes pratiques de sécurité web',
+        'Tester l’application avec pytest',
+      ],
+      en: [
+        'Gather offers from several official APIs, without duplicates',
+        'Present each offer clearly and rank it by relevance',
+        'Provide a touch interface that works on a phone',
+        'Apply web security best practices',
+        'Test the application with pytest',
+      ],
+      es: [
+        'Reunir ofertas de varias API oficiales, sin duplicados',
+        'Presentar cada oferta con claridad y ordenarla por pertinencia',
+        'Ofrecer una interfaz táctil utilizable en el móvil',
+        'Aplicar buenas prácticas de seguridad web',
+        'Probar la aplicación con pytest',
+      ],
+    },
+    tools: ['Python', 'Flask', 'SQLite', 'Jinja', 'JavaScript', 'pytest', 'pip-audit', 'Tailscale'],
+    keywords: ['recherche d’alternance', 'API', 'sécurité web', 'CSRF', 'CSP', 'application web', 'swipe', 'mobile'],
+  },
+  {
+    id: 'dashboard-jarvis',
+    category: 'dev',
+    origin: 'perso',
+    title: {
+      fr: 'Jarvis, mon tableau de bord personnel sécurisé',
+      en: 'Jarvis, my secure personal dashboard',
+      es: 'Jarvis, mi panel personal seguro',
+    },
+    summary: {
+      fr: 'Un tableau de bord web auto-hébergé qui rassemble ma veille cyber quotidienne, la surveillance de ma propre exposition en ligne et le suivi de mes candidatures.',
+      en: 'A self-hosted web dashboard bringing together my daily cyber news, monitoring of my own online exposure and tracking of my job applications.',
+      es: 'Un panel web autoalojado que reúne mi vigilancia diaria de ciberseguridad, la supervisión de mi propia exposición en internet y el seguimiento de mis candidaturas.',
+    },
+    presentation: {
+      fr: `Projet personnel développé depuis octobre 2026. Jarvis est un tableau de bord en fenêtres, où chaque module collecte des informations et les affiche dans sa propre fenêtre.
+
+Veille cyber : deux fois par jour, Jarvis lit les alertes publiques du CERT-FR et l’actualité cyber, puis l’IA Claude en rédige une revue de presse d’environ cinq minutes. OSINT : chaque semaine, il vérifie ce qu’on peut trouver publiquement sur moi (fuites de données, comptes associés à mes pseudos, mentions de mon nom), et présente ces résultats comme le ferait un attaquant, avec la parade à chaque risque. D’autres modules suivent mes candidatures et gèrent mes agents IA.
+
+La sécurité est au cœur du projet : mot de passe haché (Argon2), double authentification, limitation des tentatives de connexion, outils tiers exécutés dans des conteneurs isolés, et accès à distance uniquement par un réseau privé chiffré (Tailscale), sans port ouvert sur Internet.`,
+      en: `Personal project under development since October 2026. Jarvis is a window-based dashboard where each module collects information and shows it in its own window.
+
+Cyber news: twice a day, Jarvis reads public alerts from CERT-FR (the French government CERT) and cyber news, and Claude AI writes a review of about five minutes. OSINT: every week, it checks what can be found publicly about me (data breaches, accounts linked to my usernames, mentions of my name) and presents the results the way an attacker would, with a countermeasure for each risk. Other modules track my job applications and manage my AI agents.
+
+Security is at the heart of the project: hashed password (Argon2), two-factor authentication, login rate limiting, third-party tools run in isolated containers, and remote access only through an encrypted private network (Tailscale), with no port open to the Internet.`,
+      es: `Proyecto personal en desarrollo desde octubre de 2026. Jarvis es un panel en ventanas, donde cada módulo recopila información y la muestra en su propia ventana.
+
+Vigilancia de ciberseguridad: dos veces al día, Jarvis lee las alertas públicas del CERT-FR (el CERT del Gobierno francés) y la actualidad cibernética, y la IA Claude redacta una revista de prensa de unos cinco minutos. OSINT: cada semana, comprueba lo que se puede encontrar públicamente sobre mí (filtraciones de datos, cuentas asociadas a mis seudónimos, menciones de mi nombre) y presenta los resultados como lo haría un atacante, con la contramedida para cada riesgo. Otros módulos siguen mis candidaturas y gestionan mis agentes de IA.
+
+La seguridad está en el centro del proyecto: contraseña con hash (Argon2), doble autenticación, limitación de intentos de inicio de sesión, herramientas de terceros ejecutadas en contenedores aislados y acceso remoto únicamente a través de una red privada cifrada (Tailscale), sin ningún puerto abierto a internet.`,
+    },
+    objectives: {
+      fr: [
+        'Automatiser ma veille cyber à partir de sources officielles',
+        'Surveiller ma propre exposition publique (OSINT) et savoir comment la réduire',
+        'Concevoir une application sécurisée dès le départ',
+        'Isoler le code tiers et les agents IA dans des conteneurs dédiés',
+        'Déployer une application complète avec Docker',
+      ],
+      en: [
+        'Automate my cyber news watch using official sources',
+        'Monitor my own public exposure (OSINT) and learn how to reduce it',
+        'Design an application that is secure from the start',
+        'Isolate third-party code and AI agents in dedicated containers',
+        'Deploy a complete application with Docker',
+      ],
+      es: [
+        'Automatizar mi vigilancia de ciberseguridad a partir de fuentes oficiales',
+        'Supervisar mi propia exposición pública (OSINT) y saber cómo reducirla',
+        'Diseñar una aplicación segura desde el principio',
+        'Aislar el código de terceros y los agentes de IA en contenedores dedicados',
+        'Desplegar una aplicación completa con Docker',
+      ],
+    },
+    tools: ['Python', 'FastAPI', 'React', 'TypeScript', 'SQLite', 'Docker', 'nginx', 'Tailscale', 'API Claude', 'Sherlock'],
+    keywords: [
+      'veille cyber',
+      'CERT-FR',
+      'OSINT',
+      'empreinte numérique',
+      'double authentification',
+      'TOTP',
+      'Argon2',
+      'IA',
+      'AI',
+      'agents',
+      'auto-hébergement',
+      'dashboard',
+    ],
+  },
+  {
     id: 'supervision-isr',
     category: 'soc',
     origin: 'ecole',
@@ -442,6 +569,61 @@ Preparé un entorno de pruebas dedicado, documenté cada regla (antes / después
     keywords: ['SOC', 'SIEM', 'supervision', 'normalisation', 'documentation', 'logs', 'ENS de Lyon'],
   },
   {
+    id: 'messagerie-chiffree',
+    category: 'dev',
+    origin: 'ecole',
+    title: {
+      fr: 'Messagerie chiffrée de bout en bout, codée de zéro',
+      en: 'End-to-end encrypted chat, built from scratch',
+      es: 'Mensajería cifrada de extremo a extremo, programada desde cero',
+    },
+    summary: {
+      fr: 'Une messagerie instantanée dont les messages restent illisibles pour quiconque les intercepte, avec des algorithmes de chiffrement programmés nous-mêmes.',
+      en: 'An instant messaging app whose messages stay unreadable to anyone who intercepts them, using encryption algorithms we programmed ourselves.',
+      es: 'Una mensajería instantánea cuyos mensajes son ilegibles para quien los intercepte, con algoritmos de cifrado programados por nosotros mismos.',
+    },
+    presentation: {
+      fr: `Projet réalisé en binôme dans le cadre du cours de cryptographie à Guardia.
+
+Nous avons développé une messagerie en temps réel, avec un serveur et une interface graphique, dans laquelle les messages circulent entièrement chiffrés sur le réseau. Même une personne qui intercepterait le trafic ne pourrait pas les lire.
+
+Le système combine trois mécanismes : RSA pour échanger les clés de façon sûre à la connexion, AES pour chiffrer rapidement les messages, et SHA-256 pour vérifier qu’aucun message n’a été modifié. Ces algorithmes ont été programmés à partir de leurs principes mathématiques, sans bibliothèque de cryptographie existante, pour bien comprendre leur fonctionnement.`,
+      en: `Project carried out in pairs as part of the cryptography course at Guardia.
+
+We built a real-time messaging app, with a server and a graphical interface, in which messages travel fully encrypted across the network. Even someone intercepting the traffic could not read them.
+
+The system combines three mechanisms: RSA to exchange keys securely when connecting, AES to encrypt messages quickly, and SHA-256 to check that no message has been altered. These algorithms were programmed from their mathematical principles, without any existing cryptography library, to really understand how they work.`,
+      es: `Proyecto realizado en pareja en el marco del curso de criptografía en Guardia.
+
+Desarrollamos una mensajería en tiempo real, con un servidor y una interfaz gráfica, en la que los mensajes circulan totalmente cifrados por la red. Incluso alguien que interceptara el tráfico no podría leerlos.
+
+El sistema combina tres mecanismos: RSA para intercambiar las claves de forma segura al conectarse, AES para cifrar rápidamente los mensajes y SHA-256 para comprobar que ningún mensaje ha sido modificado. Estos algoritmos se programaron a partir de sus principios matemáticos, sin ninguna biblioteca de criptografía existente, para comprender bien su funcionamiento.`,
+    },
+    objectives: {
+      fr: [
+        'Comprendre le chiffrement asymétrique (RSA) et symétrique (AES)',
+        'Implémenter ces algorithmes sans bibliothèque de cryptographie',
+        'Vérifier l’intégrité des messages avec SHA-256',
+        'Développer un serveur et un client communiquant en réseau (TCP)',
+      ],
+      en: [
+        'Understand asymmetric (RSA) and symmetric (AES) encryption',
+        'Implement these algorithms without a cryptography library',
+        'Check message integrity with SHA-256',
+        'Develop a server and a client communicating over the network (TCP)',
+      ],
+      es: [
+        'Comprender el cifrado asimétrico (RSA) y simétrico (AES)',
+        'Implementar estos algoritmos sin biblioteca de criptografía',
+        'Verificar la integridad de los mensajes con SHA-256',
+        'Desarrollar un servidor y un cliente que se comunican en red (TCP)',
+      ],
+    },
+    tools: ['Python', 'RSA', 'AES', 'SHA-256', 'TCP', 'Tkinter'],
+    keywords: ['cryptographie', 'chiffrement', 'chiffrement de bout en bout', 'réseau', 'messagerie', 'encryption'],
+    github: 'https://github.com/Stims-cmd/MessagerieChiffre',
+  },
+  {
     id: 'gestion-de-crise',
     category: 'grc',
     origin: 'ecole',
@@ -713,6 +895,7 @@ La aplicación se ejecuta en contenedores Docker y un pipeline de CI/CD (GitHub 
     },
     tools: ['Python', 'API REST', 'pytest', 'Docker', 'GitHub Actions', 'Git'],
     keywords: ['DevSecOps', 'DevOps', 'CI/CD', 'sécurité applicative', 'automatisation', 'conteneur'],
+    github: 'https://github.com/Stims-cmd/API-RPG-Taverne',
   },
   {
     id: 'cyberfolio-full-stack',
@@ -733,17 +916,17 @@ La aplicación se ejecuta en contenedores Docker y un pipeline de CI/CD (GitHub 
 
 Nous avons développé une application web complète : l’interface visible par l’utilisateur (frontend), la partie serveur (backend), une base de données et une API.
 
-L’application intègre des mécanismes de protection contre les vulnérabilités web courantes.`,
+L’application intègre des mécanismes de protection contre les vulnérabilités web courantes : mots de passe hachés, double authentification via Discord et vérification des mots de passe compromis grâce à l’API Have I Been Pwned.`,
       en: `Team project carried out at Guardia.
 
 We developed a complete web application: the user-facing interface (frontend), the server side (backend), a database and an API.
 
-The application includes protection mechanisms against common web vulnerabilities.`,
+The application includes protection mechanisms against common web vulnerabilities: hashed passwords, two-factor authentication via Discord and a check for compromised passwords using the Have I Been Pwned API.`,
       es: `Proyecto en equipo realizado en Guardia.
 
 Desarrollamos una aplicación web completa: la interfaz visible para el usuario (frontend), la parte del servidor (backend), una base de datos y una API.
 
-La aplicación integra mecanismos de protección contra las vulnerabilidades web más comunes.`,
+La aplicación integra mecanismos de protección contra las vulnerabilidades web más comunes: contraseñas con hash, doble autenticación mediante Discord y comprobación de contraseñas comprometidas con la API Have I Been Pwned.`,
     },
     objectives: {
       fr: [
@@ -763,7 +946,8 @@ La aplicación integra mecanismos de protección contra las vulnerabilidades web
       ],
     },
     tools: ['HTML', 'CSS', 'PHP', 'MySQL', 'API REST'],
-    keywords: ['développement full stack', 'sécurité web', 'travail d’équipe', 'base de données'],
+    keywords: ['développement full stack', 'sécurité web', 'travail d’équipe', 'base de données', 'double authentification', 'Have I Been Pwned', 'NosPortfolios'],
+    github: 'https://github.com/RaphaelRoumezin/projet-ue2-2-grp4a',
   },
   {
     id: 'reseau-siem',
