@@ -25,6 +25,7 @@ export const certifications = [
     id: 'stormshield-csna',
     name: 'CSNA — Certified Stormshield Network Administrator',
     issuer: 'Stormshield',
+    logo: 'assets/certifications/stormshield-csna.png',
     status: 'preparing',
     target: '2027-02',
     description: {

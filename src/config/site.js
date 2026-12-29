@@ -17,9 +17,9 @@ export const site = {
     es: 'Estudiante de ciberseguridad',
   },
   tagline: {
-    fr: 'Apprendre, expérimenter et contribuer à un monde numérique plus sûr.',
-    en: 'Learning, experimenting and helping to build a safer digital world.',
-    es: 'Aprender, experimentar y contribuir a un mundo digital más seguro.',
+    fr: 'Mon objectif : apprendre, expérimenter et contribuer à un monde numérique plus sûr.',
+    en: 'My goal: to learn, experiment and help build a safer digital world.',
+    es: 'Mi objetivo: aprender, experimentar y contribuir a un mundo digital más seguro.',
   },
 
   // Coordonnées. Laisser `null` si non disponible.
