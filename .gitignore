@@ -6,3 +6,6 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 npm-debug.log*
+
+# Images sources des projets (non publiées)
+Img Projets/
