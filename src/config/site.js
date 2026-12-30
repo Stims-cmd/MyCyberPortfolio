@@ -12,9 +12,9 @@ export const site = {
 
   // Intitulé et accroche, traduits.
   title: {
-    fr: 'Étudiant en cybersécurité',
-    en: 'Cybersecurity student',
-    es: 'Estudiante de ciberseguridad',
+    fr: 'Cybersécurité, SOC & Réseau',
+    en: 'Cybersecurity, SOC & Networks',
+    es: 'Ciberseguridad, SOC y Redes',
   },
   tagline: {
     fr: 'Mon objectif : apprendre, expérimenter et contribuer à un monde numérique plus sûr.',
