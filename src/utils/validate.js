@@ -60,7 +60,9 @@ export function normalizeProjects(list, { includeDemo = isDev } = {}) {
           .filter((l) => asUrl(l?.url))
           .map((l) => ({ label: asText(l.label) ?? l.url, url: l.url })),
       };
-    });
+    })
+    // Projets illustrés en premier ; sinon, l'ordre du fichier de données est conservé.
+    .sort((a, b) => Boolean(b.image) - Boolean(a.image));
   return uniqueById(normalized, 'Projets');
 }
 

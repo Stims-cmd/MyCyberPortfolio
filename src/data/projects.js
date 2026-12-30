@@ -20,7 +20,8 @@
  *   links: [{ label: { fr, en, es }, url: 'https://...' }], // facultatif
  *   demo: true,                        // facultatif : donnée fictive, visible en développement uniquement
  * }
- * Sans image, un visuel neutre est généré automatiquement.
+ * Sans image, un visuel neutre est généré automatiquement et le projet
+ * s'affiche après les projets illustrés. Sinon, l'ordre du fichier est respecté.
  */
 export const projects = [
   {
