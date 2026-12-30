@@ -27,6 +27,7 @@ export const site = {
   social: {
     linkedin: 'https://www.linkedin.com/in/simon-duchanaud',
     github: 'https://github.com/Stims-cmd',
+    malt: 'https://www.malt.fr/profile/simonduchanaud',
   },
 
   // CV — déposer le PDF dans public/assets/cv/ puis renseigner le chemin

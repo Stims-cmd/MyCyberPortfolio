@@ -27,9 +27,9 @@ export default function Footer() {
         <div className={styles.links}>
           {socialLinks.length > 0 && (
             <ul className={styles.social}>
-              {socialLinks.map(({ key, url, Icon }) => (
+              {socialLinks.map(({ key, url, Icon, wide }) => (
                 <li key={key}>
-                  <a href={url} target="_blank" rel="noopener noreferrer" className={styles.iconLink}>
+                  <a href={url} target="_blank" rel="noopener noreferrer" className={`${styles.iconLink} ${wide ? styles.iconWide : ''}`}>
                     <Icon size={18} />
                     <span className="visually-hidden">
                       {t(`social.${key}`, { name: site.name })} {t('common.newTab')}

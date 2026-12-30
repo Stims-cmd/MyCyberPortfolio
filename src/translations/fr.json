@@ -50,7 +50,8 @@
   },
   "social": {
     "linkedin": "Profil LinkedIn de {name}",
-    "github": "Profil GitHub de {name}"
+    "github": "Profil GitHub de {name}",
+    "malt": "Profil Malt de {name}"
   },
   "cv": {
     "download": "Télécharger mon CV",
@@ -163,6 +164,10 @@
       "github": {
         "name": "GitHub",
         "hint": "Consulter mon code et mes projets"
+      },
+      "malt": {
+        "name": "Malt",
+        "hint": "Voir mon profil freelance"
       }
     }
   },

@@ -44,9 +44,9 @@ function SocialLinks() {
 
   return (
     <ul className={styles.social} aria-label={t('hero.socialLabel')}>
-      {socialLinks.map(({ key, url, Icon }) => (
+      {socialLinks.map(({ key, url, Icon, wide }) => (
         <li key={key}>
-          <a href={url} target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
+          <a href={url} target="_blank" rel="noopener noreferrer" className={`${styles.socialLink} ${wide ? styles.socialWide : ''}`}>
             <Icon size={20} />
             <span className="visually-hidden">
               {t(`social.${key}`, { name: site.name })} {t('common.newTab')}

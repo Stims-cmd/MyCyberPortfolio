@@ -105,11 +105,11 @@ export default function Contact() {
         <div className={styles.aside}>
           {socialLinks.length > 0 && (
             <ul className={styles.channels}>
-              {socialLinks.map(({ key, url, Icon }) => (
+              {socialLinks.map(({ key, url, Icon, Mark = Icon }) => (
                 <li key={key} data-reveal-item>
                   <a className={styles.channel} href={url} target="_blank" rel="noopener noreferrer">
                     <span className={styles.channelIcon}>
-                      <Icon size={22} />
+                      <Mark size={22} />
                     </span>
                     <span className={styles.channelText}>
                       <span className={styles.channelName}>{t(`contact.channels.${key}.name`)}</span>

@@ -19,7 +19,7 @@ Aucun composant n'est à modifier pour mettre à jour le contenu :
 
 | Quoi | Fichier |
 | --- | --- |
-| Nom, accroche, e-mail, LinkedIn, GitHub, CV, portrait, alternance | `src/config/site.js` |
+| Nom, accroche, e-mail, LinkedIn, GitHub, Malt, CV, portrait, alternance | `src/config/site.js` |
 | Catégories de projets | `src/data/categories.js` |
 | Projets | `src/data/projects.js` |
 | Certifications | `src/data/certifications.js` |

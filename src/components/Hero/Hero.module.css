@@ -207,6 +207,12 @@
     transform var(--duration) var(--ease);
 }
 
+.socialWide {
+  width: auto;
+  padding-inline: var(--space-3);
+  border-radius: var(--radius-full);
+}
+
 .socialLink:hover {
   color: var(--color-accent);
   border-color: var(--color-accent);
