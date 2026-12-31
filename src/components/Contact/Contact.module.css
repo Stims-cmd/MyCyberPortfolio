@@ -102,6 +102,13 @@
   gap: var(--space-4);
 }
 
+/* Sur ordinateur, les liens démarrent à la hauteur du texte, sous le titre de la section. */
+@media (min-width: 60rem) {
+  .aside {
+    margin-top: 6.5rem;
+  }
+}
+
 .channels {
   display: grid;
   gap: var(--space-3);
@@ -165,9 +172,10 @@
   color: var(--color-accent);
 }
 
-/* Rappel alternance (même style que l'encart du hero) */
+/* Rappel alternance (même style que l'encart du hero), sur toute la largeur de la section */
 .availability {
-  padding: var(--space-3) var(--space-4);
+  grid-column: 1 / -1;
+  padding: var(--space-4);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-left: 3px solid var(--color-accent-bg);
@@ -197,6 +205,21 @@
   flex-wrap: wrap;
   gap: var(--space-2) var(--space-5);
   margin: 0;
+}
+
+@media (min-width: 60rem) {
+  .availability {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-5);
+    padding: var(--space-4) var(--space-5);
+  }
+
+  .availabilityTitle {
+    margin: 0;
+    font-size: var(--text-lg);
+  }
 }
 
 .availabilityDetails dt {

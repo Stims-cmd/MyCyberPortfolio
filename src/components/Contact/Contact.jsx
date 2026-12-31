@@ -122,8 +122,9 @@ export default function Contact() {
               ))}
             </ul>
           )}
-          <Availability />
         </div>
+
+        <Availability />
       </div>
     </section>
   );

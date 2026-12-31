@@ -30,28 +30,29 @@ export default function Skills() {
               </p>
             )}
             <RadarChart axes={axes} max={scale.max} />
-            <figcaption className={styles.caption}>
-              {hasLevels ? (
-                <>
-                  <p className={styles.scaleTitle}>{t('skills.scaleTitle')}</p>
-                  <p className={styles.scaleHint}>{t('skills.scaleHint')}</p>
-                  <dl className={styles.scale}>
-                    {steps.map((k) => (
-                      <div key={k}>
-                        <dt>
-                          <span className={styles.step}>{k}</span>
-                          {levelLabel(k)}
-                        </dt>
-                        <dd>{t(`skills.levelHints.${k}`)}</dd>
-                      </div>
-                    ))}
-                  </dl>
-                </>
-              ) : (
-                <p className={styles.pending}>{t('skills.pending')}</p>
-              )}
-            </figcaption>
           </figure>
+
+          <div className={styles.legend}>
+            {hasLevels ? (
+              <>
+                <p className={styles.scaleTitle}>{t('skills.scaleTitle')}</p>
+                <p className={styles.scaleHint}>{t('skills.scaleHint')}</p>
+                <dl className={styles.scale}>
+                  {steps.map((k) => (
+                    <div key={k}>
+                      <dt>
+                        <span className={styles.step}>{k}</span>
+                        {levelLabel(k)}
+                      </dt>
+                      <dd>{t(`skills.levelHints.${k}`)}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </>
+            ) : (
+              <p className={styles.pending}>{t('skills.pending')}</p>
+            )}
+          </div>
 
           <div className={styles.details}>
             <h3 className={styles.listTitle}>{t('skills.listTitle')}</h3>
