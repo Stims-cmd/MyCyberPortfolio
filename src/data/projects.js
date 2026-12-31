@@ -167,6 +167,7 @@ Incluso para una herramienta personal, apliqué buenas prácticas de seguridad w
     origin: 'ecole',
     team: 'team',
     date: '2026-12',
+    ongoing: true,
     title: {
       fr: 'Audit et sécurisation d’une infrastructure client',
       en: 'Auditing and securing a client infrastructure',
@@ -178,21 +179,21 @@ Incluso para una herramienta personal, apliqué buenas prácticas de seguridad w
       es: 'En una simulación con un cliente, auditar una infraestructura informática, identificar sus fallos y reconstruirla de forma más fiable y segura.',
     },
     presentation: {
-      fr: `Projet d’équipe réalisé dans le cadre du module « Techniques avancées de sécurisation ISR et automatisation » à Guardia.
+      fr: `Projet d’équipe en cours, dans le cadre du module « Techniques avancées de sécurisation ISR et automatisation » à Guardia.
 
-Dans une mise en situation de prestataire informatique, nous avons conçu une méthode d’audit et un modèle de rapport technique, puis analysé les systèmes et services réseau existants du client pour repérer les dysfonctionnements et les risques de sécurité.
+Dans une mise en situation de prestataire informatique, nous devons concevoir une méthode d’audit et un modèle de rapport technique, puis analyser les systèmes et services réseau existants du client pour repérer les dysfonctionnements et les risques de sécurité.
 
-Nous avons ensuite conçu et configuré une infrastructure adaptée à ses besoins (annuaire Active Directory, services DNS et DHCP, serveurs Windows et Linux), en appliquant les bonnes pratiques de sécurisation et en automatisant une partie de la configuration avec Ansible.`,
-      en: `Team project carried out as part of the “Advanced security techniques and automation” module (infrastructure, systems and networks) at Guardia.
+L’étape suivante consiste à concevoir et configurer une infrastructure adaptée à ses besoins (annuaire Active Directory, services DNS et DHCP, serveurs Windows et Linux), en appliquant les bonnes pratiques de sécurisation et en automatisant une partie de la configuration avec Ansible.`,
+      en: `Team project in progress, as part of the “Advanced security techniques and automation” module (infrastructure, systems and networks) at Guardia.
 
-Acting as an IT service provider, we designed an audit method and a technical report template, then analysed the client’s existing systems and network services to identify malfunctions and security risks.
+Acting as an IT service provider, we have to design an audit method and a technical report template, then analyse the client’s existing systems and network services to identify malfunctions and security risks.
 
-We then designed and configured an infrastructure suited to the client’s needs (Active Directory, DNS and DHCP services, Windows and Linux servers), applying security best practices and automating part of the configuration with Ansible.`,
-      es: `Proyecto en equipo realizado en el marco del módulo «Técnicas avanzadas de protección y automatización» (infraestructuras, sistemas y redes) en Guardia.
+The next step is to design and configure an infrastructure suited to the client’s needs (Active Directory, DNS and DHCP services, Windows and Linux servers), applying security best practices and automating part of the configuration with Ansible.`,
+      es: `Proyecto en equipo en curso, en el marco del módulo «Técnicas avanzadas de protección y automatización» (infraestructuras, sistemas y redes) en Guardia.
 
-En una simulación como proveedor de servicios informáticos, diseñamos un método de auditoría y una plantilla de informe técnico, y analizamos los sistemas y servicios de red existentes del cliente para detectar disfunciones y riesgos de seguridad.
+En una simulación como proveedor de servicios informáticos, debemos diseñar un método de auditoría y una plantilla de informe técnico, y analizar los sistemas y servicios de red existentes del cliente para detectar disfunciones y riesgos de seguridad.
 
-Después diseñamos y configuramos una infraestructura adaptada a sus necesidades (Active Directory, servicios DNS y DHCP, servidores Windows y Linux), aplicando buenas prácticas de seguridad y automatizando parte de la configuración con Ansible.`,
+La siguiente etapa consiste en diseñar y configurar una infraestructura adaptada a sus necesidades (Active Directory, servicios DNS y DHCP, servidores Windows y Linux), aplicando buenas prácticas de seguridad y automatizando parte de la configuración con Ansible.`,
     },
     objectives: {
       fr: [
@@ -239,7 +240,7 @@ Después diseñamos y configuramos una infraestructura adaptada a sus necesidade
     category: 'soc',
     origin: 'ecole',
     team: 'team',
-    date: '2026-11',
+    date: '2026-12',
     title: {
       fr: 'Supervision multi-sites et sondes sur mesure',
       en: 'Multi-site monitoring and custom probes',
@@ -307,63 +308,160 @@ Después desarrollamos y desplegamos sondas a medida para cubrir necesidades esp
     },
   },
   {
+    id: 'exercice-crise-asterion',
+    category: 'grc',
+    origin: 'ecole',
+    team: 'team',
+    date: '2026-11',
+    title: {
+      fr: 'Exercice de crise : décider après une fuite de données',
+      en: 'Crisis exercise: making decisions after a data leak',
+      es: 'Ejercicio de crisis: decidir tras una fuga de datos',
+    },
+    summary: {
+      fr: 'Dans une crise simulée, établir ce qui a été volé, vérifier que l’attaque est contenue, puis dire à la direction quand et comment reprendre l’activité.',
+      en: 'In a simulated crisis, establishing what was stolen, checking that the attack is contained, then telling management when and how to resume operations.',
+      es: 'En una crisis simulada, determinar qué se robó, comprobar que el ataque está contenido y decir a la dirección cuándo y cómo reanudar la actividad.',
+    },
+    presentation: {
+      fr: `Projet d’équipe (4 étudiants) réalisé dans le cadre du module « Exercice de gestion de crise » à Guardia.
+
+Dans ce scénario fictif, un compte piégé par hameçonnage a permis de faire sortir des fichiers sensibles de l’entreprise ASTERION, dont une liste de contacts non protégée. Notre équipe formait la cellule de crise. En croisant plusieurs sources techniques, nous avons prouvé quels fichiers étaient partis et ce qui restait protégé par le chiffrement.
+
+Le métier voulait relancer les livraisons automatiques le jour même. Un test montrait pourtant qu’une nouvelle fuite serait passée sans alerte. Nous avons donc recommandé une reprise limitée, seulement une fois l’alerte réparée, et présenté cette décision à l’oral : les gains, les risques restants et ce qui nous ferait changer d’avis.
+
+Nous avons aussi proposé des mesures durables et un plan pour préparer le chiffrement de l’entreprise à l’arrivée des ordinateurs quantiques.`,
+      en: `Team project (4 students) carried out as part of the “Crisis management exercise” module at Guardia.
+
+In this fictional scenario, an account compromised by phishing was used to take sensitive files out of a company called ASTERION, including an unprotected contact list. Our team acted as the crisis unit. By cross-checking several technical sources, we proved which files had left and what was still protected by encryption.
+
+The business wanted to restart automatic deliveries the same day. However, a test showed that a new leak would have gone unnoticed. We therefore recommended a limited restart, only once the alert was fixed, and presented this decision orally: the benefits, the remaining risks and what would change our minds.
+
+We also proposed long-term measures and a plan to prepare the company’s encryption for the arrival of quantum computers.`,
+      es: `Proyecto en equipo (4 estudiantes) realizado en el marco del módulo «Ejercicio de gestión de crisis» en Guardia.
+
+En este escenario ficticio, una cuenta comprometida mediante phishing permitió sacar archivos sensibles de la empresa ASTERION, entre ellos una lista de contactos sin proteger. Nuestro equipo formaba la célula de crisis. Contrastando varias fuentes técnicas, demostramos qué archivos habían salido y qué seguía protegido por el cifrado.
+
+El área de negocio quería reanudar las entregas automáticas ese mismo día. Sin embargo, una prueba mostraba que una nueva fuga habría pasado sin alerta. Por eso recomendamos una reanudación limitada, solo una vez reparada la alerta, y presentamos esta decisión oralmente: los beneficios, los riesgos restantes y lo que nos haría cambiar de opinión.
+
+También propusimos medidas duraderas y un plan para preparar el cifrado de la empresa ante la llegada de los ordenadores cuánticos.`,
+    },
+    objectives: {
+      fr: [
+        'Croiser les sources pour distinguer les faits prouvés des hypothèses',
+        'Vérifier l’efficacité des mesures de confinement',
+        'Comparer les options de reprise et recommander une décision',
+        'Prendre en compte les données personnelles touchées (RGPD)',
+        'Défendre la décision à l’oral devant une direction',
+      ],
+      en: [
+        'Cross-check sources to separate proven facts from assumptions',
+        'Check that the containment measures work',
+        'Compare the restart options and recommend a decision',
+        'Take the affected personal data into account (GDPR)',
+        'Defend the decision orally before management',
+      ],
+      es: [
+        'Contrastar las fuentes para distinguir los hechos probados de las hipótesis',
+        'Comprobar la eficacia de las medidas de contención',
+        'Comparar las opciones de reanudación y recomendar una decisión',
+        'Tener en cuenta los datos personales afectados (RGPD)',
+        'Defender la decisión oralmente ante la dirección',
+      ],
+    },
+    tools: ['EDR', 'Proxy', 'MFA', 'RGPD', 'AES-256', 'RSA-3072'],
+    keywords: [
+      'gestion de crise',
+      'réponse à incident',
+      'incident response',
+      'fuite de données',
+      'hameçonnage',
+      'phishing',
+      'CNIL',
+      'GDPR',
+      'post-quantique',
+      'ASTERION',
+      'crisis',
+    ],
+    image: 'assets/projects/exercice-crise-asterion.webp',
+    imageAlt: {
+      fr: 'Les trois options étudiées : reprise complète écartée, reprise limitée recommandée, dépôt manuel en attendant',
+      en: 'The three options considered: full restart rejected, limited restart recommended, manual deliveries in the meantime',
+      es: 'Las tres opciones estudiadas: reanudación completa descartada, reanudación limitada recomendada, entregas manuales mientras tanto',
+    },
+  },
+  {
     id: 'web-security-forensic',
     category: 'pentest',
     origin: 'ecole',
     team: 'team',
-    date: '2026-10',
+    date: '2026-11',
     title: {
       fr: 'Sécurité des applications web : audit et forensic',
       en: 'Web application security: auditing and forensics',
       es: 'Seguridad de aplicaciones web: auditoría y análisis forense',
     },
     summary: {
-      fr: 'Tester la sécurité d’applications web comme le ferait un attaquant, repérer les failles les plus courantes et proposer des corrections.',
-      en: 'Testing the security of web applications the way an attacker would, spotting the most common flaws and suggesting fixes.',
-      es: 'Probar la seguridad de aplicaciones web como lo haría un atacante, detectar los fallos más comunes y proponer correcciones.',
+      fr: 'Enquêter sur le piratage simulé d’un site de réservation : retrouver ce qu’a fait l’attaquant, corriger les failles et vérifier que l’attaque ne fonctionne plus.',
+      en: 'Investigating the simulated hack of a booking website: retracing what the attacker did, fixing the flaws and checking that the attack no longer works.',
+      es: 'Investigar el pirateo simulado de una web de reservas: reconstruir lo que hizo el atacante, corregir los fallos y comprobar que el ataque ya no funciona.',
     },
     presentation: {
-      fr: `Projet d’équipe réalisé dans le cadre du module « Maîtrise de l’information & intrusion » à Guardia.
+      fr: `Projet d’équipe (4 étudiants) réalisé dans le cadre du module « Maîtrise de l’information & intrusion » à Guardia.
 
-L’objectif était de comprendre comment une application web protège l’accès de ses utilisateurs (connexion, double authentification, connexion unique) et comment un attaquant peut contourner ces protections. À travers des challenges pratiques et des audits, nous avons recherché les failles les plus répandues, analysé du code source pour y détecter des erreurs ou des secrets oubliés (mots de passe, clés d’accès), et étudié les risques liés aux composants logiciels fournis par des tiers.
+Dans ce scénario fictif, un site de réservation, HackBNB, découvre que les données de ses clients sont en vente sur Internet. Notre équipe jouait le rôle du CERT, les spécialistes appelés en cas de cyberattaque. À partir de plus de 16 000 lignes de journaux et du code source, nous avons reconstitué l’attaque minute par minute : 45 minutes, de la première visite au vol des données.
 
-Le module s’est conclu par un projet de synthèse orienté forensic : analyser et corriger du code source, puis rédiger une synthèse technique.`,
-      en: `Team project carried out as part of the “Information control & intrusion” module at Guardia.
+Nous avons ensuite corrigé les 10 vulnérabilités identifiées, puis rejoué les attaques sur un environnement de test pour vérifier qu’elles ne fonctionnaient plus. Le projet s’est conclu par une soutenance présentant l’enquête, les correctifs et nos recommandations.
 
-The goal was to understand how a web application protects user access (login, two-factor authentication, single sign-on) and how an attacker can get around these protections. Through hands-on challenges and audits, we looked for the most widespread flaws, analysed source code to find mistakes or forgotten secrets (passwords, access keys), and studied the risks posed by third-party software components.
+En amont, le module abordait les mécanismes de connexion (double authentification, connexion unique), les failles web les plus courantes et la détection de secrets oubliés dans le code.`,
+      en: `Team project (4 students) carried out as part of the “Information control & intrusion” module at Guardia.
 
-The module ended with a forensics-oriented capstone project: analysing and fixing source code, then writing a technical summary.`,
-      es: `Proyecto en equipo realizado en el marco del módulo «Control de la información e intrusión» en Guardia.
+In this fictional scenario, a booking website called HackBNB finds out that its customers’ data is for sale online. Our team played the role of the CERT, the specialists called in after a cyberattack. Using more than 16,000 log lines and the source code, we reconstructed the attack minute by minute: 45 minutes from the first visit to the data theft.
 
-El objetivo era comprender cómo una aplicación web protege el acceso de sus usuarios (inicio de sesión, doble autenticación, inicio de sesión único) y cómo un atacante puede eludir esas protecciones. A través de retos prácticos y auditorías, buscamos los fallos más extendidos, analizamos código fuente para detectar errores o secretos olvidados (contraseñas, claves de acceso) y estudiamos los riesgos ligados a los componentes de software de terceros.
+We then fixed the 10 vulnerabilities identified and replayed the attacks in a test environment to check that they no longer worked. The project ended with an oral presentation of the investigation, the fixes and our recommendations.
 
-El módulo concluyó con un proyecto de síntesis orientado al análisis forense: analizar y corregir código fuente y redactar una síntesis técnica.`,
+Beforehand, the module covered login mechanisms (two-factor authentication, single sign-on), the most common web flaws and the detection of secrets left in code.`,
+      es: `Proyecto en equipo (4 estudiantes) realizado en el marco del módulo «Control de la información e intrusión» en Guardia.
+
+En este escenario ficticio, una web de reservas, HackBNB, descubre que los datos de sus clientes están a la venta en Internet. Nuestro equipo hacía el papel del CERT, los especialistas a los que se llama tras un ciberataque. A partir de más de 16 000 líneas de registros y del código fuente, reconstruimos el ataque minuto a minuto: 45 minutos, desde la primera visita hasta el robo de los datos.
+
+Después corregimos las 10 vulnerabilidades identificadas y repetimos los ataques en un entorno de pruebas para comprobar que ya no funcionaban. El proyecto concluyó con una presentación oral de la investigación, las correcciones y nuestras recomendaciones.
+
+Previamente, el módulo abordaba los mecanismos de inicio de sesión (doble autenticación, inicio de sesión único), los fallos web más comunes y la detección de secretos olvidados en el código.`,
     },
     objectives: {
       fr: [
-        'Comprendre les mécanismes d’authentification modernes (MFA, JWT, SSO, OAuth2, OIDC)',
-        'Identifier et exploiter des vulnérabilités de l’OWASP Top 10',
-        'Détecter des failles et des secrets dans le code source',
-        'Évaluer les risques liés à la chaîne d’approvisionnement logicielle',
-        'Rédiger une synthèse technique orientée forensic',
+        'Prouver l’intrusion et reconstituer sa chronologie à partir des journaux',
+        'Identifier les failles exploitées et les données volées',
+        'Corriger le code source et rejouer les attaques pour valider les correctifs',
+        'Évaluer la gravité des vulnérabilités (CVSS) et proposer un plan d’action',
+        'Présenter les résultats à l’oral, comme face à un client',
       ],
       en: [
-        'Understand modern authentication mechanisms (MFA, JWT, SSO, OAuth2, OIDC)',
-        'Identify and exploit OWASP Top 10 vulnerabilities',
-        'Detect flaws and secrets in source code',
-        'Assess software supply chain risks',
-        'Write a forensics-oriented technical summary',
+        'Prove the intrusion and rebuild its timeline from the logs',
+        'Identify the flaws exploited and the data stolen',
+        'Fix the source code and replay the attacks to validate the fixes',
+        'Rate the severity of the vulnerabilities (CVSS) and propose an action plan',
+        'Present the findings orally, as if to a client',
       ],
       es: [
-        'Comprender los mecanismos de autenticación modernos (MFA, JWT, SSO, OAuth2, OIDC)',
-        'Identificar y explotar vulnerabilidades del OWASP Top 10',
-        'Detectar fallos y secretos en el código fuente',
-        'Evaluar los riesgos de la cadena de suministro de software',
-        'Redactar una síntesis técnica orientada al análisis forense',
+        'Demostrar la intrusión y reconstruir su cronología a partir de los registros',
+        'Identificar los fallos explotados y los datos robados',
+        'Corregir el código fuente y repetir los ataques para validar las correcciones',
+        'Evaluar la gravedad de las vulnerabilidades (CVSS) y proponer un plan de acción',
+        'Presentar los resultados oralmente, como ante un cliente',
       ],
     },
-    tools: ['Burp Suite', 'OWASP Top 10', 'JWT', 'OAuth2', 'OIDC', 'Git'],
+    tools: ['Python', 'Flask', 'Apache', 'OWASP Top 10', 'CVSS 4.0', 'Burp Suite', 'JWT', 'OAuth2', 'OIDC', 'Git'],
     keywords: [
+      'réponse à incident',
+      'incident response',
+      'CERT',
+      'analyse de logs',
+      'injection SQL',
+      'SSRF',
+      'path traversal',
+      'HackBNB',
       'audit de sécurité',
       'sécurité web',
       'authentification',
@@ -376,9 +474,9 @@ El módulo concluyó con un proyecto de síntesis orientado al análisis forense
     ],
     image: 'assets/projects/web-security-forensic.webp',
     imageAlt: {
-      fr: 'Les quatre axes de l’audit web : authentification, OWASP Top 10, code source et composants tiers, puis une synthèse forensic',
-      en: 'The four areas of the web audit: authentication, OWASP Top 10, source code and third-party components, then a forensic summary',
-      es: 'Los cuatro ejes de la auditoría web: autenticación, OWASP Top 10, código fuente y componentes de terceros, y una síntesis forense',
+      fr: 'Chronologie de l’attaque simulée : reconnaissance à 5 h 15, injection SQL à 5 h 38, réservation sans payer à 5 h 42, vol de données à 5 h 45, puis 10 failles corrigées',
+      en: 'Timeline of the simulated attack: reconnaissance at 5:15, SQL injection at 5:38, booking without paying at 5:42, data theft at 5:45, then 10 flaws fixed',
+      es: 'Cronología del ataque simulado: reconocimiento a las 5:15, inyección SQL a las 5:38, reserva sin pagar a las 5:42, robo de datos a las 5:45 y 10 fallos corregidos',
     },
   },
   {
@@ -386,7 +484,7 @@ El módulo concluyó con un proyecto de síntesis orientado al análisis forense
     category: 'grc',
     origin: 'ecole',
     team: 'team',
-    date: '2026-09',
+    date: '2026-10',
     title: {
       fr: 'Cybersécurité industrielle, objets connectés et IA',
       en: 'Industrial cybersecurity, connected devices and AI',
