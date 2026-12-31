@@ -104,6 +104,7 @@ La seguridad está en el centro del proyecto: contraseña con hash (Argon2), dob
     category: 'dev',
     origin: 'perso',
     date: '2026-12',
+    ongoing: true,
     title: {
       fr: 'ApplySwipe, trier les offres de stage et d’alternance d’un geste',
       en: 'ApplySwipe, sorting internship and work-study offers with a swipe',
@@ -115,17 +116,17 @@ La seguridad está en el centro del proyecto: contraseña con hash (Argon2), dob
       es: 'Una aplicación web que reúne las ofertas de prácticas y alternancia en ciberseguridad y permite clasificarlas una a una deslizándolas, como en una app de citas.',
     },
     presentation: {
-      fr: `Projet personnel réalisé en décembre 2026, pour faciliter ma propre recherche de stage et d’alternance.
+      fr: `Projet personnel commencé en décembre 2026 et toujours en cours, pour faciliter ma propre recherche de stage et d’alternance.
 
 ApplySwipe collecte les offres uniquement depuis des API officielles (La bonne alternance, Jooble, pages carrières d’entreprises), sans aspirer de site. Chaque offre devient une fiche claire (rémunération, durée, télétravail, missions, profil recherché), classée selon sa pertinence pour la cybersécurité. Il suffit de la faire glisser à droite pour la garder, ou à gauche pour l’écarter, y compris sur téléphone.
 
 Même pour un outil personnel, j’ai appliqué les bonnes pratiques de sécurité web : contenu des offres traité comme non fiable, requêtes SQL paramétrées, protection CSRF, politique de sécurité du contenu (CSP), clés d’API hors du code et dépendances vérifiées. L’application est couverte par des tests automatisés.`,
-      en: `Personal project built in December 2026 to make my own internship and work-study search easier.
+      en: `Personal project started in December 2026 and still in progress, to make my own internship and work-study search easier.
 
 ApplySwipe collects offers only from official APIs (La bonne alternance, Jooble, company career pages), without scraping any website. Each offer becomes a clear card (pay, duration, remote work, tasks, desired profile), ranked by its relevance to cybersecurity. Swipe right to keep it or left to dismiss it, on a phone too.
 
 Even for a personal tool, I applied web security best practices: offer content treated as untrusted, parameterised SQL queries, CSRF protection, a content security policy (CSP), API keys kept out of the code and audited dependencies. The application is covered by automated tests.`,
-      es: `Proyecto personal realizado en diciembre de 2026 para facilitar mi propia búsqueda de prácticas y alternancia.
+      es: `Proyecto personal iniciado en diciembre de 2026 y todavía en curso, para facilitar mi propia búsqueda de prácticas y alternancia.
 
 ApplySwipe recopila las ofertas únicamente desde API oficiales (La bonne alternance, Jooble, páginas de empleo de empresas), sin extraer datos de ningún sitio web. Cada oferta se convierte en una ficha clara (remuneración, duración, teletrabajo, misiones, perfil buscado), ordenada según su pertinencia para la ciberseguridad. Basta con deslizarla a la derecha para guardarla o a la izquierda para descartarla, también en el móvil.
 
