@@ -100,6 +100,12 @@ La seguridad está en el centro del proyecto: contraseña con hash (Argon2), dob
       'auto-hébergement',
       'dashboard',
     ],
+    image: 'assets/projects/dashboard-jarvis.webp',
+    imageAlt: {
+      fr: 'Capture de Jarvis : quatre fenêtres, veille cyber, OSINT, candidatures et agents ; les données personnelles sont masquées',
+      en: 'Screenshot of Jarvis: four windows, cyber news, OSINT, job applications and agents; personal data is hidden',
+      es: 'Captura de Jarvis: cuatro ventanas, vigilancia cibernética, OSINT, candidaturas y agentes; los datos personales están ocultos',
+    },
   },
   {
     id: 'applyswipe',
@@ -160,6 +166,12 @@ Incluso para una herramienta personal, apliqué buenas prácticas de seguridad w
     },
     tools: ['Python', 'Flask', 'SQLite', 'Jinja', 'JavaScript', 'pytest', 'pip-audit', 'Tailscale'],
     keywords: ['recherche d’alternance', 'API', 'sécurité web', 'CSRF', 'CSP', 'application web', 'swipe', 'mobile'],
+    image: 'assets/projects/applyswipe.webp',
+    imageAlt: {
+      fr: 'Brouillon de l’écran de tri d’ApplySwipe : une offre fictive en cybersécurité, entre les boutons « Pas pour moi » et « J’aime »',
+      en: 'Draft of the ApplySwipe sorting screen: a fictional cybersecurity offer between the “Not for me” and “Like” buttons',
+      es: 'Borrador de la pantalla de clasificación de ApplySwipe: una oferta ficticia de ciberseguridad entre los botones «No es para mí» y «Me gusta»',
+    },
   },
   {
     id: 'infrastructure-audit-isr',

@@ -26,6 +26,13 @@
   transform: scale(1.04);
 }
 
+/* Provenance, en haut à droite de l'image */
+.origin {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+}
+
 /* Filet magenta sous l'image au survol */
 .media::after {
   content: '';

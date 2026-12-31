@@ -1,21 +1,17 @@
 import { categoriesById } from '../../data/index.js';
 import { useI18n } from '../../hooks/useI18n.jsx';
 import { formatMonth } from '../../utils/localize.js';
+import OriginBadge from './OriginBadge.jsx';
 import styles from './ProjectMeta.module.css';
 
-/** Badges d'un projet : provenance (Pro / Perso / École), catégorie, date, équipe, mention démo. */
-export default function ProjectMeta({ project }) {
+/** Repères d'un projet : provenance (sauf si affichée ailleurs), catégorie, date, équipe, mention démo. */
+export default function ProjectMeta({ project, showOrigin = true }) {
   const { t, l, lang } = useI18n();
   const category = categoriesById[project.category];
 
   return (
     <ul className={styles.meta}>
-      {project.origin && (
-        <li className={`${styles.origin} ${styles[project.origin]}`}>
-          <span className="visually-hidden">{t('projects.originLabel')} </span>
-          {t(`origins.${project.origin}`)}
-        </li>
-      )}
+      {showOrigin && <OriginBadge origin={project.origin} as="li" />}
       {category && (
         <li className={styles.category}>
           <span className="visually-hidden">{t('projects.categoryLabel')} </span>

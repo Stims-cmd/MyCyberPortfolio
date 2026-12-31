@@ -1,0 +1,29 @@
+.badge {
+  margin: 0;
+  padding: 0.35rem 0.7rem;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  border-radius: var(--radius-full);
+}
+
+/* Une teinte par provenance, lisible sur une image claire comme sombre */
+.pro {
+  color: #fff;
+  background: var(--magenta);
+}
+
+.ecole {
+  color: var(--paper);
+  background: var(--ink);
+  border-color: rgb(240 240 238 / 0.35);
+}
+
+.perso {
+  color: var(--ink);
+  background: #fff;
+  border-color: var(--ink);
+}

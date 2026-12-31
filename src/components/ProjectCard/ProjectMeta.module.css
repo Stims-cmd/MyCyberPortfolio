@@ -11,36 +11,18 @@
   line-height: 1.2;
 }
 
-/* Provenance : badge sobre, distinct de la catégorie */
-.origin {
-  padding: 0.3rem 0.6rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--color-text);
-  border: 1px solid var(--color-border-strong);
-  border-radius: var(--radius-full);
-}
-
-.pro {
-  color: var(--color-on-accent);
-  background: var(--color-accent-bg);
-  border-color: transparent;
-}
-
 /* Catégorie : simple libellé coloré */
 .category {
   color: var(--color-accent);
 }
 
 /* Date de réalisation, puis travail seul ou en équipe */
-.date,
-.team {
+.date {
   color: var(--color-text-muted);
 }
 
-.date + .team::before {
-  content: '·' / '';
-  margin-right: var(--space-3);
+.team {
+  color: var(--color-text);
 }
 
 .demo {

@@ -11,7 +11,7 @@
 @media (min-width: 60rem) {
   .layout {
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    gap: var(--space-7);
+    gap: var(--space-4) var(--space-7);
     align-items: start;
   }
 }
@@ -102,10 +102,10 @@
   gap: var(--space-4);
 }
 
-/* Sur ordinateur, les liens démarrent à la hauteur du texte, sous le titre de la section. */
+/* Sur ordinateur, le bas des liens s'aligne sur le bas des boutons, juste au-dessus de l'encart. */
 @media (min-width: 60rem) {
   .aside {
-    margin-top: 6.5rem;
+    align-self: end;
   }
 }
 

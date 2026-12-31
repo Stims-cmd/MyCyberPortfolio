@@ -1,6 +1,7 @@
 import { ArrowUpRight } from 'lucide-react';
 import { useI18n } from '../../hooks/useI18n.jsx';
 import ProjectImage from './ProjectImage.jsx';
+import OriginBadge from './OriginBadge.jsx';
 import ProjectMeta from './ProjectMeta.jsx';
 import styles from './ProjectCard.module.css';
 
@@ -18,8 +19,9 @@ export default function ProjectCard({ project, onOpen }) {
   return (
     <article className={styles.card}>
       <ProjectImage project={project} className={styles.media} />
+      <OriginBadge origin={project.origin} className={styles.origin} />
       <div className={styles.body}>
-        <ProjectMeta project={project} />
+        <ProjectMeta project={project} showOrigin={false} />
         <h3 className={styles.title}>
           <button type="button" className={styles.open} aria-haspopup="dialog" onClick={(e) => onOpen(project, e.currentTarget)}>
             {l(project.title)}
