@@ -70,7 +70,7 @@
     "target": "Objetivo: {date}"
   },
   "projects": {
-    "intro": "Una selección de proyectos realizados en clase, en la empresa o en mi tiempo libre. Cada ficha explica de forma sencilla el objetivo y las herramientas utilizadas.",
+    "intro": "Una selección de proyectos realizados en clase, en la empresa o en mi tiempo libre. Cada ficha explica de forma sencilla el objetivo y las herramientas utilizadas. Los más recientes aparecen primero.",
     "searchLabel": "Buscar un proyecto",
     "searchPlaceholder": "Buscar un proyecto, una herramienta, una palabra clave…",
     "clearSearch": "Borrar la búsqueda",
@@ -90,6 +90,8 @@
     "moreTools": "y {count} herramienta(s) más",
     "originLabel": "Origen:",
     "categoryLabel": "Categoría:",
+    "dateLabel": "Fecha:",
+    "ongoingSince": "En curso desde",
     "demoTag": "Demo"
   },
   "modal": {

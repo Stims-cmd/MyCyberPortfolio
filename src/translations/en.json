@@ -70,7 +70,7 @@
     "target": "Target: {date}"
   },
   "projects": {
-    "intro": "A selection of projects completed at school, at work or in my spare time. Each one explains in plain words what it was for and which tools were used.",
+    "intro": "A selection of projects completed at school, at work or in my spare time. Each one explains in plain words what it was for and which tools were used. The most recent ones come first.",
     "searchLabel": "Search projects",
     "searchPlaceholder": "Search a project, a tool, a keyword…",
     "clearSearch": "Clear search",
@@ -90,6 +90,8 @@
     "moreTools": "and {count} more tool(s)",
     "originLabel": "Origin:",
     "categoryLabel": "Category:",
+    "dateLabel": "Date:",
+    "ongoingSince": "Ongoing since",
     "demoTag": "Demo"
   },
   "modal": {

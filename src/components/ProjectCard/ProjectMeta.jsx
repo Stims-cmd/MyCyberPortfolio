@@ -1,10 +1,11 @@
 import { categoriesById } from '../../data/index.js';
 import { useI18n } from '../../hooks/useI18n.jsx';
+import { formatMonth } from '../../utils/localize.js';
 import styles from './ProjectMeta.module.css';
 
-/** Badges d'un projet : provenance (Pro / Perso / École), catégorie, mention démo. */
+/** Badges d'un projet : provenance (Pro / Perso / École), catégorie, date, mention démo. */
 export default function ProjectMeta({ project }) {
-  const { t, l } = useI18n();
+  const { t, l, lang } = useI18n();
   const category = categoriesById[project.category];
 
   return (
@@ -19,6 +20,13 @@ export default function ProjectMeta({ project }) {
         <li className={styles.category}>
           <span className="visually-hidden">{t('projects.categoryLabel')} </span>
           {l(category.label)}
+        </li>
+      )}
+      {project.date && (
+        <li className={styles.date}>
+          <span className="visually-hidden">{t('projects.dateLabel')} </span>
+          {project.ongoing && `${t('projects.ongoingSince')} `}
+          <time dateTime={project.date}>{formatMonth(project.date, lang)}</time>
         </li>
       )}
       {project.demo && <li className={styles.demo}>{t('projects.demoTag')}</li>}

@@ -47,6 +47,8 @@ export function normalizeProjects(list, { includeDemo = isDev } = {}) {
         demo: Boolean(p.demo),
         category: categoryIds.has(p.category) ? p.category : null,
         origin: origins.includes(p.origin) ? p.origin : null,
+        date: /^\d{4}(-\d{2})?$/.test(p.date) ? p.date : null,
+        ongoing: Boolean(p.ongoing),
         title: p.title,
         summary: asText(p.summary),
         presentation: asText(p.presentation),
@@ -60,9 +62,14 @@ export function normalizeProjects(list, { includeDemo = isDev } = {}) {
           .filter((l) => asUrl(l?.url))
           .map((l) => ({ label: asText(l.label) ?? l.url, url: l.url })),
       };
-    })
-    // Projets illustrés en premier ; sinon, l'ordre du fichier de données est conservé.
-    .sort((a, b) => Boolean(b.image) - Boolean(a.image));
+    });
+  // L'ordre du fichier est conservé (du plus récent au plus ancien) ; on signale les incohérences.
+  const dated = normalized.filter((p) => p.date && !p.ongoing);
+  dated.forEach((p, i) => {
+    if (i > 0 && p.date > dated[i - 1].date) {
+      warn(`Projet « ${p.id} » (${p.date}) : plus récent que « ${dated[i - 1].id} », à remonter dans la liste.`);
+    }
+  });
   return uniqueById(normalized, 'Projets');
 }
 

@@ -7,6 +7,8 @@
  *   slug: 'identifiant-stable',        // facultatif, = id par défaut
  *   category: 'soc',                   // id de src/data/categories.js
  *   origin: 'ecole',                   // 'pro' | 'perso' | 'ecole'
+ *   date: '2026-12',                   // AAAA-MM (ou AAAA) : fin du projet, ou début si ongoing
+ *   ongoing: true,                     // facultatif : projet toujours en cours
  *   title:        { fr, en, es },
  *   summary:      { fr, en, es },      // description courte et vulgarisée (carte)
  *   presentation: { fr, en, es },      // présentation non technique (modale) ;
@@ -20,136 +22,17 @@
  *   links: [{ label: { fr, en, es }, url: 'https://...' }], // facultatif
  *   demo: true,                        // facultatif : donnée fictive, visible en développement uniquement
  * }
- * Sans image, un visuel neutre est généré automatiquement et le projet
- * s'affiche après les projets illustrés. Sinon, l'ordre du fichier est respecté.
+ * ORDRE D'AFFICHAGE = ordre de ce fichier, du plus récent au plus ancien :
+ * ajouter un nouveau projet en haut de la liste (projets en cours d'abord).
+ * Sans date, rien n'est affiché. Sans image, un visuel neutre est généré.
  */
 export const projects = [
-  {
-    id: 'infrastructure-audit-isr',
-    category: 'network',
-    origin: 'ecole',
-    title: {
-      fr: 'Audit et sécurisation d’une infrastructure client',
-      en: 'Auditing and securing a client infrastructure',
-      es: 'Auditoría y protección de la infraestructura de un cliente',
-    },
-    summary: {
-      fr: 'Dans une mise en situation client, auditer une infrastructure informatique, identifier ses failles puis la reconstruire de façon plus fiable et mieux sécurisée.',
-      en: 'In a simulated client engagement, auditing an IT infrastructure, identifying its weaknesses, then rebuilding it to be more reliable and secure.',
-      es: 'En una simulación con un cliente, auditar una infraestructura informática, identificar sus fallos y reconstruirla de forma más fiable y segura.',
-    },
-    presentation: {
-      fr: `Projet réalisé dans le cadre du module « Techniques avancées de sécurisation ISR et automatisation » à Guardia.
-
-Dans une mise en situation de prestataire informatique, j’ai conçu une méthode d’audit et un modèle de rapport technique, puis analysé les systèmes et services réseau existants du client pour repérer les dysfonctionnements et les risques de sécurité.
-
-J’ai ensuite conçu et configuré une infrastructure adaptée à ses besoins (annuaire Active Directory, services DNS et DHCP, serveurs Windows et Linux), en appliquant les bonnes pratiques de sécurisation et en automatisant une partie de la configuration avec Ansible.`,
-      en: `Project carried out as part of the “Advanced security techniques and automation” module (infrastructure, systems and networks) at Guardia.
-
-Acting as an IT service provider, I designed an audit method and a technical report template, then analysed the client’s existing systems and network services to identify malfunctions and security risks.
-
-I then designed and configured an infrastructure suited to the client’s needs (Active Directory, DNS and DHCP services, Windows and Linux servers), applying security best practices and automating part of the configuration with Ansible.`,
-      es: `Proyecto realizado en el marco del módulo «Técnicas avanzadas de protección y automatización» (infraestructuras, sistemas y redes) en Guardia.
-
-En una simulación como proveedor de servicios informáticos, diseñé un método de auditoría y una plantilla de informe técnico, y analicé los sistemas y servicios de red existentes del cliente para detectar disfunciones y riesgos de seguridad.
-
-Después diseñé y configuré una infraestructura adaptada a sus necesidades (Active Directory, servicios DNS y DHCP, servidores Windows y Linux), aplicando buenas prácticas de seguridad y automatizando parte de la configuración con Ansible.`,
-    },
-    objectives: {
-      fr: [
-        'Concevoir une méthodologie d’audit et un modèle de rapport technique',
-        'Analyser l’existant et identifier les risques de sécurité',
-        'Concevoir une infrastructure adaptée aux besoins du client',
-        'Déployer les services essentiels (Active Directory, DNS, DHCP)',
-        'Appliquer les bonnes pratiques de sécurisation et automatiser la configuration',
-      ],
-      en: [
-        'Design an audit methodology and a technical report template',
-        'Analyse the existing setup and identify security risks',
-        'Design an infrastructure suited to the client’s needs',
-        'Deploy core services (Active Directory, DNS, DHCP)',
-        'Apply security best practices and automate configuration',
-      ],
-      es: [
-        'Diseñar una metodología de auditoría y una plantilla de informe técnico',
-        'Analizar la situación existente e identificar los riesgos de seguridad',
-        'Diseñar una infraestructura adaptada a las necesidades del cliente',
-        'Desplegar los servicios esenciales (Active Directory, DNS, DHCP)',
-        'Aplicar buenas prácticas de seguridad y automatizar la configuración',
-      ],
-    },
-    tools: ['Active Directory', 'Windows Server', 'Linux', 'DNS', 'DHCP', 'Ansible'],
-    keywords: [
-      'audit d’infrastructure',
-      'administration systèmes',
-      'administration réseau',
-      'sécurité des infrastructures',
-      'analyse des besoins',
-      'documentation technique',
-      'automatisation',
-    ],
-  },
-  {
-    id: 'applyswipe',
-    category: 'dev',
-    origin: 'perso',
-    title: {
-      fr: 'ApplySwipe, trier les offres de stage et d’alternance d’un geste',
-      en: 'ApplySwipe, sorting internship and work-study offers with a swipe',
-      es: 'ApplySwipe, clasificar ofertas de prácticas y alternancia con un gesto',
-    },
-    summary: {
-      fr: 'Une application web qui rassemble les offres de stage et d’alternance en cybersécurité et permet de les trier une par une en les faisant glisser, comme sur une appli de rencontre.',
-      en: 'A web app that gathers cybersecurity internship and work-study offers and lets you sort them one by one with a swipe, like a dating app.',
-      es: 'Una aplicación web que reúne las ofertas de prácticas y alternancia en ciberseguridad y permite clasificarlas una a una deslizándolas, como en una app de citas.',
-    },
-    presentation: {
-      fr: `Projet personnel réalisé en décembre 2026, pour faciliter ma propre recherche de stage et d’alternance.
-
-ApplySwipe collecte les offres uniquement depuis des API officielles (La bonne alternance, Jooble, pages carrières d’entreprises), sans aspirer de site. Chaque offre devient une fiche claire (rémunération, durée, télétravail, missions, profil recherché), classée selon sa pertinence pour la cybersécurité. Il suffit de la faire glisser à droite pour la garder, ou à gauche pour l’écarter, y compris sur téléphone.
-
-Même pour un outil personnel, j’ai appliqué les bonnes pratiques de sécurité web : contenu des offres traité comme non fiable, requêtes SQL paramétrées, protection CSRF, politique de sécurité du contenu (CSP), clés d’API hors du code et dépendances vérifiées. L’application est couverte par des tests automatisés.`,
-      en: `Personal project built in December 2026 to make my own internship and work-study search easier.
-
-ApplySwipe collects offers only from official APIs (La bonne alternance, Jooble, company career pages), without scraping any website. Each offer becomes a clear card (pay, duration, remote work, tasks, desired profile), ranked by its relevance to cybersecurity. Swipe right to keep it or left to dismiss it, on a phone too.
-
-Even for a personal tool, I applied web security best practices: offer content treated as untrusted, parameterised SQL queries, CSRF protection, a content security policy (CSP), API keys kept out of the code and audited dependencies. The application is covered by automated tests.`,
-      es: `Proyecto personal realizado en diciembre de 2026 para facilitar mi propia búsqueda de prácticas y alternancia.
-
-ApplySwipe recopila las ofertas únicamente desde API oficiales (La bonne alternance, Jooble, páginas de empleo de empresas), sin extraer datos de ningún sitio web. Cada oferta se convierte en una ficha clara (remuneración, duración, teletrabajo, misiones, perfil buscado), ordenada según su pertinencia para la ciberseguridad. Basta con deslizarla a la derecha para guardarla o a la izquierda para descartarla, también en el móvil.
-
-Incluso para una herramienta personal, apliqué buenas prácticas de seguridad web: contenido de las ofertas tratado como no fiable, consultas SQL parametrizadas, protección CSRF, política de seguridad de contenido (CSP), claves de API fuera del código y dependencias auditadas. La aplicación está cubierta por pruebas automatizadas.`,
-    },
-    objectives: {
-      fr: [
-        'Rassembler des offres issues de plusieurs API officielles, sans doublon',
-        'Présenter chaque offre de façon claire et la classer par pertinence',
-        'Proposer une interface tactile utilisable sur téléphone',
-        'Appliquer les bonnes pratiques de sécurité web',
-        'Tester l’application avec pytest',
-      ],
-      en: [
-        'Gather offers from several official APIs, without duplicates',
-        'Present each offer clearly and rank it by relevance',
-        'Provide a touch interface that works on a phone',
-        'Apply web security best practices',
-        'Test the application with pytest',
-      ],
-      es: [
-        'Reunir ofertas de varias API oficiales, sin duplicados',
-        'Presentar cada oferta con claridad y ordenarla por pertinencia',
-        'Ofrecer una interfaz táctil utilizable en el móvil',
-        'Aplicar buenas prácticas de seguridad web',
-        'Probar la aplicación con pytest',
-      ],
-    },
-    tools: ['Python', 'Flask', 'SQLite', 'Jinja', 'JavaScript', 'pytest', 'pip-audit', 'Tailscale'],
-    keywords: ['recherche d’alternance', 'API', 'sécurité web', 'CSRF', 'CSP', 'application web', 'swipe', 'mobile'],
-  },
   {
     id: 'dashboard-jarvis',
     category: 'dev',
     origin: 'perso',
+    date: '2026-10',
+    ongoing: true,
     title: {
       fr: 'Jarvis, mon tableau de bord personnel sécurisé',
       en: 'Jarvis, my secure personal dashboard',
@@ -217,9 +100,134 @@ La seguridad está en el centro del proyecto: contraseña con hash (Argon2), dob
     ],
   },
   {
+    id: 'applyswipe',
+    category: 'dev',
+    origin: 'perso',
+    date: '2026-12',
+    title: {
+      fr: 'ApplySwipe, trier les offres de stage et d’alternance d’un geste',
+      en: 'ApplySwipe, sorting internship and work-study offers with a swipe',
+      es: 'ApplySwipe, clasificar ofertas de prácticas y alternancia con un gesto',
+    },
+    summary: {
+      fr: 'Une application web qui rassemble les offres de stage et d’alternance en cybersécurité et permet de les trier une par une en les faisant glisser, comme sur une appli de rencontre.',
+      en: 'A web app that gathers cybersecurity internship and work-study offers and lets you sort them one by one with a swipe, like a dating app.',
+      es: 'Una aplicación web que reúne las ofertas de prácticas y alternancia en ciberseguridad y permite clasificarlas una a una deslizándolas, como en una app de citas.',
+    },
+    presentation: {
+      fr: `Projet personnel réalisé en décembre 2026, pour faciliter ma propre recherche de stage et d’alternance.
+
+ApplySwipe collecte les offres uniquement depuis des API officielles (La bonne alternance, Jooble, pages carrières d’entreprises), sans aspirer de site. Chaque offre devient une fiche claire (rémunération, durée, télétravail, missions, profil recherché), classée selon sa pertinence pour la cybersécurité. Il suffit de la faire glisser à droite pour la garder, ou à gauche pour l’écarter, y compris sur téléphone.
+
+Même pour un outil personnel, j’ai appliqué les bonnes pratiques de sécurité web : contenu des offres traité comme non fiable, requêtes SQL paramétrées, protection CSRF, politique de sécurité du contenu (CSP), clés d’API hors du code et dépendances vérifiées. L’application est couverte par des tests automatisés.`,
+      en: `Personal project built in December 2026 to make my own internship and work-study search easier.
+
+ApplySwipe collects offers only from official APIs (La bonne alternance, Jooble, company career pages), without scraping any website. Each offer becomes a clear card (pay, duration, remote work, tasks, desired profile), ranked by its relevance to cybersecurity. Swipe right to keep it or left to dismiss it, on a phone too.
+
+Even for a personal tool, I applied web security best practices: offer content treated as untrusted, parameterised SQL queries, CSRF protection, a content security policy (CSP), API keys kept out of the code and audited dependencies. The application is covered by automated tests.`,
+      es: `Proyecto personal realizado en diciembre de 2026 para facilitar mi propia búsqueda de prácticas y alternancia.
+
+ApplySwipe recopila las ofertas únicamente desde API oficiales (La bonne alternance, Jooble, páginas de empleo de empresas), sin extraer datos de ningún sitio web. Cada oferta se convierte en una ficha clara (remuneración, duración, teletrabajo, misiones, perfil buscado), ordenada según su pertinencia para la ciberseguridad. Basta con deslizarla a la derecha para guardarla o a la izquierda para descartarla, también en el móvil.
+
+Incluso para una herramienta personal, apliqué buenas prácticas de seguridad web: contenido de las ofertas tratado como no fiable, consultas SQL parametrizadas, protección CSRF, política de seguridad de contenido (CSP), claves de API fuera del código y dependencias auditadas. La aplicación está cubierta por pruebas automatizadas.`,
+    },
+    objectives: {
+      fr: [
+        'Rassembler des offres issues de plusieurs API officielles, sans doublon',
+        'Présenter chaque offre de façon claire et la classer par pertinence',
+        'Proposer une interface tactile utilisable sur téléphone',
+        'Appliquer les bonnes pratiques de sécurité web',
+        'Tester l’application avec pytest',
+      ],
+      en: [
+        'Gather offers from several official APIs, without duplicates',
+        'Present each offer clearly and rank it by relevance',
+        'Provide a touch interface that works on a phone',
+        'Apply web security best practices',
+        'Test the application with pytest',
+      ],
+      es: [
+        'Reunir ofertas de varias API oficiales, sin duplicados',
+        'Presentar cada oferta con claridad y ordenarla por pertinencia',
+        'Ofrecer una interfaz táctil utilizable en el móvil',
+        'Aplicar buenas prácticas de seguridad web',
+        'Probar la aplicación con pytest',
+      ],
+    },
+    tools: ['Python', 'Flask', 'SQLite', 'Jinja', 'JavaScript', 'pytest', 'pip-audit', 'Tailscale'],
+    keywords: ['recherche d’alternance', 'API', 'sécurité web', 'CSRF', 'CSP', 'application web', 'swipe', 'mobile'],
+  },
+  {
+    id: 'infrastructure-audit-isr',
+    category: 'network',
+    origin: 'ecole',
+    date: '2026-12',
+    title: {
+      fr: 'Audit et sécurisation d’une infrastructure client',
+      en: 'Auditing and securing a client infrastructure',
+      es: 'Auditoría y protección de la infraestructura de un cliente',
+    },
+    summary: {
+      fr: 'Dans une mise en situation client, auditer une infrastructure informatique, identifier ses failles puis la reconstruire de façon plus fiable et mieux sécurisée.',
+      en: 'In a simulated client engagement, auditing an IT infrastructure, identifying its weaknesses, then rebuilding it to be more reliable and secure.',
+      es: 'En una simulación con un cliente, auditar una infraestructura informática, identificar sus fallos y reconstruirla de forma más fiable y segura.',
+    },
+    presentation: {
+      fr: `Projet réalisé dans le cadre du module « Techniques avancées de sécurisation ISR et automatisation » à Guardia.
+
+Dans une mise en situation de prestataire informatique, j’ai conçu une méthode d’audit et un modèle de rapport technique, puis analysé les systèmes et services réseau existants du client pour repérer les dysfonctionnements et les risques de sécurité.
+
+J’ai ensuite conçu et configuré une infrastructure adaptée à ses besoins (annuaire Active Directory, services DNS et DHCP, serveurs Windows et Linux), en appliquant les bonnes pratiques de sécurisation et en automatisant une partie de la configuration avec Ansible.`,
+      en: `Project carried out as part of the “Advanced security techniques and automation” module (infrastructure, systems and networks) at Guardia.
+
+Acting as an IT service provider, I designed an audit method and a technical report template, then analysed the client’s existing systems and network services to identify malfunctions and security risks.
+
+I then designed and configured an infrastructure suited to the client’s needs (Active Directory, DNS and DHCP services, Windows and Linux servers), applying security best practices and automating part of the configuration with Ansible.`,
+      es: `Proyecto realizado en el marco del módulo «Técnicas avanzadas de protección y automatización» (infraestructuras, sistemas y redes) en Guardia.
+
+En una simulación como proveedor de servicios informáticos, diseñé un método de auditoría y una plantilla de informe técnico, y analicé los sistemas y servicios de red existentes del cliente para detectar disfunciones y riesgos de seguridad.
+
+Después diseñé y configuré una infraestructura adaptada a sus necesidades (Active Directory, servicios DNS y DHCP, servidores Windows y Linux), aplicando buenas prácticas de seguridad y automatizando parte de la configuración con Ansible.`,
+    },
+    objectives: {
+      fr: [
+        'Concevoir une méthodologie d’audit et un modèle de rapport technique',
+        'Analyser l’existant et identifier les risques de sécurité',
+        'Concevoir une infrastructure adaptée aux besoins du client',
+        'Déployer les services essentiels (Active Directory, DNS, DHCP)',
+        'Appliquer les bonnes pratiques de sécurisation et automatiser la configuration',
+      ],
+      en: [
+        'Design an audit methodology and a technical report template',
+        'Analyse the existing setup and identify security risks',
+        'Design an infrastructure suited to the client’s needs',
+        'Deploy core services (Active Directory, DNS, DHCP)',
+        'Apply security best practices and automate configuration',
+      ],
+      es: [
+        'Diseñar una metodología de auditoría y una plantilla de informe técnico',
+        'Analizar la situación existente e identificar los riesgos de seguridad',
+        'Diseñar una infraestructura adaptada a las necesidades del cliente',
+        'Desplegar los servicios esenciales (Active Directory, DNS, DHCP)',
+        'Aplicar buenas prácticas de seguridad y automatizar la configuración',
+      ],
+    },
+    tools: ['Active Directory', 'Windows Server', 'Linux', 'DNS', 'DHCP', 'Ansible'],
+    keywords: [
+      'audit d’infrastructure',
+      'administration systèmes',
+      'administration réseau',
+      'sécurité des infrastructures',
+      'analyse des besoins',
+      'documentation technique',
+      'automatisation',
+    ],
+  },
+  {
     id: 'supervision-isr',
     category: 'soc',
     origin: 'ecole',
+    date: '2026-11',
     title: {
       fr: 'Supervision multi-sites et sondes sur mesure',
       en: 'Multi-site monitoring and custom probes',
@@ -284,6 +292,7 @@ Después desarrollé y desplegué sondas a medida para cubrir necesidades espec�
     id: 'web-security-forensic',
     category: 'pentest',
     origin: 'ecole',
+    date: '2026-10',
     title: {
       fr: 'Sécurité des applications web : audit et forensic',
       en: 'Web application security: auditing and forensics',
@@ -351,6 +360,7 @@ El módulo concluyó con un proyecto de síntesis orientado al análisis forense
     id: 'ot-iot-ia',
     category: 'grc',
     origin: 'ecole',
+    date: '2026-09',
     title: {
       fr: 'Cybersécurité industrielle, objets connectés et IA',
       en: 'Industrial cybersecurity, connected devices and AI',
@@ -417,6 +427,7 @@ Basándome en los requisitos normativos y las recomendaciones aplicables, en par
     id: 'soar-shuffle-misp',
     category: 'soc',
     origin: 'pro',
+    date: '2026-09',
     title: {
       fr: 'Enrichissement automatique des alertes par la threat intelligence',
       en: 'Automatic alert enrichment with threat intelligence',
@@ -474,6 +485,7 @@ Cuando se encuentra una coincidencia, el workflow genera logs enriquecidos, que 
     id: 'ia-analyse-logs',
     category: 'ai',
     origin: 'pro',
+    date: '2026-07',
     title: {
       fr: 'Analyse de logs assistée par intelligence artificielle',
       en: 'AI-assisted log analysis',
@@ -531,6 +543,7 @@ Como el modelo funciona en local, los registros analizados no necesitan enviarse
     id: 'graylog-normalisation-ecs',
     category: 'soc',
     origin: 'pro',
+    date: '2026-07',
     title: {
       fr: 'Normalisation des logs de sécurité sur Graylog',
       en: 'Normalising security logs in Graylog',
@@ -591,6 +604,7 @@ Preparé un entorno de pruebas dedicado, documenté cada regla (antes / después
     id: 'messagerie-chiffree',
     category: 'dev',
     origin: 'ecole',
+    date: '2026-04',
     title: {
       fr: 'Messagerie chiffrée de bout en bout, codée de zéro',
       en: 'End-to-end encrypted chat, built from scratch',
@@ -652,6 +666,7 @@ El sistema combina tres mecanismos: RSA para intercambiar las claves de forma se
     id: 'gestion-de-crise',
     category: 'grc',
     origin: 'ecole',
+    date: '2026-03',
     title: {
       fr: 'Gestion de crise cyber en cellule de crise',
       en: 'Cyber crisis management in a crisis unit',
@@ -709,69 +724,10 @@ Elaboramos un plan de acción para mantener y después recuperar la actividad (p
     keywords: ['gestion de crise', 'analyse de risques', 'communication de crise', 'travail d’équipe', 'continuité d’activité', 'crisis'],
   },
   {
-    id: 'pentest-web-dvwa',
-    category: 'pentest',
-    origin: 'ecole',
-    title: {
-      fr: 'Tests d’intrusion web en environnement virtualisé',
-      en: 'Web penetration testing in a virtual lab',
-      es: 'Pruebas de intrusión web en un entorno virtualizado',
-    },
-    summary: {
-      fr: 'Trouver et exploiter des failles dans une application web volontairement vulnérable, puis rédiger un rapport d’audit avec des recommandations.',
-      en: 'Finding and exploiting flaws in a deliberately vulnerable web application, then writing an audit report with recommendations.',
-      es: 'Encontrar y explotar fallos en una aplicación web deliberadamente vulnerable y redactar un informe de auditoría con recomendaciones.',
-    },
-    presentation: {
-      fr: `Projet réalisé dans le cadre du module « Techniques de base de pentesting » à Guardia.
-
-Dans un environnement virtualisé, j’ai utilisé une application web volontairement vulnérable (DVWA) pour apprendre à identifier et exploiter des failles courantes, comme l’injection SQL ou le cross-site scripting (XSS), en analysant les échanges entre le navigateur et le serveur.
-
-Le projet s’est conclu par un audit de sécurité complet et la rédaction d’un rapport détaillé, avec des recommandations de correction.`,
-      en: `Project carried out as part of the “Penetration testing fundamentals” module at Guardia.
-
-In a virtual lab, I used a deliberately vulnerable web application (DVWA) to learn how to identify and exploit common flaws such as SQL injection and cross-site scripting (XSS), by analysing the traffic between the browser and the server.
-
-The project ended with a full security audit and a detailed report with remediation recommendations.`,
-      es: `Proyecto realizado en el marco del módulo «Técnicas básicas de pentesting» en Guardia.
-
-En un entorno virtualizado, utilicé una aplicación web deliberadamente vulnerable (DVWA) para aprender a identificar y explotar fallos comunes, como la inyección SQL o el cross-site scripting (XSS), analizando los intercambios entre el navegador y el servidor.
-
-El proyecto concluyó con una auditoría de seguridad completa y la redacción de un informe detallado con recomendaciones de corrección.`,
-    },
-    objectives: {
-      fr: [
-        'Mettre en place un laboratoire de test virtualisé',
-        'Identifier et exploiter des failles web (injection SQL, XSS)',
-        'Analyser les requêtes HTTP',
-        'Rédiger un rapport d’audit avec des recommandations',
-      ],
-      en: [
-        'Set up a virtual test lab',
-        'Identify and exploit web flaws (SQL injection, XSS)',
-        'Analyse HTTP requests',
-        'Write an audit report with recommendations',
-      ],
-      es: [
-        'Montar un laboratorio de pruebas virtualizado',
-        'Identificar y explotar fallos web (inyección SQL, XSS)',
-        'Analizar las peticiones HTTP',
-        'Redactar un informe de auditoría con recomendaciones',
-      ],
-    },
-    image: 'assets/projects/pentest-web-dvwa.webp',
-    imageAlt: {
-      fr: 'Extrait du rapport d’audit : comptes de test trouvés dans la base DVWA, niveau de risque et correction proposée',
-      en: 'Excerpt from the audit report: test accounts found in the DVWA database, risk level and proposed fix',
-      es: 'Extracto del informe de auditoría: cuentas de prueba halladas en la base de datos DVWA, nivel de riesgo y corrección propuesta',
-    },
-    tools: ['Burp Suite', 'Kali Linux', 'VirtualBox', 'DVWA', 'Linux'],
-    keywords: ['pentest', 'sécurité web', 'HTTP', 'méthodologie d’audit', 'injection SQL', 'XSS'],
-  },
-  {
     id: 'osint-analyse-information',
     category: 'pentest',
     origin: 'ecole',
+    date: '2026-03',
     title: {
       fr: 'Enquête en sources ouvertes (OSINT)',
       en: 'Open-source intelligence investigation (OSINT)',
@@ -829,9 +785,71 @@ El trabajo dio lugar a una síntesis argumentada, con la trazabilidad de cada fu
     keywords: ['veille', 'fact-checking', 'évaluation de sources', 'esprit critique', 'renseignement', 'sources ouvertes'],
   },
   {
+    id: 'pentest-web-dvwa',
+    category: 'pentest',
+    origin: 'ecole',
+    date: '2026-01',
+    title: {
+      fr: 'Tests d’intrusion web en environnement virtualisé',
+      en: 'Web penetration testing in a virtual lab',
+      es: 'Pruebas de intrusión web en un entorno virtualizado',
+    },
+    summary: {
+      fr: 'Trouver et exploiter des failles dans une application web volontairement vulnérable, puis rédiger un rapport d’audit avec des recommandations.',
+      en: 'Finding and exploiting flaws in a deliberately vulnerable web application, then writing an audit report with recommendations.',
+      es: 'Encontrar y explotar fallos en una aplicación web deliberadamente vulnerable y redactar un informe de auditoría con recomendaciones.',
+    },
+    presentation: {
+      fr: `Projet réalisé dans le cadre du module « Techniques de base de pentesting » à Guardia.
+
+Dans un environnement virtualisé, j’ai utilisé une application web volontairement vulnérable (DVWA) pour apprendre à identifier et exploiter des failles courantes, comme l’injection SQL ou le cross-site scripting (XSS), en analysant les échanges entre le navigateur et le serveur.
+
+Le projet s’est conclu par un audit de sécurité complet et la rédaction d’un rapport détaillé, avec des recommandations de correction.`,
+      en: `Project carried out as part of the “Penetration testing fundamentals” module at Guardia.
+
+In a virtual lab, I used a deliberately vulnerable web application (DVWA) to learn how to identify and exploit common flaws such as SQL injection and cross-site scripting (XSS), by analysing the traffic between the browser and the server.
+
+The project ended with a full security audit and a detailed report with remediation recommendations.`,
+      es: `Proyecto realizado en el marco del módulo «Técnicas básicas de pentesting» en Guardia.
+
+En un entorno virtualizado, utilicé una aplicación web deliberadamente vulnerable (DVWA) para aprender a identificar y explotar fallos comunes, como la inyección SQL o el cross-site scripting (XSS), analizando los intercambios entre el navegador y el servidor.
+
+El proyecto concluyó con una auditoría de seguridad completa y la redacción de un informe detallado con recomendaciones de corrección.`,
+    },
+    objectives: {
+      fr: [
+        'Mettre en place un laboratoire de test virtualisé',
+        'Identifier et exploiter des failles web (injection SQL, XSS)',
+        'Analyser les requêtes HTTP',
+        'Rédiger un rapport d’audit avec des recommandations',
+      ],
+      en: [
+        'Set up a virtual test lab',
+        'Identify and exploit web flaws (SQL injection, XSS)',
+        'Analyse HTTP requests',
+        'Write an audit report with recommendations',
+      ],
+      es: [
+        'Montar un laboratorio de pruebas virtualizado',
+        'Identificar y explotar fallos web (inyección SQL, XSS)',
+        'Analizar las peticiones HTTP',
+        'Redactar un informe de auditoría con recomendaciones',
+      ],
+    },
+    image: 'assets/projects/pentest-web-dvwa.webp',
+    imageAlt: {
+      fr: 'Extrait du rapport d’audit : comptes de test trouvés dans la base DVWA, niveau de risque et correction proposée',
+      en: 'Excerpt from the audit report: test accounts found in the DVWA database, risk level and proposed fix',
+      es: 'Extracto del informe de auditoría: cuentas de prueba halladas en la base de datos DVWA, nivel de riesgo y corrección propuesta',
+    },
+    tools: ['Burp Suite', 'Kali Linux', 'VirtualBox', 'DVWA', 'Linux'],
+    keywords: ['pentest', 'sécurité web', 'HTTP', 'méthodologie d’audit', 'injection SQL', 'XSS'],
+  },
+  {
     id: 'ot-iot-incidents',
     category: 'grc',
     origin: 'ecole',
+    date: '2026-01',
     title: {
       fr: 'Cybersécurité industrielle : analyse d’incidents réels',
       en: 'Industrial cybersecurity: analysing real incidents',
@@ -892,6 +910,7 @@ A partir de estos casos, propuse medidas de seguridad que abarcan la prevención
     id: 'api-python-devsecops',
     category: 'cloud',
     origin: 'ecole',
+    date: '2025-12',
     title: {
       fr: 'API Python sécurisée avec pipeline CI/CD',
       en: 'Secure Python API with a CI/CD pipeline',
@@ -956,6 +975,7 @@ La aplicación se ejecuta en contenedores Docker y un pipeline de CI/CD (GitHub 
     id: 'cyberfolio-full-stack',
     category: 'dev',
     origin: 'ecole',
+    date: '2025-12',
     title: {
       fr: 'Application web full stack sécurisée (Cyberfolio)',
       en: 'Secure full-stack web application (Cyberfolio)',
@@ -1014,6 +1034,7 @@ La aplicación integra mecanismos de protección contra las vulnerabilidades web
     id: 'reseau-siem',
     category: 'network',
     origin: 'ecole',
+    date: '2025-11',
     title: {
       fr: 'Sécurisation d’un réseau et supervision SIEM',
       en: 'Network hardening and SIEM monitoring',
@@ -1074,6 +1095,7 @@ Un SIEM (Wazuh) centraliza los eventos de seguridad para detectar comportamiento
     id: 'reseau-entreprise',
     category: 'network',
     origin: 'ecole',
+    date: '2025-10',
     title: {
       fr: 'Déploiement d’une infrastructure réseau d’entreprise',
       en: 'Deploying an enterprise network infrastructure',
@@ -1134,6 +1156,7 @@ También implantamos los servicios esenciales de una empresa en servidores Windo
     id: 'algosecure-plugin-python',
     category: 'dev',
     origin: 'pro',
+    date: '2024-07',
     title: {
       fr: 'Plugin Python pour une plateforme d’analyse d’attaques externes',
       en: 'Python plugin for an external attack analysis platform',

@@ -32,6 +32,11 @@
   color: var(--color-accent);
 }
 
+/* Date de réalisation */
+.date {
+  color: var(--color-text-muted);
+}
+
 .demo {
   padding: 0.3rem 0.6rem;
   color: var(--color-text-muted);

@@ -70,7 +70,7 @@
     "target": "Objectif : {date}"
   },
   "projects": {
-    "intro": "Une sélection de projets réalisés en cours, en entreprise ou sur mon temps libre. Chaque fiche explique simplement le but du projet et les outils utilisés.",
+    "intro": "Une sélection de projets réalisés en cours, en entreprise ou sur mon temps libre. Chaque fiche explique simplement le but du projet et les outils utilisés. Les plus récents apparaissent en premier.",
     "searchLabel": "Rechercher un projet",
     "searchPlaceholder": "Rechercher un projet, un outil, un mot-clé…",
     "clearSearch": "Effacer la recherche",
@@ -90,6 +90,8 @@
     "moreTools": "et {count} autre(s) outil(s)",
     "originLabel": "Provenance :",
     "categoryLabel": "Catégorie :",
+    "dateLabel": "Date :",
+    "ongoingSince": "En cours depuis",
     "demoTag": "Démo"
   },
   "modal": {
