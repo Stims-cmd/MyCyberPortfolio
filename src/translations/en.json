@@ -101,6 +101,7 @@
   },
   "modal": {
     "close": "Close",
+    "role": "My role",
     "objectives": "Goals",
     "tools": "Software and tools",
     "links": "Links",

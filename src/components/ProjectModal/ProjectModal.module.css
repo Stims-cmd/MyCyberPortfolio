@@ -107,6 +107,21 @@
   margin-bottom: 0;
 }
 
+/* Mon rôle dans un projet d'équipe */
+.role {
+  max-width: 42rem;
+  padding-left: var(--space-4);
+  border-left: 2px solid var(--color-accent-bg);
+}
+
+.role .subheading {
+  margin-bottom: var(--space-1);
+}
+
+.role p {
+  margin: 0;
+}
+
 .columns {
   display: grid;
   gap: var(--space-5);

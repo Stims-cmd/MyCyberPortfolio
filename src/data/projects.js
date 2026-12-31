@@ -14,6 +14,7 @@
  *   summary:      { fr, en, es },      // description courte et vulgarisée (carte)
  *   presentation: { fr, en, es },      // présentation non technique (modale) ;
  *                                      // séparer les paragraphes par une ligne vide
+ *   role:         { fr, en, es },      // facultatif : mon rôle dans un projet d'équipe (modale)
  *   objectives:   { fr: [...], en: [...], es: [...] },
  *   tools: ['Wireshark', 'Python'],    // logiciels, outils, technologies
  *   keywords: ['réseau', 'analyse'],   // mots-clés supplémentaires pour la recherche
@@ -440,6 +441,11 @@ En este escenario ficticio, una web de reservas, HackBNB, descubre que los datos
 Después corregimos las 10 vulnerabilidades identificadas y repetimos los ataques en un entorno de pruebas para comprobar que ya no funcionaban. El proyecto concluyó con una presentación oral de la investigación, las correcciones y nuestras recomendaciones.
 
 Previamente, el módulo abordaba los mecanismos de inicio de sesión (doble autenticación, inicio de sesión único), los fallos web más comunes y la detección de secretos olvidados en el código.`,
+    },
+    role: {
+      fr: 'Je me suis principalement occupé de lire les journaux pour retracer ce qui s’était passé.',
+      en: 'I mainly focused on reading the logs to retrace what had happened.',
+      es: 'Me encargué principalmente de leer los registros para reconstruir lo que había ocurrido.',
     },
     objectives: {
       fr: [

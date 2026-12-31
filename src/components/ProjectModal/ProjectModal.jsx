@@ -88,6 +88,15 @@ export default function ProjectModal({ project, returnFocusTo, onClose }) {
               project.summary && <p className={styles.presentation}>{l(project.summary)}</p>
             )}
 
+            {project.role && (
+              <section aria-labelledby="project-modal-role" className={styles.role}>
+                <h3 id="project-modal-role" className={styles.subheading}>
+                  {t('modal.role')}
+                </h3>
+                <p>{l(project.role)}</p>
+              </section>
+            )}
+
             <div className={styles.columns}>
               {Array.isArray(objectives) && objectives.length > 0 && (
                 <section aria-labelledby="project-modal-objectives">

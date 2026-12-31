@@ -53,6 +53,7 @@ export function normalizeProjects(list, { includeDemo = isDev } = {}) {
         title: p.title,
         summary: asText(p.summary),
         presentation: asText(p.presentation),
+        role: asText(p.role),
         objectives: p.objectives && typeof p.objectives === 'object' ? p.objectives : null,
         tools: asArray(p.tools).map(String),
         keywords: asArray(p.keywords).map(String),
