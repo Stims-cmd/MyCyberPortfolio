@@ -223,6 +223,12 @@ Después diseñé y configuré una infraestructura adaptada a sus necesidades (A
       'documentation technique',
       'automatisation',
     ],
+    image: 'assets/projects/infrastructure-audit-isr.webp',
+    imageAlt: {
+      fr: 'Schéma en deux étapes : auditer l’infrastructure du client, puis la reconstruire avec Active Directory, DNS, DHCP et Ansible',
+      en: 'Two-step diagram: auditing the client’s infrastructure, then rebuilding it with Active Directory, DNS, DHCP and Ansible',
+      es: 'Esquema en dos etapas: auditar la infraestructura del cliente y reconstruirla con Active Directory, DNS, DHCP y Ansible',
+    },
   },
   {
     id: 'supervision-isr',
@@ -288,6 +294,12 @@ Después desarrollé y desplegué sondas a medida para cubrir necesidades espec�
       'métriques',
       'gestion des accès',
     ],
+    image: 'assets/projects/supervision-isr.webp',
+    imageAlt: {
+      fr: 'Schéma de la supervision : plusieurs sites reliés à Centreon, qui réunit indicateurs, sondes sur mesure et gestion des accès',
+      en: 'Monitoring diagram: several sites connected to Centreon, which brings together metrics, custom probes and access management',
+      es: 'Esquema de la supervisión: varios sitios conectados a Centreon, que reúne indicadores, sondas a medida y gestión de accesos',
+    },
   },
   {
     id: 'web-security-forensic',
@@ -356,6 +368,12 @@ El módulo concluyó con un proyecto de síntesis orientado al análisis forense
       'supply chain',
       'web security',
     ],
+    image: 'assets/projects/web-security-forensic.webp',
+    imageAlt: {
+      fr: 'Les quatre axes de l’audit web : authentification, OWASP Top 10, code source et composants tiers, puis une synthèse forensic',
+      en: 'The four areas of the web audit: authentication, OWASP Top 10, source code and third-party components, then a forensic summary',
+      es: 'Los cuatro ejes de la auditoría web: autenticación, OWASP Top 10, código fuente y componentes de terceros, y una síntesis forense',
+    },
   },
   {
     id: 'ot-iot-ia',
@@ -423,6 +441,12 @@ Basándome en los requisitos normativos y las recomendaciones aplicables, en par
       'réponse à incident',
       'AI',
     ],
+    image: 'assets/projects/ot-iot-ia.webp',
+    imageAlt: {
+      fr: 'Schéma : IA, capteurs connectés et machines industrielles réunis dans une même analyse de risques, avec les mesures pour les protéger',
+      en: 'Diagram: AI, connected sensors and industrial machines brought together in one risk analysis, with the measures to protect them',
+      es: 'Esquema: IA, sensores conectados y máquinas industriales reunidos en un mismo análisis de riesgos, con las medidas para protegerlos',
+    },
   },
   {
     id: 'soar-shuffle-misp',
