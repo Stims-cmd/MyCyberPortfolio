@@ -148,7 +148,10 @@
       "achievement": "Compétition"
     },
     "modules": "Modules de cours ({count})",
-    "period": "Période :"
+    "period": "Période :",
+    "quote": "« {text} »",
+    "review": "Avis {source}",
+    "translated": "Traduit du français"
   },
   "contact": {
     "intro": "Une question, une proposition d’alternance ou simplement l’envie d’échanger ? Le plus simple est de m’écrire par e-mail ou sur LinkedIn.",

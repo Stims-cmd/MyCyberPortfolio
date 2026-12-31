@@ -911,7 +911,7 @@ A partir de estos casos, propuse medidas de seguridad que abarcan la prevención
     id: 'api-python-devsecops',
     category: 'cloud',
     origin: 'ecole',
-    date: '2025-12',
+    date: '2026-01',
     title: {
       fr: 'API Python sécurisée avec pipeline CI/CD',
       en: 'Secure Python API with a CI/CD pipeline',

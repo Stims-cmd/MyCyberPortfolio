@@ -153,6 +153,14 @@ export function normalizeExperience(list, { includeDemo = isDev } = {}) {
       description: asText(e.description),
       highlights: asArray(e.highlights),
       modules: asArray(e.modules),
+      review: asText(e.review?.quote)
+        ? {
+            quote: e.review.quote,
+            author: asText(e.review.author),
+            source: asText(e.review.source),
+            url: asUrl(e.review.url),
+          }
+        : null,
     }))
     // Plus récent en premier.
     .sort((a, b) => String(b.start ?? '').localeCompare(String(a.start ?? '')));

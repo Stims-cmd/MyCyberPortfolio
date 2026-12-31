@@ -148,7 +148,10 @@
       "achievement": "Competición"
     },
     "modules": "Módulos del curso ({count})",
-    "period": "Periodo:"
+    "period": "Periodo:",
+    "quote": "«{text}»",
+    "review": "Opinión: {source}",
+    "translated": "Traducido del francés"
   },
   "contact": {
     "intro": "¿Una pregunta, una oferta de alternancia o simplemente ganas de hablar? Lo más sencillo es escribirme por correo o por LinkedIn.",

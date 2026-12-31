@@ -148,7 +148,10 @@
       "achievement": "Competition"
     },
     "modules": "Course modules ({count})",
-    "period": "Period:"
+    "period": "Period:",
+    "quote": "“{text}”",
+    "review": "Review: {source}",
+    "translated": "Translated from French"
   },
   "contact": {
     "intro": "A question, a work-study opportunity or simply want to talk? The easiest way is to email me or reach out on LinkedIn.",

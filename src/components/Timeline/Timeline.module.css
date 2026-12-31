@@ -104,6 +104,34 @@
   color: var(--color-accent);
 }
 
+/* Avis reçu */
+.review {
+  margin: var(--space-4) 0 0;
+  padding-left: var(--space-3);
+  border-left: 2px solid var(--color-accent);
+}
+
+.review blockquote {
+  margin: 0 0 var(--space-1);
+  font-weight: 500;
+}
+
+.review figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.review a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  color: var(--color-accent);
+}
+
 /* Modules de cours */
 .modules {
   margin-top: var(--space-3);

@@ -13,9 +13,16 @@
  *   end: null,                       // AAAA-MM ou AAAA ; null = en cours ; = start pour un seul mois
  *   description: { fr, en, es },     // facultatif
  *   highlights: [{ fr, en, es }],    // facultatif : réalisations (liste à puces)
+ *   review: {                        // facultatif : avis reçu, cité mot pour mot (avec l'accord de son auteur)
+ *     quote: { fr, en, es },         // original en français ; en / es = traductions, signalées comme telles
+ *     author: { fr, en, es },        // fonction de l'auteur
+ *     source: '5/5 · Malt', url: 'https://...',
+ *   },
  *   modules: [{ fr, en, es }],       // facultatif : modules de cours (liste repliable)
  * }
  */
+import { site } from '../config/site.js';
+
 export const experience = [
   {
     id: 'guardia-bachelor',
@@ -69,6 +76,20 @@ export const experience = [
         es: 'Normalización de reglas de Graylog al formato ECS',
       },
     ],
+    review: {
+      quote: {
+        fr: 'Simon Duchanaud a été brillant, travail de grande qualité, et en autonomie.',
+        en: 'Simon Duchanaud was brilliant: high-quality work, done independently.',
+        es: 'Simon Duchanaud estuvo brillante: un trabajo de gran calidad y realizado con autonomía.',
+      },
+      author: {
+        fr: 'RSSI, École Normale Supérieure de Lyon',
+        en: 'CISO, École Normale Supérieure de Lyon',
+        es: 'RSSI (responsable de seguridad), École Normale Supérieure de Lyon',
+      },
+      source: '5/5 · Malt',
+      url: site.social.malt,
+    },
   },
   {
     id: 'ens-lyon-stage-rssi',

@@ -26,6 +26,30 @@ function Period({ start, end }) {
   );
 }
 
+/** Avis reçu sur une mission : citation sobre, avec lien vers la source. */
+function Review({ review }) {
+  const { t, l, lang } = useI18n();
+  const source = l(review.source);
+  return (
+    <figure className={styles.review}>
+      <blockquote>{t('timeline.quote', { text: l(review.quote) })}</blockquote>
+      <figcaption>
+        <span>{l(review.author)}</span>
+        {source &&
+          (review.url ? (
+            <a href={review.url} target="_blank" rel="noopener noreferrer">
+              {t('timeline.review', { source })}
+              <span className="visually-hidden"> {t('common.newTab')}</span>
+            </a>
+          ) : (
+            <span>{t('timeline.review', { source })}</span>
+          ))}
+        {lang !== 'fr' && <span>{t('timeline.translated')}</span>}
+      </figcaption>
+    </figure>
+  );
+}
+
 function Entry({ entry }) {
   const { t, l } = useI18n();
   const Icon = ICONS[entry.type];
@@ -55,6 +79,7 @@ function Entry({ entry }) {
             ))}
           </ul>
         )}
+        {entry.review && <Review review={entry.review} />}
         {modules.length > 0 && (
           <details className={styles.modules}>
             <summary>
