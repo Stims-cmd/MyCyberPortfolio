@@ -32,9 +32,15 @@
   color: var(--color-accent);
 }
 
-/* Date de réalisation */
-.date {
+/* Date de réalisation, puis travail seul ou en équipe */
+.date,
+.team {
   color: var(--color-text-muted);
+}
+
+.date + .team::before {
+  content: '·' / '';
+  margin-right: var(--space-3);
 }
 
 .demo {

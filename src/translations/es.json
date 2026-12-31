@@ -92,6 +92,11 @@
     "categoryLabel": "Categoría:",
     "dateLabel": "Fecha:",
     "ongoingSince": "En curso desde",
+    "teamLabel": "Realización:",
+    "team": {
+      "solo": "Individual",
+      "team": "En equipo"
+    },
     "demoTag": "Demo"
   },
   "modal": {

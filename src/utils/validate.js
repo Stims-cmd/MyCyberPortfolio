@@ -49,6 +49,7 @@ export function normalizeProjects(list, { includeDemo = isDev } = {}) {
         origin: origins.includes(p.origin) ? p.origin : null,
         date: /^\d{4}(-\d{2})?$/.test(p.date) ? p.date : null,
         ongoing: Boolean(p.ongoing),
+        team: ['solo', 'team'].includes(p.team) ? p.team : null,
         title: p.title,
         summary: asText(p.summary),
         presentation: asText(p.presentation),

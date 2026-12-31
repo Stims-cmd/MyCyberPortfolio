@@ -8,6 +8,7 @@
  *   category: 'soc',                   // id de src/data/categories.js
  *   origin: 'ecole',                   // 'pro' | 'perso' | 'ecole'
  *   date: '2026-12',                   // AAAA-MM (ou AAAA) : fin du projet, ou début si ongoing
+ *   team: 'team',                      // 'solo' | 'team' : réalisé seul ou en équipe
  *   ongoing: true,                     // facultatif : projet toujours en cours
  *   title:        { fr, en, es },
  *   summary:      { fr, en, es },      // description courte et vulgarisée (carte)
@@ -31,6 +32,7 @@ export const projects = [
     id: 'dashboard-jarvis',
     category: 'dev',
     origin: 'perso',
+    team: 'solo',
     date: '2026-10',
     ongoing: true,
     title: {
@@ -103,6 +105,7 @@ La seguridad está en el centro del proyecto: contraseña con hash (Argon2), dob
     id: 'applyswipe',
     category: 'dev',
     origin: 'perso',
+    team: 'solo',
     date: '2026-12',
     ongoing: true,
     title: {
@@ -162,6 +165,7 @@ Incluso para una herramienta personal, apliqué buenas prácticas de seguridad w
     id: 'infrastructure-audit-isr',
     category: 'network',
     origin: 'ecole',
+    team: 'team',
     date: '2026-12',
     title: {
       fr: 'Audit et sécurisation d’une infrastructure client',
@@ -174,21 +178,21 @@ Incluso para una herramienta personal, apliqué buenas prácticas de seguridad w
       es: 'En una simulación con un cliente, auditar una infraestructura informática, identificar sus fallos y reconstruirla de forma más fiable y segura.',
     },
     presentation: {
-      fr: `Projet réalisé dans le cadre du module « Techniques avancées de sécurisation ISR et automatisation » à Guardia.
+      fr: `Projet d’équipe réalisé dans le cadre du module « Techniques avancées de sécurisation ISR et automatisation » à Guardia.
 
-Dans une mise en situation de prestataire informatique, j’ai conçu une méthode d’audit et un modèle de rapport technique, puis analysé les systèmes et services réseau existants du client pour repérer les dysfonctionnements et les risques de sécurité.
+Dans une mise en situation de prestataire informatique, nous avons conçu une méthode d’audit et un modèle de rapport technique, puis analysé les systèmes et services réseau existants du client pour repérer les dysfonctionnements et les risques de sécurité.
 
-J’ai ensuite conçu et configuré une infrastructure adaptée à ses besoins (annuaire Active Directory, services DNS et DHCP, serveurs Windows et Linux), en appliquant les bonnes pratiques de sécurisation et en automatisant une partie de la configuration avec Ansible.`,
-      en: `Project carried out as part of the “Advanced security techniques and automation” module (infrastructure, systems and networks) at Guardia.
+Nous avons ensuite conçu et configuré une infrastructure adaptée à ses besoins (annuaire Active Directory, services DNS et DHCP, serveurs Windows et Linux), en appliquant les bonnes pratiques de sécurisation et en automatisant une partie de la configuration avec Ansible.`,
+      en: `Team project carried out as part of the “Advanced security techniques and automation” module (infrastructure, systems and networks) at Guardia.
 
-Acting as an IT service provider, I designed an audit method and a technical report template, then analysed the client’s existing systems and network services to identify malfunctions and security risks.
+Acting as an IT service provider, we designed an audit method and a technical report template, then analysed the client’s existing systems and network services to identify malfunctions and security risks.
 
-I then designed and configured an infrastructure suited to the client’s needs (Active Directory, DNS and DHCP services, Windows and Linux servers), applying security best practices and automating part of the configuration with Ansible.`,
-      es: `Proyecto realizado en el marco del módulo «Técnicas avanzadas de protección y automatización» (infraestructuras, sistemas y redes) en Guardia.
+We then designed and configured an infrastructure suited to the client’s needs (Active Directory, DNS and DHCP services, Windows and Linux servers), applying security best practices and automating part of the configuration with Ansible.`,
+      es: `Proyecto en equipo realizado en el marco del módulo «Técnicas avanzadas de protección y automatización» (infraestructuras, sistemas y redes) en Guardia.
 
-En una simulación como proveedor de servicios informáticos, diseñé un método de auditoría y una plantilla de informe técnico, y analicé los sistemas y servicios de red existentes del cliente para detectar disfunciones y riesgos de seguridad.
+En una simulación como proveedor de servicios informáticos, diseñamos un método de auditoría y una plantilla de informe técnico, y analizamos los sistemas y servicios de red existentes del cliente para detectar disfunciones y riesgos de seguridad.
 
-Después diseñé y configuré una infraestructura adaptada a sus necesidades (Active Directory, servicios DNS y DHCP, servidores Windows y Linux), aplicando buenas prácticas de seguridad y automatizando parte de la configuración con Ansible.`,
+Después diseñamos y configuramos una infraestructura adaptada a sus necesidades (Active Directory, servicios DNS y DHCP, servidores Windows y Linux), aplicando buenas prácticas de seguridad y automatizando parte de la configuración con Ansible.`,
     },
     objectives: {
       fr: [
@@ -234,6 +238,7 @@ Después diseñé y configuré una infraestructura adaptada a sus necesidades (A
     id: 'supervision-isr',
     category: 'soc',
     origin: 'ecole',
+    team: 'team',
     date: '2026-11',
     title: {
       fr: 'Supervision multi-sites et sondes sur mesure',
@@ -246,21 +251,21 @@ Después diseñé y configuré una infraestructura adaptada a sus necesidades (A
       es: 'Implantar una herramienta que vigila de forma continua el estado de los servidores y de la red de varias sedes, con sondas adaptadas a las necesidades.',
     },
     presentation: {
-      fr: `Projet réalisé dans le cadre du module « Techniques avancées de supervision & surveillance ISR » à Guardia.
+      fr: `Projet d’équipe réalisé dans le cadre du module « Techniques avancées de supervision & surveillance ISR » à Guardia.
 
-La supervision permet de savoir en temps réel si les serveurs et le réseau fonctionnent correctement, et d’être alerté avant qu’un problème ne gêne les utilisateurs. J’ai installé et configuré une solution centralisée, Centreon, pour collecter et afficher les indicateurs essentiels (processeur, mémoire, réseau) de plusieurs sites.
+La supervision permet de savoir en temps réel si les serveurs et le réseau fonctionnent correctement, et d’être alerté avant qu’un problème ne gêne les utilisateurs. Nous avons installé et configuré une solution centralisée, Centreon, pour collecter et afficher les indicateurs essentiels (processeur, mémoire, réseau) de plusieurs sites.
 
-J’ai ensuite développé et déployé des sondes sur mesure pour surveiller des besoins spécifiques, puis configuré l’authentification et les droits d’accès à la plateforme.`,
-      en: `Project carried out as part of the “Advanced monitoring & surveillance techniques” module (infrastructure, systems and networks) at Guardia.
+Nous avons ensuite développé et déployé des sondes sur mesure pour surveiller des besoins spécifiques, puis configuré l’authentification et les droits d’accès à la plateforme.`,
+      en: `Team project carried out as part of the “Advanced monitoring & surveillance techniques” module (infrastructure, systems and networks) at Guardia.
 
-Monitoring shows in real time whether servers and networks are working properly, and raises an alert before a problem affects users. I installed and configured a centralised solution, Centreon, to collect and display key indicators (CPU, memory, network) across several sites.
+Monitoring shows in real time whether servers and networks are working properly, and raises an alert before a problem affects users. We installed and configured a centralised solution, Centreon, to collect and display key indicators (CPU, memory, network) across several sites.
 
-I then developed and deployed custom probes to cover specific needs, and configured authentication and access rights for the platform.`,
-      es: `Proyecto realizado en el marco del módulo «Técnicas avanzadas de supervisión y vigilancia» (infraestructuras, sistemas y redes) en Guardia.
+We then developed and deployed custom probes to cover specific needs, and configured authentication and access rights for the platform.`,
+      es: `Proyecto en equipo realizado en el marco del módulo «Técnicas avanzadas de supervisión y vigilancia» (infraestructuras, sistemas y redes) en Guardia.
 
-La supervisión permite saber en tiempo real si los servidores y la red funcionan correctamente, y recibir una alerta antes de que un problema afecte a los usuarios. Instalé y configuré una solución centralizada, Centreon, para recopilar y mostrar los indicadores esenciales (procesador, memoria, red) de varias sedes.
+La supervisión permite saber en tiempo real si los servidores y la red funcionan correctamente, y recibir una alerta antes de que un problema afecte a los usuarios. Instalamos y configuramos una solución centralizada, Centreon, para recopilar y mostrar los indicadores esenciales (procesador, memoria, red) de varias sedes.
 
-Después desarrollé y desplegué sondas a medida para cubrir necesidades específicas, y configuré la autenticación y los derechos de acceso a la plataforma.`,
+Después desarrollamos y desplegamos sondas a medida para cubrir necesidades específicas, y configuramos la autenticación y los derechos de acceso a la plataforma.`,
     },
     objectives: {
       fr: [
@@ -305,6 +310,7 @@ Después desarrollé y desplegué sondas a medida para cubrir necesidades espec�
     id: 'web-security-forensic',
     category: 'pentest',
     origin: 'ecole',
+    team: 'team',
     date: '2026-10',
     title: {
       fr: 'Sécurité des applications web : audit et forensic',
@@ -317,19 +323,19 @@ Después desarrollé y desplegué sondas a medida para cubrir necesidades espec�
       es: 'Probar la seguridad de aplicaciones web como lo haría un atacante, detectar los fallos más comunes y proponer correcciones.',
     },
     presentation: {
-      fr: `Projet réalisé dans le cadre du module « Maîtrise de l’information & intrusion » à Guardia.
+      fr: `Projet d’équipe réalisé dans le cadre du module « Maîtrise de l’information & intrusion » à Guardia.
 
-L’objectif était de comprendre comment une application web protège l’accès de ses utilisateurs (connexion, double authentification, connexion unique) et comment un attaquant peut contourner ces protections. À travers des challenges pratiques et des audits, j’ai recherché les failles les plus répandues, analysé du code source pour y détecter des erreurs ou des secrets oubliés (mots de passe, clés d’accès), et étudié les risques liés aux composants logiciels fournis par des tiers.
+L’objectif était de comprendre comment une application web protège l’accès de ses utilisateurs (connexion, double authentification, connexion unique) et comment un attaquant peut contourner ces protections. À travers des challenges pratiques et des audits, nous avons recherché les failles les plus répandues, analysé du code source pour y détecter des erreurs ou des secrets oubliés (mots de passe, clés d’accès), et étudié les risques liés aux composants logiciels fournis par des tiers.
 
 Le module s’est conclu par un projet de synthèse orienté forensic : analyser et corriger du code source, puis rédiger une synthèse technique.`,
-      en: `Project carried out as part of the “Information control & intrusion” module at Guardia.
+      en: `Team project carried out as part of the “Information control & intrusion” module at Guardia.
 
-The goal was to understand how a web application protects user access (login, two-factor authentication, single sign-on) and how an attacker can get around these protections. Through hands-on challenges and audits, I looked for the most widespread flaws, analysed source code to find mistakes or forgotten secrets (passwords, access keys), and studied the risks posed by third-party software components.
+The goal was to understand how a web application protects user access (login, two-factor authentication, single sign-on) and how an attacker can get around these protections. Through hands-on challenges and audits, we looked for the most widespread flaws, analysed source code to find mistakes or forgotten secrets (passwords, access keys), and studied the risks posed by third-party software components.
 
 The module ended with a forensics-oriented capstone project: analysing and fixing source code, then writing a technical summary.`,
-      es: `Proyecto realizado en el marco del módulo «Control de la información e intrusión» en Guardia.
+      es: `Proyecto en equipo realizado en el marco del módulo «Control de la información e intrusión» en Guardia.
 
-El objetivo era comprender cómo una aplicación web protege el acceso de sus usuarios (inicio de sesión, doble autenticación, inicio de sesión único) y cómo un atacante puede eludir esas protecciones. A través de retos prácticos y auditorías, busqué los fallos más extendidos, analicé código fuente para detectar errores o secretos olvidados (contraseñas, claves de acceso) y estudié los riesgos ligados a los componentes de software de terceros.
+El objetivo era comprender cómo una aplicación web protege el acceso de sus usuarios (inicio de sesión, doble autenticación, inicio de sesión único) y cómo un atacante puede eludir esas protecciones. A través de retos prácticos y auditorías, buscamos los fallos más extendidos, analizamos código fuente para detectar errores o secretos olvidados (contraseñas, claves de acceso) y estudiamos los riesgos ligados a los componentes de software de terceros.
 
 El módulo concluyó con un proyecto de síntesis orientado al análisis forense: analizar y corregir código fuente y redactar una síntesis técnica.`,
     },
@@ -379,6 +385,7 @@ El módulo concluyó con un proyecto de síntesis orientado al análisis forense
     id: 'ot-iot-ia',
     category: 'grc',
     origin: 'ecole',
+    team: 'team',
     date: '2026-09',
     title: {
       fr: 'Cybersécurité industrielle, objets connectés et IA',
@@ -391,21 +398,21 @@ El módulo concluyó con un proyecto de síntesis orientado al análisis forense
       es: 'Analizar los riesgos de una planta industrial conectada (máquinas, sensores, inteligencia artificial) y definir las medidas para protegerla.',
     },
     presentation: {
-      fr: `Projet réalisé dans le cadre du module « Introduction à la cyber industrielle, IoT et IA » à Guardia.
+      fr: `Projet d’équipe réalisé dans le cadre du module « Introduction à la cyber industrielle, IoT et IA » à Guardia.
 
 Les sites industriels modernes relient leurs machines (OT), des capteurs connectés (IoT) et parfois de l’intelligence artificielle. Ce projet consistait à analyser une telle architecture pour repérer ses points faibles, ses dépendances et ce qu’elle expose, puis à classer les risques selon leur impact sur l’activité.
 
-En m’appuyant sur les exigences réglementaires et les recommandations applicables, notamment celles de l’ANSSI, j’ai proposé des mesures de durcissement ainsi que des mesures de prévention, de contrôle et de réponse aux incidents, y compris pour les usages de l’IA.`,
-      en: `Project carried out as part of the “Introduction to industrial cybersecurity, IoT and AI” module at Guardia.
+En nous appuyant sur les exigences réglementaires et les recommandations applicables, notamment celles de l’ANSSI, nous avons proposé des mesures de durcissement ainsi que des mesures de prévention, de contrôle et de réponse aux incidents, y compris pour les usages de l’IA.`,
+      en: `Team project carried out as part of the “Introduction to industrial cybersecurity, IoT and AI” module at Guardia.
 
 Modern industrial sites connect their machines (OT), networked sensors (IoT) and sometimes artificial intelligence. This project involved analysing such an architecture to find its weak points, dependencies and exposures, then ranking the risks by their impact on operations.
 
-Drawing on the applicable regulatory requirements and guidelines, including those of ANSSI (the French national cybersecurity agency), I proposed hardening measures as well as prevention, monitoring and incident response measures, including for AI use cases.`,
-      es: `Proyecto realizado en el marco del módulo «Introducción a la ciberseguridad industrial, IoT e IA» en Guardia.
+Drawing on the applicable regulatory requirements and guidelines, including those of ANSSI (the French national cybersecurity agency), we proposed hardening measures as well as prevention, monitoring and incident response measures, including for AI use cases.`,
+      es: `Proyecto en equipo realizado en el marco del módulo «Introducción a la ciberseguridad industrial, IoT e IA» en Guardia.
 
 Las plantas industriales modernas conectan sus máquinas (OT), sensores conectados (IoT) y, a veces, inteligencia artificial. Este proyecto consistía en analizar una arquitectura de este tipo para detectar sus puntos débiles, sus dependencias y lo que expone, y clasificar después los riesgos según su impacto en la actividad.
 
-Basándome en los requisitos normativos y las recomendaciones aplicables, en particular las de la ANSSI (agencia francesa de ciberseguridad), propuse medidas de bastionado y medidas de prevención, control y respuesta a incidentes, incluidas las relativas a los usos de la IA.`,
+Basándonos en los requisitos normativos y las recomendaciones aplicables, en particular las de la ANSSI (agencia francesa de ciberseguridad), propusimos medidas de bastionado y medidas de prevención, control y respuesta a incidentes, incluidas las relativas a los usos de la IA.`,
     },
     objectives: {
       fr: [
@@ -452,6 +459,7 @@ Basándome en los requisitos normativos y las recomendaciones aplicables, en par
     id: 'soar-shuffle-misp',
     category: 'soc',
     origin: 'pro',
+    team: 'solo',
     date: '2026-09',
     title: {
       fr: 'Enrichissement automatique des alertes par la threat intelligence',
@@ -510,6 +518,7 @@ Cuando se encuentra una coincidencia, el workflow genera logs enriquecidos, que 
     id: 'ia-analyse-logs',
     category: 'ai',
     origin: 'pro',
+    team: 'solo',
     date: '2026-07',
     title: {
       fr: 'Analyse de logs assistée par intelligence artificielle',
@@ -568,6 +577,7 @@ Como el modelo funciona en local, los registros analizados no necesitan enviarse
     id: 'graylog-normalisation-ecs',
     category: 'soc',
     origin: 'pro',
+    team: 'solo',
     date: '2026-07',
     title: {
       fr: 'Normalisation des logs de sécurité sur Graylog',
@@ -629,6 +639,7 @@ Preparé un entorno de pruebas dedicado, documenté cada regla (antes / después
     id: 'messagerie-chiffree',
     category: 'dev',
     origin: 'ecole',
+    team: 'team',
     date: '2026-04',
     title: {
       fr: 'Messagerie chiffrée de bout en bout, codée de zéro',
@@ -641,17 +652,17 @@ Preparé un entorno de pruebas dedicado, documenté cada regla (antes / después
       es: 'Una mensajería instantánea cuyos mensajes son ilegibles para quien los intercepte, con algoritmos de cifrado programados por nosotros mismos.',
     },
     presentation: {
-      fr: `Projet réalisé en binôme dans le cadre du cours de cryptographie à Guardia.
+      fr: `Projet d’équipe réalisé dans le cadre du cours de cryptographie à Guardia.
 
 Nous avons développé une messagerie en temps réel, avec un serveur et une interface graphique, dans laquelle les messages circulent entièrement chiffrés sur le réseau. Même une personne qui intercepterait le trafic ne pourrait pas les lire.
 
 Le système combine trois mécanismes : RSA pour échanger les clés de façon sûre à la connexion, AES pour chiffrer rapidement les messages, et SHA-256 pour vérifier qu’aucun message n’a été modifié. Ces algorithmes ont été programmés à partir de leurs principes mathématiques, sans bibliothèque de cryptographie existante, pour bien comprendre leur fonctionnement.`,
-      en: `Project carried out in pairs as part of the cryptography course at Guardia.
+      en: `Team project carried out as part of the cryptography course at Guardia.
 
 We built a real-time messaging app, with a server and a graphical interface, in which messages travel fully encrypted across the network. Even someone intercepting the traffic could not read them.
 
 The system combines three mechanisms: RSA to exchange keys securely when connecting, AES to encrypt messages quickly, and SHA-256 to check that no message has been altered. These algorithms were programmed from their mathematical principles, without any existing cryptography library, to really understand how they work.`,
-      es: `Proyecto realizado en pareja en el marco del curso de criptografía en Guardia.
+      es: `Proyecto en equipo realizado en el marco del curso de criptografía en Guardia.
 
 Desarrollamos una mensajería en tiempo real, con un servidor y una interfaz gráfica, en la que los mensajes circulan totalmente cifrados por la red. Incluso alguien que interceptara el tráfico no podría leerlos.
 
@@ -691,6 +702,7 @@ El sistema combina tres mecanismos: RSA para intercambiar las claves de forma se
     id: 'gestion-de-crise',
     category: 'grc',
     origin: 'ecole',
+    team: 'team',
     date: '2026-03',
     title: {
       fr: 'Gestion de crise cyber en cellule de crise',
@@ -703,17 +715,17 @@ El sistema combina tres mecanismos: RSA para intercambiar las claves de forma se
       es: 'Simulación en equipo de una crisis cibernética: analizar la situación, organizar la toma de decisiones, planificar las acciones y comunicar.',
     },
     presentation: {
-      fr: `Projet réalisé dans le cadre du module « Gestion de crise » à Guardia.
+      fr: `Projet d’équipe réalisé dans le cadre du module « Gestion de crise » à Guardia.
 
 En équipe, nous avons travaillé en cellule de crise sur un scénario réaliste inspiré d’exercices de la Gendarmerie nationale. Il fallait analyser une situation complexe, identifier les risques et les impacts, puis organiser la gouvernance de la crise : qui décide et qui fait quoi.
 
 Nous avons élaboré un plan d’actions pour maintenir puis reprendre l’activité (PCA / PRA) et géré la communication interne et externe, en suivant les référentiels ISO 22361 et ANSSI.`,
-      en: `Project carried out as part of the “Crisis management” module at Guardia.
+      en: `Team project carried out as part of the “Crisis management” module at Guardia.
 
 As a team, we worked as a crisis unit on a realistic scenario inspired by French Gendarmerie exercises. We had to analyse a complex situation, identify risks and impacts, then organise crisis governance: who decides and who does what.
 
 We drew up an action plan to keep the business running and then restore it (business continuity and disaster recovery plans) and handled internal and external communication, following the ISO 22361 and ANSSI frameworks.`,
-      es: `Proyecto realizado en el marco del módulo «Gestión de crisis» en Guardia.
+      es: `Proyecto en equipo realizado en el marco del módulo «Gestión de crisis» en Guardia.
 
 En equipo, trabajamos como célula de crisis sobre un escenario realista inspirado en ejercicios de la Gendarmería francesa. Había que analizar una situación compleja, identificar los riesgos y los impactos y organizar la gobernanza de la crisis: quién decide y quién hace qué.
 
@@ -752,6 +764,7 @@ Elaboramos un plan de acción para mantener y después recuperar la actividad (p
     id: 'osint-analyse-information',
     category: 'pentest',
     origin: 'ecole',
+    team: 'team',
     date: '2026-03',
     title: {
       fr: 'Enquête en sources ouvertes (OSINT)',
@@ -764,19 +777,19 @@ Elaboramos un plan de acción para mantener y después recuperar la actividad (p
       es: 'Estudiar una organización solo a partir de información pública, verificar su fiabilidad y elaborar una síntesis argumentada.',
     },
     presentation: {
-      fr: `Projet réalisé dans le cadre du module « Techniques de base de la maîtrise de l’information » à Guardia.
+      fr: `Projet d’équipe réalisé dans le cadre du module « Techniques de base de la maîtrise de l’information » à Guardia.
 
-L’OSINT consiste à rechercher et analyser des informations accessibles publiquement. J’ai mené une étude structurée sur une organisation : collecte d’informations publiques, puis vérification de chacune (recoupement, datation, fiabilité de la source).
+L’OSINT consiste à rechercher et analyser des informations accessibles publiquement. Nous avons mené une étude structurée sur une organisation : collecte d’informations publiques, puis vérification de chacune (recoupement, datation, fiabilité de la source).
 
 Le travail a abouti à une synthèse argumentée, avec la traçabilité de chaque source, dans le respect du cadre éthique et légal.`,
-      en: `Project carried out as part of the “Information control fundamentals” module at Guardia.
+      en: `Team project carried out as part of the “Information control fundamentals” module at Guardia.
 
-OSINT means searching for and analysing publicly available information. I conducted a structured study of an organisation: collecting public information, then verifying each item (cross-checking, dating, source reliability).
+OSINT means searching for and analysing publicly available information. We conducted a structured study of an organisation: collecting public information, then verifying each item (cross-checking, dating, source reliability).
 
 The work resulted in a well-argued summary with every source traceable, within the applicable ethical and legal framework.`,
-      es: `Proyecto realizado en el marco del módulo «Técnicas básicas de control de la información» en Guardia.
+      es: `Proyecto en equipo realizado en el marco del módulo «Técnicas básicas de control de la información» en Guardia.
 
-El OSINT consiste en buscar y analizar información accesible públicamente. Realicé un estudio estructurado sobre una organización: recopilación de información pública y verificación de cada dato (contraste, datación, fiabilidad de la fuente).
+El OSINT consiste en buscar y analizar información accesible públicamente. Realizamos un estudio estructurado sobre una organización: recopilación de información pública y verificación de cada dato (contraste, datación, fiabilidad de la fuente).
 
 El trabajo dio lugar a una síntesis argumentada, con la trazabilidad de cada fuente, respetando el marco ético y legal.`,
     },
@@ -813,6 +826,7 @@ El trabajo dio lugar a una síntesis argumentada, con la trazabilidad de cada fu
     id: 'pentest-web-dvwa',
     category: 'pentest',
     origin: 'ecole',
+    team: 'team',
     date: '2026-01',
     title: {
       fr: 'Tests d’intrusion web en environnement virtualisé',
@@ -825,19 +839,19 @@ El trabajo dio lugar a una síntesis argumentada, con la trazabilidad de cada fu
       es: 'Encontrar y explotar fallos en una aplicación web deliberadamente vulnerable y redactar un informe de auditoría con recomendaciones.',
     },
     presentation: {
-      fr: `Projet réalisé dans le cadre du module « Techniques de base de pentesting » à Guardia.
+      fr: `Projet d’équipe réalisé dans le cadre du module « Techniques de base de pentesting » à Guardia.
 
-Dans un environnement virtualisé, j’ai utilisé une application web volontairement vulnérable (DVWA) pour apprendre à identifier et exploiter des failles courantes, comme l’injection SQL ou le cross-site scripting (XSS), en analysant les échanges entre le navigateur et le serveur.
+Dans un environnement virtualisé, nous avons utilisé une application web volontairement vulnérable (DVWA) pour apprendre à identifier et exploiter des failles courantes, comme l’injection SQL ou le cross-site scripting (XSS), en analysant les échanges entre le navigateur et le serveur.
 
 Le projet s’est conclu par un audit de sécurité complet et la rédaction d’un rapport détaillé, avec des recommandations de correction.`,
-      en: `Project carried out as part of the “Penetration testing fundamentals” module at Guardia.
+      en: `Team project carried out as part of the “Penetration testing fundamentals” module at Guardia.
 
-In a virtual lab, I used a deliberately vulnerable web application (DVWA) to learn how to identify and exploit common flaws such as SQL injection and cross-site scripting (XSS), by analysing the traffic between the browser and the server.
+In a virtual lab, we used a deliberately vulnerable web application (DVWA) to learn how to identify and exploit common flaws such as SQL injection and cross-site scripting (XSS), by analysing the traffic between the browser and the server.
 
 The project ended with a full security audit and a detailed report with remediation recommendations.`,
-      es: `Proyecto realizado en el marco del módulo «Técnicas básicas de pentesting» en Guardia.
+      es: `Proyecto en equipo realizado en el marco del módulo «Técnicas básicas de pentesting» en Guardia.
 
-En un entorno virtualizado, utilicé una aplicación web deliberadamente vulnerable (DVWA) para aprender a identificar y explotar fallos comunes, como la inyección SQL o el cross-site scripting (XSS), analizando los intercambios entre el navegador y el servidor.
+En un entorno virtualizado, utilizamos una aplicación web deliberadamente vulnerable (DVWA) para aprender a identificar y explotar fallos comunes, como la inyección SQL o el cross-site scripting (XSS), analizando los intercambios entre el navegador y el servidor.
 
 El proyecto concluyó con una auditoría de seguridad completa y la redacción de un informe detallado con recomendaciones de corrección.`,
     },
@@ -874,6 +888,7 @@ El proyecto concluyó con una auditoría de seguridad completa y la redacción d
     id: 'ot-iot-incidents',
     category: 'grc',
     origin: 'ecole',
+    team: 'team',
     date: '2026-01',
     title: {
       fr: 'Cybersécurité industrielle : analyse d’incidents réels',
@@ -886,21 +901,21 @@ El proyecto concluyó con una auditoría de seguridad completa y la redacción d
       es: 'Comprender, a partir de ataques reales contra instalaciones industriales, cómo se produjeron y cómo protegerse.',
     },
     presentation: {
-      fr: `Projet réalisé dans le cadre du module « Introduction à la cybersécurité industrielle » à Guardia.
+      fr: `Projet d’équipe réalisé dans le cadre du module « Introduction à la cybersécurité industrielle » à Guardia.
 
-J’ai étudié des incidents réels ayant touché des environnements industriels : Oldsmar (station de traitement de l’eau), Colonial Pipeline (oléoduc) et Norsk Hydro (production d’aluminium). L’objectif était d’identifier les vulnérabilités exploitées, les risques et les conséquences sur la continuité d’activité.
+Nous avons étudié des incidents réels ayant touché des environnements industriels : Oldsmar (station de traitement de l’eau), Colonial Pipeline (oléoduc) et Norsk Hydro (production d’aluminium). L’objectif était d’identifier les vulnérabilités exploitées, les risques et les conséquences sur la continuité d’activité.
 
-À partir de ces cas, j’ai proposé des mesures de sécurisation couvrant la prévention, la détection et la réponse, en m’appuyant sur les référentiels de l’ANSSI.`,
-      en: `Project carried out as part of the “Introduction to industrial cybersecurity” module at Guardia.
+À partir de ces cas, nous avons proposé des mesures de sécurisation couvrant la prévention, la détection et la réponse, en nous appuyant sur les référentiels de l’ANSSI.`,
+      en: `Team project carried out as part of the “Introduction to industrial cybersecurity” module at Guardia.
 
-I studied real incidents that hit industrial environments: Oldsmar (water treatment plant), Colonial Pipeline (oil pipeline) and Norsk Hydro (aluminium production). The goal was to identify the vulnerabilities exploited, the risks and the impact on business continuity.
+We studied real incidents that hit industrial environments: Oldsmar (water treatment plant), Colonial Pipeline (oil pipeline) and Norsk Hydro (aluminium production). The goal was to identify the vulnerabilities exploited, the risks and the impact on business continuity.
 
-Based on these cases, I proposed security measures covering prevention, detection and response, drawing on ANSSI (French national cybersecurity agency) guidelines.`,
-      es: `Proyecto realizado en el marco del módulo «Introducción a la ciberseguridad industrial» en Guardia.
+Based on these cases, we proposed security measures covering prevention, detection and response, drawing on ANSSI (French national cybersecurity agency) guidelines.`,
+      es: `Proyecto en equipo realizado en el marco del módulo «Introducción a la ciberseguridad industrial» en Guardia.
 
-Estudié incidentes reales que afectaron a entornos industriales: Oldsmar (planta de tratamiento de agua), Colonial Pipeline (oleoducto) y Norsk Hydro (producción de aluminio). El objetivo era identificar las vulnerabilidades explotadas, los riesgos y las consecuencias para la continuidad de la actividad.
+Estudiamos incidentes reales que afectaron a entornos industriales: Oldsmar (planta de tratamiento de agua), Colonial Pipeline (oleoducto) y Norsk Hydro (producción de aluminio). El objetivo era identificar las vulnerabilidades explotadas, los riesgos y las consecuencias para la continuidad de la actividad.
 
-A partir de estos casos, propuse medidas de seguridad que abarcan la prevención, la detección y la respuesta, basándome en las guías de la ANSSI (agencia francesa de ciberseguridad).`,
+A partir de estos casos, propusimos medidas de seguridad que abarcan la prevención, la detección y la respuesta, basándonos en las guías de la ANSSI (agencia francesa de ciberseguridad).`,
     },
     objectives: {
       fr: [
@@ -935,6 +950,7 @@ A partir de estos casos, propuse medidas de seguridad que abarcan la prevención
     id: 'api-python-devsecops',
     category: 'cloud',
     origin: 'ecole',
+    team: 'team',
     date: '2026-01',
     title: {
       fr: 'API Python sécurisée avec pipeline CI/CD',
@@ -947,19 +963,19 @@ A partir de estos casos, propuse medidas de seguridad que abarcan la prevención
       es: 'Desarrollar una aplicación Python probada y en contenedores, en la que cada cambio se verifica automáticamente, también en materia de seguridad.',
     },
     presentation: {
-      fr: `Projet réalisé dans le cadre du module « Programmation algorithmique sécurisée » à Guardia.
+      fr: `Projet d’équipe réalisé dans le cadre du module « Programmation algorithmique sécurisée » à Guardia.
 
-J’ai développé une API REST en Python permettant de créer, lire, modifier et supprimer des données (CRUD), et intégrant des API externes. Le code est versionné avec Git et GitHub et vérifié par des tests automatisés (pytest).
+Nous avons développé une API REST en Python permettant de créer, lire, modifier et supprimer des données (CRUD), et intégrant des API externes. Le code est versionné avec Git et GitHub et vérifié par des tests automatisés (pytest).
 
 L’application est conteneurisée avec Docker, et un pipeline CI/CD (GitHub Actions) contrôle automatiquement la qualité et la sécurité du code à chaque modification.`,
-      en: `Project carried out as part of the “Secure algorithmic programming” module at Guardia.
+      en: `Team project carried out as part of the “Secure algorithmic programming” module at Guardia.
 
-I developed a REST API in Python to create, read, update and delete data (CRUD), integrating external APIs. The code is versioned with Git and GitHub and checked by automated tests (pytest).
+We developed a REST API in Python to create, read, update and delete data (CRUD), integrating external APIs. The code is versioned with Git and GitHub and checked by automated tests (pytest).
 
 The application is containerised with Docker, and a CI/CD pipeline (GitHub Actions) automatically checks code quality and security on every change.`,
-      es: `Proyecto realizado en el marco del módulo «Programación algorítmica segura» en Guardia.
+      es: `Proyecto en equipo realizado en el marco del módulo «Programación algorítmica segura» en Guardia.
 
-Desarrollé una API REST en Python que permite crear, leer, modificar y eliminar datos (CRUD) e integra API externas. El código se versiona con Git y GitHub y se verifica con pruebas automatizadas (pytest).
+Desarrollamos una API REST en Python que permite crear, leer, modificar y eliminar datos (CRUD) e integra API externas. El código se versiona con Git y GitHub y se verifica con pruebas automatizadas (pytest).
 
 La aplicación se ejecuta en contenedores Docker y un pipeline de CI/CD (GitHub Actions) controla automáticamente la calidad y la seguridad del código en cada cambio.`,
     },
@@ -1000,6 +1016,7 @@ La aplicación se ejecuta en contenedores Docker y un pipeline de CI/CD (GitHub 
     id: 'cyberfolio-full-stack',
     category: 'dev',
     origin: 'ecole',
+    team: 'team',
     date: '2025-12',
     title: {
       fr: 'Application web full stack sécurisée (Cyberfolio)',
@@ -1059,6 +1076,7 @@ La aplicación integra mecanismos de protección contra las vulnerabilidades web
     id: 'reseau-siem',
     category: 'network',
     origin: 'ecole',
+    team: 'team',
     date: '2025-11',
     title: {
       fr: 'Sécurisation d’un réseau et supervision SIEM',
@@ -1120,6 +1138,7 @@ Un SIEM (Wazuh) centraliza los eventos de seguridad para detectar comportamiento
     id: 'reseau-entreprise',
     category: 'network',
     origin: 'ecole',
+    team: 'team',
     date: '2025-10',
     title: {
       fr: 'Déploiement d’une infrastructure réseau d’entreprise',
@@ -1181,6 +1200,7 @@ También implantamos los servicios esenciales de una empresa en servidores Windo
     id: 'algosecure-plugin-python',
     category: 'dev',
     origin: 'pro',
+    team: 'solo',
     date: '2024-07',
     title: {
       fr: 'Plugin Python pour une plateforme d’analyse d’attaques externes',
